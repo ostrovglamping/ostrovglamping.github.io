@@ -1,8 +1,50 @@
 {
  "source": "Lenta.ru",
- "updated": "2026-11-28T22:38:16.947808+00:00",
+ "updated": "2026-11-29T03:23:01.116768+00:00",
  "count": 25,
  "items": [
+  {
+   "id": "v-latviyskom-gorode-zilupe-pozhalovalis-na-usloviya-zhizni",
+   "title": "В латвийском городе Зилупе пожаловались на условия жизни",
+   "link": "https://lenta.ru/news/2026/11/29/v-latviyskom-gorode-zilupe-pozhalovalis-na-usloviya-zhizni/",
+   "category": "Интернет и СМИ",
+   "date": "2026-11-29T03:05:00+00:00"
+  },
+  {
+   "id": "na-zapade-obratili-vnimanie-na-poteryu-samoobladaniya-glavoy-mid-polshi",
+   "title": "На Западе обратили внимание на потерю самообладания главой МИД Польши",
+   "link": "https://lenta.ru/news/2026/11/29/na-zapade-obratili-vnimanie-na-poteryu-samoobladaniya-glavoy-mid-polshi/",
+   "category": "Интернет и СМИ",
+   "date": "2026-11-29T02:54:02+00:00"
+  },
+  {
+   "id": "vrach-prokommentiroval-mify-o-bezvrednosti-nikotina-i-alkogolya-v-malyh-dozah",
+   "title": "Врач прокомментировал мифы о безвредности никотина и алкоголя в малых дозах",
+   "link": "https://lenta.ru/news/2026/11/29/vrach-prokommentiroval-mify-o-bezvrednosti-nikotina-i-alkogolya-v-malyh-dozah/",
+   "category": "Наука и техника",
+   "date": "2026-11-29T02:45:18+00:00"
+  },
+  {
+   "id": "stalo-izvestno-o-gotovnosti-polshi-yakoby-voevat-s-rossiey",
+   "title": "Стало известно о готовности Польши якобы воевать с Россией",
+   "link": "https://lenta.ru/news/2026/11/29/stalo-izvestno-o-gotovnosti-polshi-yakoby-voevat-s-rossiey/",
+   "category": "Интернет и СМИ",
+   "date": "2026-11-29T02:37:00+00:00"
+  },
+  {
+   "id": "rossiyanam-dali-sovet-na-sluchay-vzloma-ih-gosuslug",
+   "title": "Россиянам дали совет на случай взлома «Госуслуг»",
+   "link": "https://lenta.ru/news/2026/11/29/rossiyanam-dali-sovet-na-sluchay-vzloma-ih-gosuslug/",
+   "category": "Интернет и СМИ",
+   "date": "2026-11-29T00:12:50+00:00"
+  },
+  {
+   "id": "v-mintranse-raskryli-plany-po-borbe-s-aviadeboshirami",
+   "title": "В Минтрансе раскрыли планы по борьбе с авиадебоширами",
+   "link": "https://lenta.ru/news/2026/11/29/v-mintranse-raskryli-plany-po-borbe-s-aviadeboshirami/",
+   "category": "Путешествия",
+   "date": "2026-11-29T00:06:00+00:00"
+  },
   {
    "id": "solist-tri-dnya-dozhdya-v-ocherednoy-raz-popal-v-reabilitatsionnyy-tsentr",
    "title": "Солист «Три дня дождя» в очередной раз попал в реабилитационный центр",
@@ -135,48 +177,6 @@
    "link": "https://lenta.ru/news/2026/11/28/shvetsiya-vyigrala-supermikst-na-pervom-etape-kubka-mira/",
    "category": "Спорт",
    "date": "2026-11-28T16:09:00+00:00"
-  },
-  {
-   "id": "trusova-edinstvennoy-iz-rossiyan-otobralas-v-final-gran-pri",
-   "title": "Трусова единственной из россиян отобралась в финал Гран-при",
-   "link": "https://lenta.ru/news/2026/11/28/trusova-edinstvennoy-iz-rossiyan-otobralas-v-final-gran-pri/",
-   "category": "Спорт",
-   "date": "2026-11-28T15:33:00+00:00"
-  },
-  {
-   "id": "zenit-razgromil-tsska-v-matche-rpl",
-   "title": "«Зенит» разгромил ЦСКА в матче РПЛ",
-   "link": "https://lenta.ru/news/2026/11/28/zenit-razgromil-tsska-v-matche-rpl/",
-   "category": "Спорт",
-   "date": "2026-11-28T15:26:00+00:00"
-  },
-  {
-   "id": "iz-knigi-o-mire-garri-pottera-uberut-predislovie-rouling",
-   "title": "Из книги о мире Гарри Поттера уберут предисловие Роулинг",
-   "link": "https://lenta.ru/news/2026/11/28/iz-knigi-o-mire-garri-pottera-uberut-predislovie-rouling/",
-   "category": "Культура",
-   "date": "2026-11-28T14:49:00+00:00"
-  },
-  {
-   "id": "sin-chzhi-a-vyigrala-etap-gran-pri-isu-v-tokio",
-   "title": "Син Чжи А выиграла этап Гран-при ISU в Токио",
-   "link": "https://lenta.ru/news/2026/11/28/sin-chzhi-a-vyigrala-etap-gran-pri-isu-v-tokio/",
-   "category": "Спорт",
-   "date": "2026-11-28T14:48:00+00:00"
-  },
-  {
-   "id": "fetisov-zayavil-o-bolshoy-igre-po-unizheniyu-rossii",
-   "title": "Фетисов заявил о «большой игре по унижению России»",
-   "link": "https://lenta.ru/news/2026/11/28/fetisov-zayavil-o-bolshoy-igre-po-unizheniyu-rossii/",
-   "category": "Спорт",
-   "date": "2026-11-28T14:47:00+00:00"
-  },
-  {
-   "id": "kompani-podtverdil-otsutstvie-olise-v-matche-s-gamburgom",
-   "title": "Компани подтвердил отсутствие Олисе в матче с «Гамбургом»",
-   "link": "https://lenta.ru/news/2026/11/28/kompani-podtverdil-otsutstvie-olise-v-matche-s-gamburgom/",
-   "category": "Спорт",
-   "date": "2026-11-28T14:46:00+00:00"
   }
  ]
 }
