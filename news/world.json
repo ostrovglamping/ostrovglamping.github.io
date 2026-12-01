@@ -1,182 +1,182 @@
 {
  "source": "Lenta.ru",
- "updated": "2026-11-30T14:40:41.775142+00:00",
+ "updated": "2026-12-01T05:17:15.330263+00:00",
  "count": 25,
  "items": [
   {
-   "id": "vrach-nazval-nedootsenennyy-metod-lecheniya-prostudy",
-   "title": "Врач назвал недооцененный метод лечения простуды",
-   "link": "https://lenta.ru/news/2026/11/30/vrach-nazval-nedootsenennyy-metod-lecheniya-prostudy/",
-   "category": "Забота о себе",
-   "date": "2026-11-30T14:35:01+00:00"
-  },
-  {
-   "id": "gta-100",
-   "title": "Игрок первым прошел GTA VI на сто процентов",
-   "link": "https://lenta.ru/news/2026/11/30/gta-100/",
-   "category": "Наука и техника",
-   "date": "2026-11-30T14:33:42+00:00"
-  },
-  {
-   "id": "dibrov-raskryl-zarplatu-na-televidenii",
-   "title": "Дибров раскрыл зарплату на телевидении",
-   "link": "https://lenta.ru/news/2026/11/30/dibrov-raskryl-zarplatu-na-televidenii/",
-   "category": "Интернет и СМИ",
-   "date": "2026-11-30T14:27:51+00:00"
-  },
-  {
-   "id": "yuran-vyskazalsya-pered-matchem-urala-s-shinnikom",
-   "title": "Юран высказался перед матчем «Урала» с «Шинником»",
-   "link": "https://lenta.ru/news/2026/11/30/yuran-vyskazalsya-pered-matchem-urala-s-shinnikom/",
-   "category": "Спорт",
-   "date": "2026-11-30T14:24:00+00:00"
-  },
-  {
-   "id": "kovach-raskritikoval-otmenu-gola-shlotterbeka-v-matche-s-bayerom",
-   "title": "Ковач раскритиковал отмену гола Шлоттербека в матче с «Байером»",
-   "link": "https://lenta.ru/news/2026/11/30/kovach-raskritikoval-otmenu-gola-shlotterbeka-v-matche-s-bayerom/",
-   "category": "Спорт",
-   "date": "2026-11-30T14:19:26+00:00"
-  },
-  {
-   "id": "nazvano-chislo-voshedshih-v-obnovlennuyu-programmu-lgotnogo-avtokreditovaniya-modeley",
-   "title": "Названо число вошедших в обновленную программу льготного автокредитования моделей",
-   "link": "https://lenta.ru/news/2026/11/30/nazvano-chislo-voshedshih-v-obnovlennuyu-programmu-lgotnogo-avtokreditovaniya-modeley/",
-   "category": "Авто",
-   "date": "2026-11-30T14:15:00+00:00"
-  },
-  {
-   "id": "keyn-i-popugaev-debyutirovali-v-sostave-sibiri",
-   "title": "Кейн и Попугаев дебютировали в составе «Сибири»",
-   "link": "https://lenta.ru/news/2026/11/30/keyn-i-popugaev-debyutirovali-v-sostave-sibiri/",
-   "category": "Спорт",
-   "date": "2026-11-30T14:12:00+00:00"
-  },
-  {
-   "id": "monika-belluchchi-nazvala-obnazhenie-rabochim-instrumentom",
-   "title": "Моника Беллуччи назвала обнажение рабочим инструментом",
-   "link": "https://lenta.ru/news/2026/11/30/monika-belluchchi-nazvala-obnazhenie-rabochim-instrumentom/",
-   "category": "Культура",
-   "date": "2026-11-30T14:10:00+00:00"
-  },
-  {
-   "id": "marinov-otkazalsya-vystupat-za-inostrannye-gimnasticheskie-kluby",
-   "title": "Маринов отказался выступать за иностранные гимнастические клубы",
-   "link": "https://lenta.ru/news/2026/11/30/marinov-otkazalsya-vystupat-za-inostrannye-gimnasticheskie-kluby/",
-   "category": "Спорт",
-   "date": "2026-11-30T14:10:00+00:00"
-  },
-  {
-   "id": "yamal-povtoril-rekord-mbappe-po-golam-v-top-5-lig",
-   "title": "Ямаль повторил рекорд Мбаппе по голам в топ-5 лиг",
-   "link": "https://lenta.ru/news/2026/11/30/yamal-povtoril-rekord-mbappe-po-golam-v-top-5-lig/",
-   "category": "Спорт",
-   "date": "2026-11-30T14:07:00+00:00"
-  },
-  {
-   "id": "the-elder-scrolls-vi",
-   "title": "Тодд Говард рассказал о ходе разработки The Elder Scrolls VI",
-   "link": "https://lenta.ru/news/2026/11/30/the-elder-scrolls-vi/",
-   "category": "Наука и техника",
-   "date": "2026-11-30T13:57:19+00:00"
-  },
-  {
-   "id": "v-rossii-dopustili-rabotu-saab-340-aew-c-vsu-iz-polshi",
-   "title": "В России допустили работу Saab 340 AEW&C ВСУ из Польши",
-   "link": "https://lenta.ru/news/2026/11/30/v-rossii-dopustili-rabotu-saab-340-aew-c-vsu-iz-polshi/",
-   "category": "Наука и техника",
-   "date": "2026-11-30T13:43:17+00:00"
-  },
-  {
-   "id": "pyanyy-deboshir-priotkryl-dver-samoleta-na-reyse-iz-krasnoyarska-v-moskvu",
-   "title": "Пьяный дебошир приоткрыл дверь самолета на рейсе из Красноярска в Москву",
-   "link": "https://lenta.ru/news/2026/11/30/pyanyy-deboshir-priotkryl-dver-samoleta-na-reyse-iz-krasnoyarska-v-moskvu/",
+   "id": "odna-evropeyskaya-strana-ponesla-milliardnye-ubytki-bez-turistov-iz-rossii",
+   "title": "Одна европейская страна понесла миллиардные убытки без туристов из России",
+   "link": "https://lenta.ru/news/2026/12/01/odna-evropeyskaya-strana-ponesla-milliardnye-ubytki-bez-turistov-iz-rossii/",
    "category": "Путешествия",
-   "date": "2026-11-30T13:41:19+00:00"
+   "date": "2026-12-01T04:51:00+00:00"
   },
   {
-   "id": "rossiyan-predupredili-o-chastoy-oshibke-pri-podozrenii-na-problemy-s-schitovidnoy-zhelezoy",
-   "title": "Россиян предупредили о частой ошибке при подозрении на проблемы с щитовидной железой",
-   "link": "https://lenta.ru/news/2026/11/30/rossiyan-predupredili-o-chastoy-oshibke-pri-podozrenii-na-problemy-s-schitovidnoy-zhelezoy/",
-   "category": "Забота о себе",
-   "date": "2026-11-30T13:39:45+00:00"
+   "id": "magnets",
+   "title": "Опасность магнитов на холодильнике объяснили",
+   "link": "https://lenta.ru/news/2026/12/01/magnets/",
+   "category": "Наука и техника",
+   "date": "2026-12-01T04:48:01+00:00"
   },
   {
-   "id": "rossiyanin-pozarilsya-na-tsenu-mashiny-i-okazalsya-v-dolgovoy-lovushke",
-   "title": "Россиянин позарился на цену машины и оказался в долговой ловушке",
-   "link": "https://lenta.ru/news/2026/11/30/rossiyanin-pozarilsya-na-tsenu-mashiny-i-okazalsya-v-dolgovoy-lovushke/",
-   "category": "Авто",
-   "date": "2026-11-30T13:39:00+00:00"
-  },
-  {
-   "id": "rossiyskiy-akter-rasskazal-o-sryve-s-emok-u-gaya-richi",
-   "title": "Российский актер рассказал о срыве съемок у Гая Ричи",
-   "link": "https://lenta.ru/news/2026/11/30/rossiyskiy-akter-rasskazal-o-sryve-s-emok-u-gaya-richi/",
-   "category": "Культура",
-   "date": "2026-11-30T13:29:00+00:00"
-  },
-  {
-   "id": "na-ukraine-lishili-zaschity-ot-mobilizatsii-neskolko-smi",
-   "title": "На Украине лишили защиты от мобилизации несколько СМИ",
-   "link": "https://lenta.ru/news/2026/11/30/na-ukraine-lishili-zaschity-ot-mobilizatsii-neskolko-smi/",
-   "category": "Интернет и СМИ",
-   "date": "2026-11-30T13:25:00+00:00"
-  },
-  {
-   "id": "snyavshiy-serial-o-staline-vladimir-bortko-raskryl-svoih-sponsorov",
-   "title": "Снявший сериал о Сталине Владимир Бортко раскрыл своих спонсоров",
-   "link": "https://lenta.ru/news/2026/11/30/snyavshiy-serial-o-staline-vladimir-bortko-raskryl-svoih-sponsorov/",
-   "category": "Культура",
-   "date": "2026-11-30T13:20:00+00:00"
-  },
-  {
-   "id": "rossiyanin-spryatal-76-pachek-sigaret-v-kurtke-i-popytalsya-peresech-granitsu-s-norvegiey",
-   "title": "Россиянин спрятал 76 пачек сигарет в куртке и попытался пересечь границу с Норвегией",
-   "link": "https://lenta.ru/news/2026/11/30/rossiyanin-spryatal-76-pachek-sigaret-v-kurtke-i-popytalsya-peresech-granitsu-s-norvegiey/",
+   "id": "rossiyanin-opisal-odnu-stranu-byvshego-sssr-frazoy-pobyval-v-drugom-izmerenii",
+   "title": "Россиянин описал одну страну бывшего СССР фразой «побывал в другом измерении»",
+   "link": "https://lenta.ru/news/2026/12/01/rossiyanin-opisal-odnu-stranu-byvshego-sssr-frazoy-pobyval-v-drugom-izmerenii/",
    "category": "Путешествия",
-   "date": "2026-11-30T13:19:00+00:00"
+   "date": "2026-12-01T04:47:50+00:00"
   },
   {
-   "id": "bespilotnik-vsu-osnastili-boegolovkoy-ot-amerikanskoy-sidewinder",
-   "title": "Беспилотник ВСУ оснастили боеголовкой от американской Sidewinder",
-   "link": "https://lenta.ru/news/2026/11/30/bespilotnik-vsu-osnastili-boegolovkoy-ot-amerikanskoy-sidewinder/",
-   "category": "Наука и техника",
-   "date": "2026-11-30T13:13:56+00:00"
+   "id": "estontsam-posle-zakrytiya-granitsy-pokazali-novyy-marshrut-v-rossiyu",
+   "title": "Эстонцам после закрытия границы показали новый маршрут в Россию",
+   "link": "https://lenta.ru/news/2026/12/01/estontsam-posle-zakrytiya-granitsy-pokazali-novyy-marshrut-v-rossiyu/",
+   "category": "Путешествия",
+   "date": "2026-12-01T04:47:00+00:00"
   },
   {
-   "id": "lerchek-soobschil-o-rezkom-uvelichenii-metastaz-v-kostyah-i-obolochkah-golovnogo-mozga",
-   "title": "Лерчек сообщила о резком увеличении метастаз в костях и оболочках головного мозга",
-   "link": "https://lenta.ru/news/2026/11/30/lerchek-soobschil-o-rezkom-uvelichenii-metastaz-v-kostyah-i-obolochkah-golovnogo-mozga/",
+   "id": "muzhchina-posredi-nochi-prosnulsya-ot-strannogo-zvona-i-poluchil-sovet-vyzvat-politsiyu",
+   "title": "Мужчина посреди ночи проснулся от странного звона и получил совет вызвать полицию",
+   "link": "https://lenta.ru/news/2026/12/01/muzhchina-posredi-nochi-prosnulsya-ot-strannogo-zvona-i-poluchil-sovet-vyzvat-politsiyu/",
    "category": "Интернет и СМИ",
-   "date": "2026-11-30T13:05:00+00:00"
+   "date": "2026-12-01T04:31:06+00:00"
   },
   {
-   "id": "fortnite",
-   "title": "Epic Games завершит сюжет всех глав Fortnite",
-   "link": "https://lenta.ru/news/2026/11/30/fortnite/",
-   "category": "Наука и техника",
-   "date": "2026-11-30T13:00:00+00:00"
-  },
-  {
-   "id": "rezhisser-sobachiego-serdtsa-poklonilsya-talantu-sarika-andreasyana",
-   "title": "Режиссер «Собачьего сердца» поклонился таланту Сарика Андреасяна",
-   "link": "https://lenta.ru/news/2026/11/30/rezhisser-sobachiego-serdtsa-poklonilsya-talantu-sarika-andreasyana/",
-   "category": "Культура",
-   "date": "2026-11-30T13:00:00+00:00"
-  },
-  {
-   "id": "avtovaz",
-   "title": "«АвтоВАЗ» рассекретил цены и комплектации своего первого кроссовера",
-   "link": "https://lenta.ru/news/2026/11/30/avtovaz/",
-   "category": "Авто",
-   "date": "2026-11-30T13:00:00+00:00"
-  },
-  {
-   "id": "33-fanatam-zapretili-poseschat-stadion-posle-massovoy-draki-na-futbolnom-matche-v-moskve",
-   "title": "33 фанатам запретили посещать стадион после массовой драки на футбольном матче в Москве",
-   "link": "https://lenta.ru/news/2026/11/30/33-fanatam-zapretili-poseschat-stadion-posle-massovoy-draki-na-futbolnom-matche-v-moskve/",
+   "id": "nazvan-sposob-predotvrascheniya-insulta",
+   "title": "Назван способ предотвращения инсульта",
+   "link": "https://lenta.ru/news/2026/11/30/nazvan-sposob-predotvrascheniya-insulta/",
    "category": "Спорт",
-   "date": "2026-11-30T12:52:00+00:00"
+   "date": "2026-12-01T04:15:35+00:00"
+  },
+  {
+   "id": "kitayskiy-avtogigant-obrushil-tseny-na-mashiny-v-germanii",
+   "title": "Китайский автогигант обрушил цены на машины в Германии",
+   "link": "https://lenta.ru/news/2026/12/01/kitayskiy-avtogigant-obrushil-tseny-na-mashiny-v-germanii/",
+   "category": "Авто",
+   "date": "2026-12-01T04:03:51+00:00"
+  },
+  {
+   "id": "muzhchiny-rasskazali-o-hudshih-uslyshannyh-ot-zhenschin-posle-seksa-slovah",
+   "title": "Мужчины рассказали о худших услышанных от женщин после секса словах",
+   "link": "https://lenta.ru/news/2026/12/01/muzhchiny-rasskazali-o-hudshih-uslyshannyh-ot-zhenschin-posle-seksa-slovah/",
+   "category": "Забота о себе",
+   "date": "2026-12-01T04:03:39+00:00"
+  },
+  {
+   "id": "rossiyan-predupredili-o-skrytyh-ugrozah-ispolzovaniya-besplatnyh-onlayn-servisov",
+   "title": "Россиян предупредили о скрытых угрозах использования бесплатных онлайн-сервисов",
+   "link": "https://lenta.ru/news/2026/12/01/rossiyan-predupredili-o-skrytyh-ugrozah-ispolzovaniya-besplatnyh-onlayn-servisov/",
+   "category": "Интернет и СМИ",
+   "date": "2026-12-01T04:03:16+00:00"
+  },
+  {
+   "id": "pediatr-predupredila-ob-opasnosti-rasprostranennoy-sredi-detey-zimney-privychki",
+   "title": "Педиатр предупредила об опасности распространенной среди детей зимней привычки",
+   "link": "https://lenta.ru/news/2026/12/01/pediatr-predupredila-ob-opasnosti-rasprostranennoy-sredi-detey-zimney-privychki/",
+   "category": "Наука и техника",
+   "date": "2026-12-01T03:30:27+00:00"
+  },
+  {
+   "id": "no-clean",
+   "title": "Перечислены опасные для пылесоса загрязнения",
+   "link": "https://lenta.ru/news/2026/12/01/no-clean/",
+   "category": "Наука и техника",
+   "date": "2026-12-01T03:30:16+00:00"
+  },
+  {
+   "id": "nazvany-samye-opasnye-bytovye-oshibki-rossiyan-pri-hranenii-produktov",
+   "title": "Названы самые опасные бытовые ошибки россиян при хранении продуктов",
+   "link": "https://lenta.ru/news/2026/12/01/nazvany-samye-opasnye-bytovye-oshibki-rossiyan-pri-hranenii-produktov/",
+   "category": "Забота о себе",
+   "date": "2026-12-01T03:02:09+00:00"
+  },
+  {
+   "id": "temnokozhaya-devushka-uvidela-knigu-svekrovi-i-stremitelno-sbezhala-iz-doma",
+   "title": "Темнокожая девушка увидела книгу свекрови и стремительно сбежала из дома",
+   "link": "https://lenta.ru/news/2026/12/01/temnokozhaya-devushka-uvidela-knigu-svekrovi-i-stremitelno-sbezhala-iz-doma/",
+   "category": "Интернет и СМИ",
+   "date": "2026-12-01T03:01:58+00:00"
+  },
+  {
+   "id": "vezhlivost-pomogla-muzhchine-ugnat-doroguyu-mashinu",
+   "title": "Вежливость помогла мужчине угнать дорогую машину",
+   "link": "https://lenta.ru/news/2026/12/01/vezhlivost-pomogla-muzhchine-ugnat-doroguyu-mashinu/",
+   "category": "Авто",
+   "date": "2026-12-01T02:31:26+00:00"
+  },
+  {
+   "id": "vrach-razveyal-mify-o-narodnyh-sredstvah-lecheniya",
+   "title": "Врач развеял мифы о народных средствах лечения",
+   "link": "https://lenta.ru/news/2026/12/01/vrach-razveyal-mify-o-narodnyh-sredstvah-lecheniya/",
+   "category": "Забота о себе",
+   "date": "2026-12-01T02:31:13+00:00"
+  },
+  {
+   "id": "rossiyanka-opisala-tri-minusa-zimnego-otpuska-v-egipte-frazoy-mogut-isportit-otdyh",
+   "title": "Россиянка описала три минуса зимнего отпуска в Египте фразой «могут испортить отдых»",
+   "link": "https://lenta.ru/news/2026/12/01/rossiyanka-opisala-tri-minusa-zimnego-otpuska-v-egipte-frazoy-mogut-isportit-otdyh/",
+   "category": "Путешествия",
+   "date": "2026-12-01T02:31:04+00:00"
+  },
+  {
+   "id": "param-nazvali-tualetnye-tabu-dlya-sohraneniya-horoshih-otnosheniy",
+   "title": "Парам назвали туалетные табу для сохранения хороших отношений",
+   "link": "https://lenta.ru/news/2026/12/01/param-nazvali-tualetnye-tabu-dlya-sohraneniya-horoshih-otnosheniy/",
+   "category": "Забота о себе",
+   "date": "2026-12-01T02:01:01+00:00"
+  },
+  {
+   "id": "oksfordskiy-slovar-vybral-slovo-goda",
+   "title": "Оксфордский словарь выбрал слово года",
+   "link": "https://lenta.ru/news/2026/12/01/oksfordskiy-slovar-vybral-slovo-goda/",
+   "category": "Культура",
+   "date": "2026-12-01T01:46:00+00:00"
+  },
+  {
+   "id": "evropa-na-fone-ugrozy-rossii-zakupit-bolee-400-shvedskih-bmp-cv90",
+   "title": "Европа на фоне «угрозы России» закупит более 400 шведских БМП CV90",
+   "link": "https://lenta.ru/news/2026/12/01/evropa-na-fone-ugrozy-rossii-zakupit-bolee-400-shvedskih-bmp-cv90/",
+   "category": "Наука и техника",
+   "date": "2026-12-01T01:15:18+00:00"
+  },
+  {
+   "id": "priem-travyanyh-sborov-sposoben-vyzvat-redkiy-vid-raka",
+   "title": "Прием травяных сборов оказался способен вызвать редкий вид рака",
+   "link": "https://lenta.ru/news/2026/12/01/priem-travyanyh-sborov-sposoben-vyzvat-redkiy-vid-raka/",
+   "category": "Наука и техника",
+   "date": "2026-12-01T01:06:00+00:00"
+  },
+  {
+   "id": "muzhchina-vskryl-torgovyy-avtomat-i-obnaruzhil-neozhidannye-artefakty-iz-proshlogo",
+   "title": "Мужчина вскрыл торговый автомат и обнаружил неожиданные артефакты из прошлого",
+   "link": "https://lenta.ru/news/2026/12/01/muzhchina-vskryl-torgovyy-avtomat-i-obnaruzhil-neozhidannye-artefakty-iz-proshlogo/",
+   "category": "Интернет и СМИ",
+   "date": "2026-12-01T01:04:34+00:00"
+  },
+  {
+   "id": "rossiyskiy-trevel-bloger-pobyval-v-yuzhnoy-koree-i-rasskazal-o-blyudah-iz-sobachiego-myasa",
+   "title": "Российский тревел-блогер побывал в Южной Корее и рассказал о блюдах из собачьего мяса",
+   "link": "https://lenta.ru/news/2026/12/01/rossiyskiy-trevel-bloger-pobyval-v-yuzhnoy-koree-i-rasskazal-o-blyudah-iz-sobachiego-myasa/",
+   "category": "Путешествия",
+   "date": "2026-12-01T00:41:55+00:00"
+  },
+  {
+   "id": "zhenschina-pohudela-na-10-kilogrammov-i-udivilas-vliyaniyu-vesa-na-intimnuyu-zhizn",
+   "title": "Женщина похудела на десять килограммов и удивилась влиянию веса на интимную жизнь",
+   "link": "https://lenta.ru/news/2026/12/01/zhenschina-pohudela-na-10-kilogrammov-i-udivilas-vliyaniyu-vesa-na-intimnuyu-zhizn/",
+   "category": "Забота о себе",
+   "date": "2026-12-01T00:00:56+00:00"
+  },
+  {
+   "id": "molodoy-begun-umer-posle-marafona",
+   "title": "Молодой бегун умер после марафона",
+   "link": "https://lenta.ru/news/2026/12/01/molodoy-begun-umer-posle-marafona/",
+   "category": "Спорт",
+   "date": "2026-11-30T23:51:00+00:00"
+  },
+  {
+   "id": "paren-rasstalsya-s-vozrastnoy-poklonnitsey-i-na-gody-poteryal-pokoy",
+   "title": "Парень расстался с возрастной поклонницей и на годы потерял покой",
+   "link": "https://lenta.ru/news/2026/12/01/paren-rasstalsya-s-vozrastnoy-poklonnitsey-i-na-gody-poteryal-pokoy/",
+   "category": "Интернет и СМИ",
+   "date": "2026-11-30T23:30:35+00:00"
   }
  ]
 }
