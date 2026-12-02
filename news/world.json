@@ -1,182 +1,182 @@
 {
  "source": "Lenta.ru",
- "updated": "2026-12-02T00:37:07.604969+00:00",
+ "updated": "2026-12-02T22:12:00.668342+00:00",
  "count": 25,
  "items": [
   {
-   "id": "rossiyanka-poshla-na-barbekyu-v-paname-i-udivilas-shashlyku-iz-krokodila",
-   "title": "Россиянка пошла на барбекю в Панаме и удивилась шашлыку из крокодила",
-   "link": "https://lenta.ru/news/2026/12/02/rossiyanka-poshla-na-barbekyu-v-paname-i-udivilas-shashlyku-iz-krokodila/",
+   "id": "artemiy-lebedev-nazval-slepakova-plohim-inostrannym-agentom",
+   "title": "Артемий Лебедев назвал Слепакова «плохим иностранным агентом»",
+   "link": "https://lenta.ru/news/2026/12/03/artemiy-lebedev-nazval-slepakova-plohim-inostrannym-agentom/",
+   "category": "Интернет и СМИ",
+   "date": "2026-12-02T22:07:02+00:00"
+  },
+  {
+   "id": "v-rossii-sozdali-mzrtb-dlya-rytya-podzemnyh-tonneley-v-zone-svo",
+   "title": "В России создали МЗРТБ для рытья подземных тоннелей в зоне СВО",
+   "link": "https://lenta.ru/news/2026/12/03/v-rossii-sozdali-mzrtb-dlya-rytya-podzemnyh-tonneley-v-zone-svo/",
+   "category": "Наука и техника",
+   "date": "2026-12-02T21:30:46+00:00"
+  },
+  {
+   "id": "byvshiy-futbolist-sbornoy-brazilii-pogib-v-dtp",
+   "title": "Бывший футболист сборной Бразилии погиб в ДТП",
+   "link": "https://lenta.ru/news/2026/12/02/byvshiy-futbolist-sbornoy-brazilii-pogib-v-dtp/",
+   "category": "Спорт",
+   "date": "2026-12-02T21:10:01+00:00"
+  },
+  {
+   "id": "maygurov-rasskazal-ob-ozhidaniyah-resheniya-cas-po-biatlonistam",
+   "title": "Майгуров рассказал об ожиданиях решения CAS по биатлонистам",
+   "link": "https://lenta.ru/news/2026/12/02/maygurov-rasskazal-ob-ozhidaniyah-resheniya-cas-po-biatlonistam/",
+   "category": "Спорт",
+   "date": "2026-12-02T20:53:29+00:00"
+  },
+  {
+   "id": "sindarov-i-gukesh-sygrali-vnichyu-v-sedmoy-partii",
+   "title": "Синдаров и Гукеш сыграли вничью в седьмой партии",
+   "link": "https://lenta.ru/news/2026/12/02/sindarov-i-gukesh-sygrali-vnichyu-v-sedmoy-partii/",
+   "category": "Спорт",
+   "date": "2026-12-02T20:52:23+00:00"
+  },
+  {
+   "id": "germaniya-vydelit-milliardy-evro-na-zvezdnye-voyny",
+   "title": "Германия выделит миллиарды евро на «Звездные войны»",
+   "link": "https://lenta.ru/news/2026/12/03/germaniya-vydelit-milliardy-evro-na-zvezdnye-voyny/",
+   "category": "Наука и техника",
+   "date": "2026-12-02T20:40:52+00:00"
+  },
+  {
+   "id": "sobchak-nazvala-samyy-merzkiy-i-otvratitelnyy-produkt",
+   "title": "Собчак назвала «самый мерзкий и отвратительный» продукт",
+   "link": "https://lenta.ru/news/2026/12/02/sobchak-nazvala-samyy-merzkiy-i-otvratitelnyy-produkt/",
+   "category": "Интернет и СМИ",
+   "date": "2026-12-02T20:17:03+00:00"
+  },
+  {
+   "id": "v-evrope-vysmeyali-makrona-i-bernema-posle-slitoy-stenogrammy",
+   "title": "В Европе высмеяли Макрона и Бернэма после слитой стенограммы",
+   "link": "https://lenta.ru/news/2026/12/02/v-evrope-vysmeyali-makrona-i-bernema-posle-slitoy-stenogrammy/",
+   "category": "Интернет и СМИ",
+   "date": "2026-12-02T19:46:00+00:00"
+  },
+  {
+   "id": "kommentator-skachek-prostonal-ves-zabeg-iz-za-klichki-konya",
+   "title": "Комментатор скачек простонал весь забег из-за клички коня",
+   "link": "https://lenta.ru/news/2026/12/02/kommentator-skachek-prostonal-ves-zabeg-iz-za-klichki-konya/",
+   "category": "Спорт",
+   "date": "2026-12-02T19:20:00+00:00"
+  },
+  {
+   "id": "izvestnuyu-televeduschuyu-ograbili-v-tsentre-evropeyskoy-stolitsy",
+   "title": "Известную телеведущую ограбили в центре европейской столицы",
+   "link": "https://lenta.ru/news/2026/12/02/izvestnuyu-televeduschuyu-ograbili-v-tsentre-evropeyskoy-stolitsy/",
+   "category": "Интернет и СМИ",
+   "date": "2026-12-02T19:15:28+00:00"
+  },
+  {
+   "id": "umerla-babushka-hokkeista-artemiya-panarina",
+   "title": "Умерла бабушка хоккеиста Артемия Панарина",
+   "link": "https://lenta.ru/news/2026/12/02/umerla-babushka-hokkeista-artemiya-panarina/",
+   "category": "Спорт",
+   "date": "2026-12-02T18:57:13+00:00"
+  },
+  {
+   "id": "kornev-prines-rossii-pervoe-zoloto-chempionata-mira-v-pekine",
+   "title": "Корнев принес России первое золото чемпионата мира в Пекине",
+   "link": "https://lenta.ru/news/2026/12/02/kornev-prines-rossii-pervoe-zoloto-chempionata-mira-v-pekine/",
+   "category": "Спорт",
+   "date": "2026-12-02T18:34:26+00:00"
+  },
+  {
+   "id": "rossiyskiy-boets-kopylov-provedet-poedinok-s-byvshim-chempionom-ufc-adesaniey",
+   "title": "Российский боец Копылов проведет поединок с бывшим чемпионом UFC Адесаньей",
+   "link": "https://lenta.ru/news/2026/12/02/rossiyskiy-boets-kopylov-provedet-poedinok-s-byvshim-chempionom-ufc-adesaniey/",
+   "category": "Спорт",
+   "date": "2026-12-02T18:32:00+00:00"
+  },
+  {
+   "id": "raskryty-podrobnosti-razgorevsheysya-borby-za-vlast-na-ukraine",
+   "title": "Раскрыты подробности разгоревшейся борьбы за власть на Украине",
+   "link": "https://lenta.ru/news/2026/12/02/raskryty-podrobnosti-razgorevsheysya-borby-za-vlast-na-ukraine/",
+   "category": "Интернет и СМИ",
+   "date": "2026-12-02T18:27:54+00:00"
+  },
+  {
+   "id": "goblin-vspomnil-o-buhavshih-kak-ne-v-sebya-grazhdanah-sssr",
+   "title": "Гоблин вспомнил о «бухавших как не в себя» гражданах СССР",
+   "link": "https://lenta.ru/news/2026/12/02/goblin-vspomnil-o-buhavshih-kak-ne-v-sebya-grazhdanah-sssr/",
+   "category": "Интернет и СМИ",
+   "date": "2026-12-02T18:15:30+00:00"
+  },
+  {
+   "id": "ukrainu-i-evropu-predupredili-o-schitanyh-minutah-do-kriticheskoy-tochki",
+   "title": "Украину и Европу предупредили о «считаных минутах» до критической точки",
+   "link": "https://lenta.ru/news/2026/12/02/ukrainu-i-evropu-predupredili-o-schitanyh-minutah-do-kriticheskoy-tochki/",
+   "category": "Интернет и СМИ",
+   "date": "2026-12-02T18:12:10+00:00"
+  },
+  {
+   "id": "muzhchinam-nazvali-tri-trebuyuschih-obsledovaniya-na-rak-prostaty-simptoma",
+   "title": "Мужчинам назвали три требующих обследования на рак простаты симптома",
+   "link": "https://lenta.ru/news/2026/12/02/muzhchinam-nazvali-tri-trebuyuschih-obsledovaniya-na-rak-prostaty-simptoma/",
+   "category": "Забота о себе",
+   "date": "2026-12-02T18:02:48+00:00"
+  },
+  {
+   "id": "stas-mihaylov-sravnil-zhenschin-s-nulyami",
+   "title": "Стас Михайлов сравнил женщин с нулями",
+   "link": "https://lenta.ru/news/2026/12/02/stas-mihaylov-sravnil-zhenschin-s-nulyami/",
+   "category": "Культура",
+   "date": "2026-12-02T17:59:00+00:00"
+  },
+  {
+   "id": "gta6-steam",
+   "title": "Выход GTA 6 обрушил ноябрьскую выручку Steam",
+   "link": "https://lenta.ru/news/2026/12/02/gta6-steam/",
+   "category": "Наука и техника",
+   "date": "2026-12-02T17:49:18+00:00"
+  },
+  {
+   "id": "generalnyy-direktor-mok-pokinet-post",
+   "title": "Генеральный директор МОК покинет пост",
+   "link": "https://lenta.ru/news/2026/12/02/generalnyy-direktor-mok-pokinet-post/",
+   "category": "Спорт",
+   "date": "2026-12-02T17:48:48+00:00"
+  },
+  {
+   "id": "kiros-i-uilyams-mogut-poluchit-uayld-kard-na-australian-open",
+   "title": "Кирьос и Уильямс могут получить уайлд-кард на Australian Open",
+   "link": "https://lenta.ru/news/2026/12/02/kiros-i-uilyams-mogut-poluchit-uayld-kard-na-australian-open/",
+   "category": "Спорт",
+   "date": "2026-12-02T17:48:09+00:00"
+  },
+  {
+   "id": "perechisleno-vooruzhenie-rossiyskih-ohotnikov-za-amerikanskimi-hornet",
+   "title": "Перечислено вооружение российских охотников за американскими Hornet",
+   "link": "https://lenta.ru/news/2026/12/02/perechisleno-vooruzhenie-rossiyskih-ohotnikov-za-amerikanskimi-hornet/",
+   "category": "Наука и техника",
+   "date": "2026-12-02T17:47:15+00:00"
+  },
+  {
+   "id": "muzhchina-predstavilsya-taksistom-i-iznasiloval-turistku-v-evrope",
+   "title": "Мужчина представился таксистом и изнасиловал туристку в Европе",
+   "link": "https://lenta.ru/news/2026/12/02/muzhchina-predstavilsya-taksistom-i-iznasiloval-turistku-v-evrope/",
    "category": "Путешествия",
-   "date": "2026-12-02T00:30:37+00:00"
+   "date": "2026-12-02T17:40:06+00:00"
   },
   {
-   "id": "zhenschinam-nazvali-neozhidannye-plyusy-v-sekse-posle-40-let",
-   "title": "Женщинам назвали неожиданные плюсы в сексе после 40 лет",
-   "link": "https://lenta.ru/news/2026/12/02/zhenschinam-nazvali-neozhidannye-plyusy-v-sekse-posle-40-let/",
+   "id": "dietolog-nazval-samyy-poleznyy-buterbrod-na-zavtrak",
+   "title": "Диетолог назвал самый полезный бутерброд на завтрак",
+   "link": "https://lenta.ru/news/2026/12/03/dietolog-nazval-samyy-poleznyy-buterbrod-na-zavtrak/",
    "category": "Забота о себе",
-   "date": "2026-12-02T00:00:00+00:00"
+   "date": "2026-12-02T17:28:00+00:00"
   },
   {
-   "id": "devushka-vstretila-svoego-boyfrenda-v-magazine-i-v-tot-zhe-den-byla-zablokirovana",
-   "title": "Девушка встретила своего бойфренда в магазине и в тот же день была заблокирована",
-   "link": "https://lenta.ru/news/2026/12/02/devushka-vstretila-svoego-boyfrenda-v-magazine-i-v-tot-zhe-den-byla-zablokirovana/",
-   "category": "Интернет и СМИ",
-   "date": "2026-12-01T23:30:40+00:00"
-  },
-  {
-   "id": "nayden-neochevidnyy-faktor-zabolevaniy-desen",
-   "title": "Найден неочевидный фактор заболеваний десен",
-   "link": "https://lenta.ru/news/2026/12/02/nayden-neochevidnyy-faktor-zabolevaniy-desen/",
-   "category": "Наука и техника",
-   "date": "2026-12-01T23:00:09+00:00"
-  },
-  {
-   "id": "rossiyan-predosteregli-ot-stremleniya-provodit-otdyh-s-polzoy",
-   "title": "Россиян предостерегли от стремления проводить отдых с пользой",
-   "link": "https://lenta.ru/news/2026/12/02/rossiyan-predosteregli-ot-stremleniya-provodit-otdyh-s-polzoy/",
-   "category": "Забота о себе",
-   "date": "2026-12-01T22:53:29+00:00"
-  },
-  {
-   "id": "veroyatnost-razvitiya-ii-bez-uchastiya-cheloveka-otsenili",
-   "title": "Вероятность развития ИИ без участия человека оценили",
-   "link": "https://lenta.ru/news/2026/12/02/veroyatnost-razvitiya-ii-bez-uchastiya-cheloveka-otsenili/",
-   "category": "Интернет и СМИ",
-   "date": "2026-12-01T22:44:51+00:00"
-  },
-  {
-   "id": "v-rossii-otsenili-riski-utraty-kontrolya-nad-iskusstvennym-intellektom",
-   "title": "В России оценили риски утраты контроля над искусственным интеллектом",
-   "link": "https://lenta.ru/news/2026/12/02/v-rossii-otsenili-riski-utraty-kontrolya-nad-iskusstvennym-intellektom/",
-   "category": "Интернет и СМИ",
-   "date": "2026-12-01T22:21:03+00:00"
-  },
-  {
-   "id": "iskusstvennyy-intellekt-prishel-na-pomosch-hakeram",
-   "title": "Искусственный интеллект пришел на помощь хакерам",
-   "link": "https://lenta.ru/news/2026/12/02/iskusstvennyy-intellekt-prishel-na-pomosch-hakeram/",
-   "category": "Интернет и СМИ",
-   "date": "2026-12-01T22:12:29+00:00"
-  },
-  {
-   "id": "urolog-oproverg-mif-o-vkusovyh-retseptorah-v-odnom-intimnom-organe",
-   "title": "Уролог опроверг миф о вкусовых рецепторах в одном интимном органе",
-   "link": "https://lenta.ru/news/2026/12/02/urolog-oproverg-mif-o-vkusovyh-retseptorah-v-odnom-intimnom-organe/",
-   "category": "Забота о себе",
-   "date": "2026-12-01T22:03:02+00:00"
-  },
-  {
-   "id": "zenitchiki-otrabotayut-unichtozhenie-vozdushnyh-tseley-na-trenazhere-verba",
-   "title": "Зенитчики отработают уничтожение воздушных целей на тренажере «Верба»",
-   "link": "https://lenta.ru/news/2026/12/02/zenitchiki-otrabotayut-unichtozhenie-vozdushnyh-tseley-na-trenazhere-verba/",
-   "category": "Наука и техника",
-   "date": "2026-12-01T21:39:32+00:00"
-  },
-  {
-   "id": "kucherov-propustit-match-s-monrealem-iz-za-travmy",
-   "title": "Кучеров пропустит матч с «Монреалем» из-за травмы",
-   "link": "https://lenta.ru/news/2026/12/02/kucherov-propustit-match-s-monrealem-iz-za-travmy/",
-   "category": "Спорт",
-   "date": "2026-12-01T21:35:00+00:00"
-  },
-  {
-   "id": "premier-kanady-soobschil-o-kiberatake-na-pravitelstvennye-seti",
-   "title": "Премьер Канады сообщил о кибератаке на правительственные сети",
-   "link": "https://lenta.ru/news/2026/12/02/premier-kanady-soobschil-o-kiberatake-na-pravitelstvennye-seti/",
-   "category": "Интернет и СМИ",
-   "date": "2026-12-01T21:08:00+00:00"
-  },
-  {
-   "id": "long-himery",
-   "title": "«Ты никак не можешь быть их матерью». Кто такие женщины-химеры и почему ДНК-тесты отрицают их родство с собственными детьми?",
-   "link": "https://lenta.ru/news/2026/12/02/long-himery/",
-   "category": "Забота о себе",
-   "date": "2026-12-01T21:01:12+00:00"
-  },
-  {
-   "id": "na-zapade-osudili-zelenskogo-posle-ego-intervyu",
-   "title": "На Западе осудили Зеленского после его интервью",
-   "link": "https://lenta.ru/news/2026/12/02/na-zapade-osudili-zelenskogo-posle-ego-intervyu/",
-   "category": "Интернет и СМИ",
-   "date": "2026-12-01T20:59:00+00:00"
-  },
-  {
-   "id": "zhulin-rasskazal-o-hode-razbiratelstva-v-cas",
-   "title": "Жулин рассказал о ходе разбирательства в CAS",
-   "link": "https://lenta.ru/news/2026/12/01/zhulin-rasskazal-o-hode-razbiratelstva-v-cas/",
-   "category": "Спорт",
-   "date": "2026-12-01T20:40:00+00:00"
-  },
-  {
-   "id": "salavat-yulaev-obygral-ak-bars-v-zelenom-derbi",
-   "title": "«Салават Юлаев» обыграл «Ак Барс» в «зеленом дерби»",
-   "link": "https://lenta.ru/news/2026/12/01/salavat-yulaev-obygral-ak-bars-v-zelenom-derbi/",
-   "category": "Спорт",
-   "date": "2026-12-01T20:38:00+00:00"
-  },
-  {
-   "id": "ibu-naznachil-hozyaev-chempionatov-evropy-po-biatlonu",
-   "title": "IBU назначил хозяев чемпионатов Европы по биатлону",
-   "link": "https://lenta.ru/news/2026/12/01/ibu-naznachil-hozyaev-chempionatov-evropy-po-biatlonu/",
-   "category": "Спорт",
-   "date": "2026-12-01T20:37:00+00:00"
-  },
-  {
-   "id": "kaprizova-priznali-vtoroy-zvezdoy-mesyatsa-v-nhl",
-   "title": "Капризова признали второй звездой месяца в НХЛ",
-   "link": "https://lenta.ru/news/2026/12/01/kaprizova-priznali-vtoroy-zvezdoy-mesyatsa-v-nhl/",
-   "category": "Спорт",
-   "date": "2026-12-01T20:29:17+00:00"
-  },
-  {
-   "id": "sobchak-konstatirovala-smert-evropy-i-pozhalovalas-na-tvoryaschiysya-tam-bespredel",
-   "title": "Собчак констатировала «смерть Европы» и пожаловалась на творящийся там беспредел",
-   "link": "https://lenta.ru/news/2026/12/01/sobchak-konstatirovala-smert-evropy-i-pozhalovalas-na-tvoryaschiysya-tam-bespredel/",
-   "category": "Интернет и СМИ",
-   "date": "2026-12-01T20:19:00+00:00"
-  },
-  {
-   "id": "mask-ob-yasnil-nezhelanie-inoplanetyan-kontaktirovat-s-zemlyanami",
-   "title": "Маск объяснил нежелание инопланетян контактировать с землянами",
-   "link": "https://lenta.ru/news/2026/12/02/mask-ob-yasnil-nezhelanie-inoplanetyan-kontaktirovat-s-zemlyanami/",
-   "category": "Наука и техника",
-   "date": "2026-12-01T19:55:00+00:00"
-  },
-  {
-   "id": "zhivuschaya-v-ssha-rossiyskaya-blogersha-rasskazala-o-problemah-s-produktami",
-   "title": "Живущая в США российская блогерша рассказала о проблемах с продуктами",
-   "link": "https://lenta.ru/news/2026/12/01/zhivuschaya-v-ssha-rossiyskaya-blogersha-rasskazala-o-problemah-s-produktami/",
-   "category": "Интернет и СМИ",
-   "date": "2026-12-01T19:19:00+00:00"
-  },
-  {
-   "id": "rodnina-ob-yasnila-otsutstvie-prizovyh-mest-u-petrosyan-na-etapah-gran-pri",
-   "title": "Роднина объяснила отсутствие призовых мест у Петросян на этапах Гран-при",
-   "link": "https://lenta.ru/news/2026/12/01/rodnina-ob-yasnila-otsutstvie-prizovyh-mest-u-petrosyan-na-etapah-gran-pri/",
-   "category": "Спорт",
-   "date": "2026-12-01T19:08:00+00:00"
-  },
-  {
-   "id": "eks-trener-tsska-priznan-luchshim-nastavnikom-serbii",
-   "title": "Экс-тренер ЦСКА признан лучшим наставником Сербии",
-   "link": "https://lenta.ru/news/2026/12/01/eks-trener-tsska-priznan-luchshim-nastavnikom-serbii/",
-   "category": "Спорт",
-   "date": "2026-12-01T18:36:00+00:00"
-  },
-  {
-   "id": "macan-sdelal-zayavlenie-o-pervom-posle-dembelya-kontserte",
-   "title": "Macan сделал заявление о первом после дембеля концерте",
-   "link": "https://lenta.ru/news/2026/12/01/macan-sdelal-zayavlenie-o-pervom-posle-dembelya-kontserte/",
+   "id": "icegergert-ispolnil-mechtu-svoey-poklonnitsy",
+   "title": "Icegergert исполнил мечту своей поклонницы",
+   "link": "https://lenta.ru/news/2026/12/02/icegergert-ispolnil-mechtu-svoey-poklonnitsy/",
    "category": "Культура",
-   "date": "2026-12-01T18:33:00+00:00"
-  },
-  {
-   "id": "macan-sobral-anshlag-na-pervom-posle-dembelya-kontserte",
-   "title": "Macan собрал аншлаг на первом после дембеля концерте",
-   "link": "https://lenta.ru/news/2026/12/01/macan-sobral-anshlag-na-pervom-posle-dembelya-kontserte/",
-   "category": "Культура",
-   "date": "2026-12-01T18:22:00+00:00"
+   "date": "2026-12-02T17:24:32+00:00"
   }
  ]
 }
