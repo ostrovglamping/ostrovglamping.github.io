@@ -248,7 +248,7 @@ html, body, #root {
 
 
     <link rel="preload" as="script" href="/_expo/static/js/web/__expo-metro-runtime-37844bfe9405ed99797bdb43820a0459.js" />
-    <link rel="preload" as="script" href="/_expo/static/js/web/__common-d1a5cdb2e8dbe8192fb74d6d6861d038.js" />
+    <link rel="preload" as="script" href="/_expo/static/js/web/__common-21e4a939fb5419e4410de9e5bcbea8f1.js" />
     <link rel="preload" as="script" href="/_expo/static/js/web/entry-3e33ef24e39b3f8e18cc83e3a3a4fdb7.js" />
   </head>
 
@@ -275,7 +275,41 @@ html, body, #root {
       </div>
     </div>
 
-  <script src="/_expo/static/js/web/__expo-metro-runtime-37844bfe9405ed99797bdb43820a0459.js" defer></script><script src="/_expo/static/js/web/__common-d1a5cdb2e8dbe8192fb74d6d6861d038.js" defer></script><script src="/_expo/static/js/web/entry-3e33ef24e39b3f8e18cc83e3a3a4fdb7.js" defer></script>
+  <script src="/_expo/static/js/web/__expo-metro-runtime-37844bfe9405ed99797bdb43820a0459.js" defer></script><script src="/_expo/static/js/web/__common-21e4a939fb5419e4410de9e5bcbea8f1.js" defer></script><script src="/_expo/static/js/web/entry-3e33ef24e39b3f8e18cc83e3a3a4fdb7.js" defer></script>
+
+<script>
+/* Метка сборки: телефон не должен жить на старом кэше.
+   02.12.2026 владелец открыл личную ссылку гостя и попал на общую форму
+   входа: браузер отдал сборку, где входа по ссылке ещё не было. Сравниваем
+   метку из version.json (её берём без кэша) с той, что помним, и просим
+   index.html заново — с новым «?v=», чтобы браузер не подсунул старый. */
+(function () {
+  var KEY = 'ostrov-build';
+  var stored = '';
+  try { stored = localStorage.getItem(KEY) || ''; } catch (e) {}
+  try {
+    fetch('/version.json?t=' + Date.now(), { cache: 'no-store' })
+      .then(function (r) { return r.ok ? r.json() : null; })
+      .then(function (data) {
+        var fresh = data && data.version ? String(data.version) : '';
+        if (!fresh) return;
+        if (!stored) {
+          try { localStorage.setItem(KEY, fresh); } catch (e) {}
+          return;
+        }
+        if (fresh === stored) return;
+        try { localStorage.setItem(KEY, fresh); } catch (e) {}
+        var clean = location.search.replace(/([?&])v=[^&]*/g, '$1')
+                                    .replace(/[?&]$/, '');
+        var sep = clean ? '&' : '?';
+        location.replace(location.pathname + clean + sep + 'v='
+                         + encodeURIComponent(fresh));
+      })
+      .catch(function () {});
+  } catch (e) {}
+})();
+</script>
+
 
 <script>
 (function () {
@@ -304,9 +338,13 @@ html, body, #root {
      застывший кадр включаем только если после t= стоит именно число. */
   var TEST_FRAME = /^[0-9]+([.][0-9]+)?$/;
   var FROM_LINK = /[?&]t=([^&#]+)/;
+  var FROM_PATH = /\/g\/([A-Za-z0-9][A-Za-z0-9-]{3,})/;
   var inAddress = FROM_LINK.exec(location.search);
   var inReferrer = FROM_LINK.exec(document.referrer || '');
+  var inPath = FROM_PATH.exec(location.pathname || '');
   var ownCode = inAddress ? inAddress[1] : '';
+  /* Код из адреса /g/КОД: так приходит ссылка из СМС с 27.11.2026. */
+  var pathCode = inPath ? inPath[1] : '';
   var FREEZE = ownCode && TEST_FRAME.test(ownCode) ? parseFloat(ownCode) : NaN;
   var still = !isFinite(FREEZE) && window.matchMedia &&
               window.matchMedia('(prefers-reduced-motion: reduce)').matches;
@@ -315,8 +353,8 @@ html, body, #root {
      к делу. Внутри страницы Tilda адрес с параметром приходит
      в referrer. */
   var guestCode = ownCode && !TEST_FRAME.test(ownCode) ? ownCode
-    : (inReferrer && !TEST_FRAME.test(inReferrer[1])
-       ? inReferrer[1] : '');
+    : (pathCode || (inReferrer && !TEST_FRAME.test(inReferrer[1])
+       ? inReferrer[1] : ''));
   if (guestCode) {
     FLIGHT = 1.2;   /* секунды: короткий подлёт вместо круга */
     HOLD = 3000;    /* дольше трёх секунд заставка не держится */
@@ -324,6 +362,7 @@ html, body, #root {
        параметра, а из sessionStorage приложение его достанет
        (см. src/lib/guestLink.ts). */
     try { sessionStorage.setItem('ostrov-guest-code', guestCode); } catch (e) {}
+    try { localStorage.setItem('ostrov-guest-code-keep', guestCode); } catch (e) {}
   }
 
   function num(v) { return (v < 0 ? 0 : v > 1 ? 1 : v); }
