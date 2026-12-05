@@ -1,14 +1,98 @@
 {
  "source": "Lenta.ru",
- "updated": "2026-12-04T19:29:53.255172+00:00",
+ "updated": "2026-12-05T02:08:34.499238+00:00",
  "count": 25,
  "items": [
+  {
+   "id": "v-kitae-voshitilis-otvetom-zaharovoy-na-zhelaniya-evropy",
+   "title": "В Китае восхитились ответом Захаровой на желания Европы",
+   "link": "https://lenta.ru/news/2026/12/05/v-kitae-voshitilis-otvetom-zaharovoy-na-zhelaniya-evropy/",
+   "category": "Интернет и СМИ",
+   "date": "2026-12-05T00:56:05+00:00"
+  },
+  {
+   "id": "tramp-posmertno-pomiloval-dzhazovuyu-pevitsu",
+   "title": "Трамп посмертно помиловал джазовую певицу",
+   "link": "https://lenta.ru/news/2026/12/05/tramp-posmertno-pomiloval-dzhazovuyu-pevitsu/",
+   "category": "Культура",
+   "date": "2026-12-05T00:08:46+00:00"
+  },
+  {
+   "id": "vrach-otsenila-opasnost-rezkih-skachkov-atmosfernogo-davleniya",
+   "title": "Врач оценила опасность резких скачков атмосферного давления",
+   "link": "https://lenta.ru/news/2026/12/05/vrach-otsenila-opasnost-rezkih-skachkov-atmosfernogo-davleniya/",
+   "category": "Забота о себе",
+   "date": "2026-12-04T22:07:59+00:00"
+  },
+  {
+   "id": "stalo-izvestno-o-popytke-kitaya-unichtozhit-zapuschennuyu-s-zemli-raketu-iz-kosmosa",
+   "title": "Стало известно о попытке Китая уничтожить запущенную с Земли ракету из космоса",
+   "link": "https://lenta.ru/news/2026/12/05/stalo-izvestno-o-popytke-kitaya-unichtozhit-zapuschennuyu-s-zemli-raketu-iz-kosmosa/",
+   "category": "Наука и техника",
+   "date": "2026-12-04T21:50:36+00:00"
+  },
+  {
+   "id": "psiholog-sravnila-beskonechnuyu-prokrutku-sotsialnyh-setey-s-igroy-v-avtomatah",
+   "title": "Психолог сравнила бесконечную прокрутку социальных сетей с игрой в автоматах",
+   "link": "https://lenta.ru/news/2026/12/05/psiholog-sravnila-beskonechnuyu-prokrutku-sotsialnyh-setey-s-igroy-v-avtomatah/",
+   "category": "Забота о себе",
+   "date": "2026-12-04T21:29:00+00:00"
+  },
+  {
+   "id": "ronaldu-zabil-988-y-gol-v-kariere",
+   "title": "Роналду забил 988-й гол в карьере",
+   "link": "https://lenta.ru/news/2026/12/04/ronaldu-zabil-988-y-gol-v-kariere/",
+   "category": "Спорт",
+   "date": "2026-12-04T21:03:12+00:00"
+  },
+  {
+   "id": "rossiyanam-rasskazali-ob-osobennostyah-novogo-varianta-koronavirusa",
+   "title": "Россиянам рассказали об особенностях нового варианта коронавируса",
+   "link": "https://lenta.ru/news/2026/12/04/rossiyanam-rasskazali-ob-osobennostyah-novogo-varianta-koronavirusa/",
+   "category": "Забота о себе",
+   "date": "2026-12-04T20:45:00+00:00"
+  },
+  {
+   "id": "populyarnyy-rossiyskiy-komik-ob-yasnil-nezhelanie-otpuskat-zhenu-v-nochnoy-klub-i-za-granitsu",
+   "title": "Популярный российский комик объяснил нежелание отпускать жену в ночной клуб и за границу",
+   "link": "https://lenta.ru/news/2026/12/04/populyarnyy-rossiyskiy-komik-ob-yasnil-nezhelanie-otpuskat-zhenu-v-nochnoy-klub-i-za-granitsu/",
+   "category": "Интернет и СМИ",
+   "date": "2026-12-04T20:17:00+00:00"
+  },
+  {
+   "id": "pochti-vse-igroki-sbornoy-ukrainy-po-voleybolu-popali-v-rozysk-ttsk",
+   "title": "Почти все игроки сборной Украины по волейболу попали в розыск ТЦК",
+   "link": "https://lenta.ru/news/2026/12/05/pochti-vse-igroki-sbornoy-ukrainy-po-voleybolu-popali-v-rozysk-ttsk/",
+   "category": "Спорт",
+   "date": "2026-12-04T20:01:00+00:00"
+  },
+  {
+   "id": "postradavshaya-v-pozhare-olimpiyskaya-chempionka-shurochkina-perenesla-operatsiyu",
+   "title": "Пострадавшая в пожаре олимпийская чемпионка Шурочкина перенесла операцию",
+   "link": "https://lenta.ru/news/2026/12/04/postradavshaya-v-pozhare-olimpiyskaya-chempionka-shurochkina-perenesla-operatsiyu/",
+   "category": "Спорт",
+   "date": "2026-12-04T19:54:00+00:00"
+  },
+  {
+   "id": "krylya-sovetov-vyrvali-pobedu-u-dinamo-v-mahachkale",
+   "title": "«Крылья Советов» вырвали победу у «Динамо» в Махачкале",
+   "link": "https://lenta.ru/news/2026/12/04/krylya-sovetov-vyrvali-pobedu-u-dinamo-v-mahachkale/",
+   "category": "Спорт",
+   "date": "2026-12-04T19:37:00+00:00"
+  },
+  {
+   "id": "britanii-i-frantsii-napomnili-o-moschi-rossiyskogo-oruzhiya",
+   "title": "Британии и Франции напомнили о мощи российского оружия",
+   "link": "https://lenta.ru/news/2026/12/04/britanii-i-frantsii-napomnili-o-moschi-rossiyskogo-oruzhiya/",
+   "category": "Интернет и СМИ",
+   "date": "2026-12-04T19:36:00+00:00"
+  },
   {
    "id": "rossiyanam-rasskazali-ob-opasnosti-morozov-dlya-staryh-akkumulyatorov",
    "title": "Россиянам рассказали об опасности морозов для старых аккумуляторов",
    "link": "https://lenta.ru/news/2026/12/04/rossiyanam-rasskazali-ob-opasnosti-morozov-dlya-staryh-akkumulyatorov/",
    "category": "Авто",
-   "date": "2026-12-04T19:20:53+00:00"
+   "date": "2026-12-04T19:20:00+00:00"
   },
   {
    "id": "hovanskiy-vstupilsya-za-dzharahova-posle-obvineniy-v-seksualnom-nasilii",
@@ -93,90 +177,6 @@
    "link": "https://lenta.ru/news/2026/12/04/haliullin-vyigral-yuniorskiy-turnir-ice-classic-v-budapeshte/",
    "category": "Спорт",
    "date": "2026-12-04T17:38:28+00:00"
-  },
-  {
-   "id": "arenu-ska-vtoroy-raz-za-dva-dnya-pereimenovali",
-   "title": "Арену СКА второй раз за два дня переименовали",
-   "link": "https://lenta.ru/news/2026/12/04/arenu-ska-vtoroy-raz-za-dva-dnya-pereimenovali/",
-   "category": "Спорт",
-   "date": "2026-12-04T17:36:22+00:00"
-  },
-  {
-   "id": "didieloran-vyigrala-sprint-na-alpiyskom-kubke-v-gomse",
-   "title": "Дидьелоран выиграла спринт на Альпийском кубке в Гомсе",
-   "link": "https://lenta.ru/news/2026/12/04/didieloran-vyigrala-sprint-na-alpiyskom-kubke-v-gomse/",
-   "category": "Спорт",
-   "date": "2026-12-04T17:35:41+00:00"
-  },
-  {
-   "id": "uehavshaya-iz-rossii-zvezda-dnya-vyborov-vyshla-na-svyaz-iz-ssha",
-   "title": "Уехавшая из России звезда «Дня радио» вышла на связь из США",
-   "link": "https://lenta.ru/news/2026/12/04/uehavshaya-iz-rossii-zvezda-dnya-vyborov-vyshla-na-svyaz-iz-ssha/",
-   "category": "Культура",
-   "date": "2026-12-04T17:33:00+00:00"
-  },
-  {
-   "id": "real-i-barselona-uznali-sopernikov-po-kubku-ispanii",
-   "title": "«Реал» и «Барселона» узнали соперников по Кубку Испании",
-   "link": "https://lenta.ru/news/2026/12/04/real-i-barselona-uznali-sopernikov-po-kubku-ispanii/",
-   "category": "Спорт",
-   "date": "2026-12-04T17:22:54+00:00"
-  },
-  {
-   "id": "lolita-rasskazala-ob-izmenah-i-krizise-v-otnosheniyah-s-tsekalo",
-   "title": "Лолита рассказала об изменах и кризисе в отношениях с Цекало",
-   "link": "https://lenta.ru/news/2026/12/04/lolita-rasskazala-ob-izmenah-i-krizise-v-otnosheniyah-s-tsekalo/",
-   "category": "Культура",
-   "date": "2026-12-04T17:19:00+00:00"
-  },
-  {
-   "id": "v-travah-i-spetsiyah-obnaruzhili-poleznye-dlya-zdorovya-mozga-veschestva",
-   "title": "В травах и специях обнаружили полезные для здоровья мозга вещества",
-   "link": "https://lenta.ru/news/2026/12/04/v-travah-i-spetsiyah-obnaruzhili-poleznye-dlya-zdorovya-mozga-veschestva/",
-   "category": "Наука и техника",
-   "date": "2026-12-04T17:18:46+00:00"
-  },
-  {
-   "id": "dibrov-snizil-tsenu-na-novogodniy-korporativ-na-milliony-rubley",
-   "title": "Дибров снизил цену на новогодний корпоратив на миллионы рублей",
-   "link": "https://lenta.ru/news/2026/12/04/dibrov-snizil-tsenu-na-novogodniy-korporativ-na-milliony-rubley/",
-   "category": "Интернет и СМИ",
-   "date": "2026-12-04T17:13:00+00:00"
-  },
-  {
-   "id": "psiholog-ob-yasnila-nezhelanie-otvechat-na-soobscheniya-i-zvonki",
-   "title": "Психолог объяснила нежелание отвечать на сообщения и звонки",
-   "link": "https://lenta.ru/news/2026/12/04/psiholog-ob-yasnila-nezhelanie-otvechat-na-soobscheniya-i-zvonki/",
-   "category": "Забота о себе",
-   "date": "2026-12-04T17:11:53+00:00"
-  },
-  {
-   "id": "muzhchina-nokautiroval-vozlyublennogo-turistki-i-iznasiloval-ee-v-ssha",
-   "title": "Мужчина нокаутировал возлюбленного туристки и изнасиловал ее в США",
-   "link": "https://lenta.ru/news/2026/12/04/muzhchina-nokautiroval-vozlyublennogo-turistki-i-iznasiloval-ee-v-ssha/",
-   "category": "Путешествия",
-   "date": "2026-12-04T17:05:00+00:00"
-  },
-  {
-   "id": "tesla-ugodila-v-sudebnoe-razbiratelstvo-s-millionnymi-poteryami-iz-za-rasizma",
-   "title": "Tesla угодила в судебное разбирательство с миллионными потерями из-за расизма",
-   "link": "https://lenta.ru/news/2026/12/04/tesla-ugodila-v-sudebnoe-razbiratelstvo-s-millionnymi-poteryami-iz-za-rasizma/",
-   "category": "Авто",
-   "date": "2026-12-04T16:52:00+00:00"
-  },
-  {
-   "id": "eks-futbolist-spartaka-vystupil-s-poslednim-slovom-po-delu-o-kontrabande-narkotikov",
-   "title": "Экс-футболист «Спартака» выступил с последним словом по делу о контрабанде наркотиков",
-   "link": "https://lenta.ru/news/2026/12/04/eks-futbolist-spartaka-vystupil-s-poslednim-slovom-po-delu-o-kontrabande-narkotikov/",
-   "category": "Спорт",
-   "date": "2026-12-04T16:46:00+00:00"
-  },
-  {
-   "id": "direktor-korolevoy-vyskazalas-ob-uchastii-artistki-v-golubom-ogonke",
-   "title": "Директор Королевой высказалась об участии артистки в «Голубом огоньке»",
-   "link": "https://lenta.ru/news/2026/12/04/direktor-korolevoy-vyskazalas-ob-uchastii-artistki-v-golubom-ogonke/",
-   "category": "Культура",
-   "date": "2026-12-04T16:43:35+00:00"
   }
  ]
 }
