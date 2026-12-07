@@ -1,8 +1,85 @@
 {
  "source": "Lenta.ru",
- "updated": "2026-12-06T18:22:12.217836+00:00",
+ "updated": "2026-12-07T00:46:00.652655+00:00",
  "count": 25,
  "items": [
+  {
+   "id": "zhenschinam-i-muzhchinam-nazvali-protivopokazaniya-k-oralnomu-seksu",
+   "title": "Женщинам и мужчинам назвали противопоказания к оральному сексу",
+   "link": "https://lenta.ru/news/2026/12/07/zhenschinam-i-muzhchinam-nazvali-protivopokazaniya-k-oralnomu-seksu/",
+   "category": "Забота о себе",
+   "date": "2026-12-07T00:01:09+00:00"
+  },
+  {
+   "id": "v-turtsii-predlozhili-alternativu-vse-vklyucheno",
+   "title": "В Турции предложили альтернативу «все включено»",
+   "link": "https://lenta.ru/news/2026/12/07/v-turtsii-predlozhili-alternativu-vse-vklyucheno/",
+   "category": "Путешествия",
+   "date": "2026-12-07T00:00:00+00:00"
+  },
+  {
+   "id": "umer-guru-muzykalnogo-minimalizma",
+   "title": "Умер гуру музыкального минимализма",
+   "link": "https://lenta.ru/news/2026/12/07/umer-guru-muzykalnogo-minimalizma/",
+   "category": "Культура",
+   "date": "2026-12-06T23:55:00+00:00"
+  },
+  {
+   "id": "devushka-snyala-kolgotki-posle-dlinnogo-dnya-i-nezamedlitelno-prishla-v-uzhas",
+   "title": "Девушка сняла колготки после длинного дня и незамедлительно пришла в ужас",
+   "link": "https://lenta.ru/news/2026/12/07/devushka-snyala-kolgotki-posle-dlinnogo-dnya-i-nezamedlitelno-prishla-v-uzhas/",
+   "category": "Интернет и СМИ",
+   "date": "2026-12-06T23:31:27+00:00"
+  },
+  {
+   "id": "nayden-sposob-predotvrascheniya-tyazhelyh-oslozhneniy-diabeta",
+   "title": "Найден способ предотвращения тяжелых осложнений диабета",
+   "link": "https://lenta.ru/news/2026/12/07/nayden-sposob-predotvrascheniya-tyazhelyh-oslozhneniy-diabeta/",
+   "category": "Наука и техника",
+   "date": "2026-12-06T23:01:02+00:00"
+  },
+  {
+   "id": "muzhchina-vstretil-oderzhimuyu-odnim-aspektom-muzhskogo-orgazma-devushku-i-zadalsya-voprosom",
+   "title": "Мужчина встретил одержимую одним аспектом мужского оргазма девушку и задался вопросом",
+   "link": "https://lenta.ru/news/2026/12/07/muzhchina-vstretil-oderzhimuyu-odnim-aspektom-muzhskogo-orgazma-devushku-i-zadalsya-voprosom/",
+   "category": "Забота о себе",
+   "date": "2026-12-06T22:01:05+00:00"
+  },
+  {
+   "id": "muzhchina-vyshel-iz-zapoya-i-obnaruzhil-strannyy-predmet-u-sebya-v-karmane",
+   "title": "Мужчина вышел из запоя и обнаружил странный предмет у себя в кармане",
+   "link": "https://lenta.ru/news/2026/12/07/muzhchina-vyshel-iz-zapoya-i-obnaruzhil-strannyy-predmet-u-sebya-v-karmane/",
+   "category": "Интернет и СМИ",
+   "date": "2026-12-06T22:00:34+00:00"
+  },
+  {
+   "id": "v-effektivnosti-cheshskih-skyfox-protiv-dronov-usomnilis",
+   "title": "В эффективности чешских Skyfox против дронов усомнились",
+   "link": "https://lenta.ru/news/2026/12/07/v-effektivnosti-cheshskih-skyfox-protiv-dronov-usomnilis/",
+   "category": "Наука и техника",
+   "date": "2026-12-06T21:35:30+00:00"
+  },
+  {
+   "id": "futbolist-poluchil-krasnuyu-kartochku-iz-za-neobychnogo-zhestokogo-deystviya",
+   "title": "Футболист получил красную карточку из-за необычного жестокого действия",
+   "link": "https://lenta.ru/news/2026/12/06/futbolist-poluchil-krasnuyu-kartochku-iz-za-neobychnogo-zhestokogo-deystviya/",
+   "category": "Спорт",
+   "date": "2026-12-06T20:30:10+00:00"
+  },
+  {
+   "id": "v-roskachestve-dali-sovety-po-vyboru-mandarinov",
+   "title": "В Роскачестве дали советы по выбору мандаринов",
+   "link": "https://lenta.ru/news/2026/12/06/v-roskachestve-dali-sovety-po-vyboru-mandarinov/",
+   "category": "Забота о себе",
+   "date": "2026-12-06T19:33:00+00:00"
+  },
+  {
+   "id": "rossiyan-predupredili-o-moshennichestve-s-meditsinskoy-temoy",
+   "title": "Россиян предупредили о мошенничестве с медицинской темой",
+   "link": "https://lenta.ru/news/2026/12/06/rossiyan-predupredili-o-moshennichestve-s-meditsinskoy-temoy/",
+   "category": "Интернет и СМИ",
+   "date": "2026-12-06T18:38:00+00:00"
+  },
   {
    "id": "sbornaya-rossii-po-plavaniyu-pobila-svoy-rekord-po-medalyam-na-chempionate-mira",
    "title": "Сборная России по плаванию побила свой рекорд по медалям на чемпионате мира",
@@ -100,83 +177,6 @@
    "link": "https://lenta.ru/news/2026/12/06/marshan-pobil-mirovoy-rekord-obygrav-borodina-v-pekine/",
    "category": "Спорт",
    "date": "2026-12-06T11:34:24+00:00"
-  },
-  {
-   "id": "nelyubova-vyigrala-turnir-serii-chellendzher-v-zagrebe",
-   "title": "Нелюбова выиграла турнир серии «Челленджер» в Загребе",
-   "link": "https://lenta.ru/news/2026/12/06/nelyubova-vyigrala-turnir-serii-chellendzher-v-zagrebe/",
-   "category": "Спорт",
-   "date": "2026-12-06T11:33:24+00:00"
-  },
-  {
-   "id": "dyuzhev-zayavil-o-pomeshavshey-emu-zaschischat-rodinu-zhene",
-   "title": "Дюжев заявил о помешавшей ему защищать Родину жене",
-   "link": "https://lenta.ru/news/2026/12/06/dyuzhev-zayavil-o-pomeshavshey-emu-zaschischat-rodinu-zhene/",
-   "category": "Культура",
-   "date": "2026-12-06T10:55:00+00:00"
-  },
-  {
-   "id": "sud-moskvy-otklonil-isk-naslednikov-bulgakova-na-33-9-mln-rubley",
-   "title": "Суд Москвы отклонил иск наследников Булгакова на 33,9 миллиона рублей",
-   "link": "https://lenta.ru/news/2026/12/06/sud-moskvy-otklonil-isk-naslednikov-bulgakova-na-33-9-mln-rubley/",
-   "category": "Культура",
-   "date": "2026-12-06T10:53:00+00:00"
-  },
-  {
-   "id": "leps-rasskazal-o-samom-neobychnom-korporative-s-molodenkimi-devochkami",
-   "title": "Лепс рассказал о самом необычном корпоративе с молоденькими девочками",
-   "link": "https://lenta.ru/news/2026/12/06/leps-rasskazal-o-samom-neobychnom-korporative-s-molodenkimi-devochkami/",
-   "category": "Культура",
-   "date": "2026-12-06T10:53:00+00:00"
-  },
-  {
-   "id": "mostovoy-sprognoziroval-ishod-matcha-mezhdu-spartakom-i-dinamo",
-   "title": "Мостовой спрогнозировал исход матча между «Спартаком» и «Динамо»",
-   "link": "https://lenta.ru/news/2026/12/06/mostovoy-sprognoziroval-ishod-matcha-mezhdu-spartakom-i-dinamo/",
-   "category": "Спорт",
-   "date": "2026-12-06T10:49:45+00:00"
-  },
-  {
-   "id": "doktor-myasnikov-ruhnul-v-efire-i-zastavil-zriteley-raskryt-rot-ot-neozhidannosti",
-   "title": "Доктор Мясников рухнул в эфире и заставил зрителей раскрыть рот от неожиданности",
-   "link": "https://lenta.ru/news/2026/12/06/doktor-myasnikov-ruhnul-v-efire-i-zastavil-zriteley-raskryt-rot-ot-neozhidannosti/",
-   "category": "Интернет и СМИ",
-   "date": "2026-12-06T10:30:00+00:00"
-  },
-  {
-   "id": "izvestnaya-rossiyskaya-aktrisa-rodila-perventsa-v-44-goda",
-   "title": "Известная российская актриса родила первенца в 44 года",
-   "link": "https://lenta.ru/news/2026/12/06/izvestnaya-rossiyskaya-aktrisa-rodila-perventsa-v-44-goda/",
-   "category": "Культура",
-   "date": "2026-12-06T10:00:00+00:00"
-  },
-  {
-   "id": "kontsert-rossiyskogo-komika-otmenili-v-tadzhikistane-iz-za-seks-skandala",
-   "title": "Концерт российского комика отменили в Таджикистане из-за секс-скандала",
-   "link": "https://lenta.ru/news/2026/12/06/kontsert-rossiyskogo-komika-otmenili-v-tadzhikistane-iz-za-seks-skandala/",
-   "category": "Интернет и СМИ",
-   "date": "2026-12-06T09:52:00+00:00"
-  },
-  {
-   "id": "kosmonavt-probezhal-na-mks-marafon",
-   "title": "Космонавт пробежал на МКС марафон",
-   "link": "https://lenta.ru/news/2026/12/06/kosmonavt-probezhal-na-mks-marafon/",
-   "category": "Наука и техника",
-   "date": "2026-12-06T09:48:00+00:00"
-  },
-  {
-   "id": "sem-stran-potrebovali-lishit-rossiyskih-tennisistov-prava-vystupat-v-evrope",
-   "title": "Семь стран потребовали лишить российских теннисистов права выступать в Европе",
-   "link": "https://lenta.ru/news/2026/12/06/sem-stran-potrebovali-lishit-rossiyskih-tennisistov-prava-vystupat-v-evrope/",
-   "category": "Спорт",
-   "date": "2026-12-06T09:45:00+00:00"
-  },
-  {
-   "id": "zhivuschiy-v-rossii-gollandets-opisal-odnu-svoyu-privychku-frazoy-pugaet-russkih",
-   "title": "Живущий в России голландец описал одну свою привычку фразой «пугает русских»",
-   "link": "https://lenta.ru/news/2026/12/06/zhivuschiy-v-rossii-gollandets-opisal-odnu-svoyu-privychku-frazoy-pugaet-russkih/",
-   "category": "Путешествия",
-   "date": "2026-12-06T09:30:00+00:00"
   }
  ]
 }
