@@ -1,182 +1,182 @@
 {
  "source": "Lenta.ru",
- "updated": "2026-12-16T09:00:43.754189+00:00",
+ "updated": "2026-12-16T19:42:42.996628+00:00",
  "count": 25,
  "items": [
   {
-   "id": "tank-800-zametili-na-testah-s-novym-salonom",
-   "title": "Tank 800 заметили на тестах с новым салоном",
-   "link": "https://lenta.ru/news/2026/12/16/tank-800-zametili-na-testah-s-novym-salonom/",
-   "category": "Авто",
-   "date": "2026-12-16T08:54:17+00:00"
-  },
-  {
-   "id": "kitay-zapustil-raketu-kinetica-1-s-dvumya-sputnikami",
-   "title": "Китай запустил ракету Kinetica-1 с двумя спутниками",
-   "link": "https://lenta.ru/news/2026/12/16/kitay-zapustil-raketu-kinetica-1-s-dvumya-sputnikami/",
-   "category": "Наука и техника",
-   "date": "2026-12-16T08:53:53+00:00"
-  },
-  {
-   "id": "dolina-otvetila-na-sluhi-o-buduschih-memuarah",
-   "title": "Долина ответила на слухи о будущих мемуарах",
-   "link": "https://lenta.ru/news/2026/12/16/dolina-otvetila-na-sluhi-o-buduschih-memuarah/",
-   "category": "Культура",
-   "date": "2026-12-16T08:49:00+00:00"
-  },
-  {
-   "id": "mok-sdelal-zayavlenie-o-sanktsiyah-evrosoyuza-protiv-rossiyskih-sportsmenov",
-   "title": "МОК сделал заявление о санкциях Евросоюза против российских спортсменов",
-   "link": "https://lenta.ru/news/2026/12/16/mok-sdelal-zayavlenie-o-sanktsiyah-evrosoyuza-protiv-rossiyskih-sportsmenov/",
-   "category": "Спорт",
-   "date": "2026-12-16T08:34:00+00:00"
-  },
-  {
-   "id": "nazvan-neochevidnyy-ovosch-dlya-snizheniya-urovnya-holesterina",
-   "title": "Назван неочевидный овощ для снижения уровня холестерина",
-   "link": "https://lenta.ru/news/2026/12/16/nazvan-neochevidnyy-ovosch-dlya-snizheniya-urovnya-holesterina/",
-   "category": "Забота о себе",
-   "date": "2026-12-16T08:32:03+00:00"
-  },
-  {
-   "id": "protect",
-   "title": "Названы нуждающиеся в защите от скачков напряжения устройства",
-   "link": "https://lenta.ru/news/2026/12/16/protect/",
-   "category": "Наука и техника",
-   "date": "2026-12-16T08:30:00+00:00"
-  },
-  {
-   "id": "shveytsarskiy-sud-oproverg-poluchenie-apellyatsii-fhr",
-   "title": "Швейцарский суд опроверг получение апелляции ФХР",
-   "link": "https://lenta.ru/news/2026/12/16/shveytsarskiy-sud-oproverg-poluchenie-apellyatsii-fhr/",
-   "category": "Спорт",
-   "date": "2026-12-16T08:25:26+00:00"
-  },
-  {
-   "id": "yamal-stal-samym-dorogim-futbolistom",
-   "title": "Ямаль стал самым дорогим футболистом",
-   "link": "https://lenta.ru/news/2026/12/16/yamal-stal-samym-dorogim-futbolistom/",
-   "category": "Спорт",
-   "date": "2026-12-16T08:23:00+00:00"
-  },
-  {
-   "id": "tanashev-vpervye-vozglavil-reyting-arbitrov-rfs",
-   "title": "Танашев впервые возглавил рейтинг арбитров РФС",
-   "link": "https://lenta.ru/news/2026/12/16/tanashev-vpervye-vozglavil-reyting-arbitrov-rfs/",
-   "category": "Спорт",
-   "date": "2026-12-16T08:22:19+00:00"
-  },
-  {
-   "id": "uefa-i-partnery-prinyali-rezolyutsiyu-ob-otdyhe-futbolistov",
-   "title": "УЕФА и партнеры приняли резолюцию об отдыхе футболистов",
-   "link": "https://lenta.ru/news/2026/12/16/uefa-i-partnery-prinyali-rezolyutsiyu-ob-otdyhe-futbolistov/",
-   "category": "Спорт",
-   "date": "2026-12-16T08:21:21+00:00"
-  },
-  {
-   "id": "v-rossiyskom-regione-vystavili-na-prodazhu-pochti-novyy-zaz",
-   "title": "В российском регионе выставили на продажу почти новый ЗАЗ",
-   "link": "https://lenta.ru/news/2026/12/16/v-rossiyskom-regione-vystavili-na-prodazhu-pochti-novyy-zaz/",
-   "category": "Авто",
-   "date": "2026-12-16T08:20:36+00:00"
-  },
-  {
-   "id": "messi-tretiy-god-podryad-priznan-luchshim-igrokom-mls",
-   "title": "Месси третий год подряд признан лучшим игроком МЛС",
-   "link": "https://lenta.ru/news/2026/12/16/messi-tretiy-god-podryad-priznan-luchshim-igrokom-mls/",
-   "category": "Спорт",
-   "date": "2026-12-16T08:18:16+00:00"
-  },
-  {
-   "id": "otar-kushanashvili-vstupilsya-za-otmenennogo-scherbakova",
-   "title": "Отар Кушанашвили вступился за отмененного Щербакова",
-   "link": "https://lenta.ru/news/2026/12/16/otar-kushanashvili-vstupilsya-za-otmenennogo-scherbakova/",
+   "id": "skabeeva-ulichila-makrona-v-strahe-pered-putinym",
+   "title": "Скабеева уличила Макрона в страхе перед Путиным",
+   "link": "https://lenta.ru/news/2026/12/16/skabeeva-ulichila-makrona-v-strahe-pered-putinym/",
    "category": "Интернет и СМИ",
-   "date": "2026-12-16T08:10:31+00:00"
+   "date": "2026-12-16T19:15:00+00:00"
   },
   {
-   "id": "udarivshaya-po-mostu-v-zone-svo-tyazhelaya-rossiyskaya-geran-okazalas-pelargoniey",
-   "title": "Ударившая по мосту в зоне СВО тяжелая российская «Герань» оказалась «Пеларгонией»",
-   "link": "https://lenta.ru/news/2026/12/16/udarivshaya-po-mostu-v-zone-svo-tyazhelaya-rossiyskaya-geran-okazalas-pelargoniey/",
+   "id": "v-evrope-predupredili-o-riske-masshtabnyh-kiberatak-v-novogodnie-prazdniki",
+   "title": "В Европе предупредили о риске масштабных кибератак в новогодние праздники",
+   "link": "https://lenta.ru/news/2026/12/16/v-evrope-predupredili-o-riske-masshtabnyh-kiberatak-v-novogodnie-prazdniki/",
+   "category": "Интернет и СМИ",
+   "date": "2026-12-16T19:08:00+00:00"
+  },
+  {
+   "id": "stalo-izvestno-o-zapuske-gigafabriki-akkumulyatorov-pod-kaliningradom",
+   "title": "Стало известно о запуске гигафабрики аккумуляторов под Калининградом",
+   "link": "https://lenta.ru/news/2026/12/16/stalo-izvestno-o-zapuske-gigafabriki-akkumulyatorov-pod-kaliningradom/",
    "category": "Наука и техника",
-   "date": "2026-12-16T08:04:31+00:00"
+   "date": "2026-12-16T19:00:00+00:00"
   },
   {
-   "id": "otdyhayuschim-vo-vietname-i-tailande-rossiyanam-sdelali-vazhnoe-preduprezhdenie",
-   "title": "Отдыхающим во Вьетнаме и Таиланде россиянам сделали важное предупреждение",
-   "link": "https://lenta.ru/news/2026/12/16/otdyhayuschim-vo-vietname-i-tailande-rossiyanam-sdelali-vazhnoe-preduprezhdenie/",
+   "id": "rukovodstvo-pervogo-kanala-vstretilo-osvobozhdennogo-v-ssha-zhurnalista",
+   "title": "Руководство Первого канала встретило освобожденного в США журналиста",
+   "link": "https://lenta.ru/news/2026/12/16/rukovodstvo-pervogo-kanala-vstretilo-osvobozhdennogo-v-ssha-zhurnalista/",
+   "category": "Интернет и СМИ",
+   "date": "2026-12-16T18:50:00+00:00"
+  },
+  {
+   "id": "rezhisser-inoagent-zvyagintsev-poluchil-grazhdanstvo-moldavii",
+   "title": "Режиссер-иноагент Звягинцев получил гражданство Молдавии",
+   "link": "https://lenta.ru/news/2026/12/16/rezhisser-inoagent-zvyagintsev-poluchil-grazhdanstvo-moldavii/",
+   "category": "Культура",
+   "date": "2026-12-16T18:33:00+00:00"
+  },
+  {
+   "id": "goblin-zametil-demonstrativnyy-zhest-trampa-na-vstreche-liderov-g20",
+   "title": "Гоблин заметил «демонстративный жест» Трампа на встрече лидеров G20",
+   "link": "https://lenta.ru/news/2026/12/16/goblin-zametil-demonstrativnyy-zhest-trampa-na-vstreche-liderov-g20/",
+   "category": "Интернет и СМИ",
+   "date": "2026-12-16T18:15:00+00:00"
+  },
+  {
+   "id": "v-rossiyskom-regione-oprokinulsya-perevozivshiy-bolee-50-passazhirov-avtobus",
+   "title": "В российском регионе опрокинулся перевозивший более 50 пассажиров автобус",
+   "link": "https://lenta.ru/news/2026/12/16/v-rossiyskom-regione-oprokinulsya-perevozivshiy-bolee-50-passazhirov-avtobus/",
+   "category": "Авто",
+   "date": "2026-12-16T18:10:00+00:00"
+  },
+  {
+   "id": "vrach-predostereg-ot-pod-ema-srazu-posle-pervogo-zvonka-budilnika",
+   "title": "Врач предостерег от подъема сразу после первого звонка будильника",
+   "link": "https://lenta.ru/news/2026/12/16/vrach-predostereg-ot-pod-ema-srazu-posle-pervogo-zvonka-budilnika/",
+   "category": "Забота о себе",
+   "date": "2026-12-16T18:04:00+00:00"
+  },
+  {
+   "id": "samolet-smenil-kurs-iz-za-zapershegosya-v-tualete-s-zhenoy-passazhira",
+   "title": "Самолет сменил курс из-за запершегося в туалете с женой пассажира",
+   "link": "https://lenta.ru/news/2026/12/16/samolet-smenil-kurs-iz-za-zapershegosya-v-tualete-s-zhenoy-passazhira/",
    "category": "Путешествия",
-   "date": "2026-12-16T08:03:00+00:00"
+   "date": "2026-12-16T17:43:04+00:00"
   },
   {
-   "id": "aek-zainteresovalsya-molodym-zaschitnikom-tsska",
-   "title": "АЕК заинтересовался молодым защитником ЦСКА",
-   "link": "https://lenta.ru/news/2026/12/16/aek-zainteresovalsya-molodym-zaschitnikom-tsska/",
-   "category": "Спорт",
-   "date": "2026-12-16T07:59:27+00:00"
-  },
-  {
-   "id": "melnikova-dopustila-samostoyatelnoe-napisanie-muzyki-dlya-programm",
-   "title": "Мельникова допустила самостоятельное написание музыки для программ",
-   "link": "https://lenta.ru/news/2026/12/16/melnikova-dopustila-samostoyatelnoe-napisanie-muzyki-dlya-programm/",
-   "category": "Спорт",
-   "date": "2026-12-16T07:58:53+00:00"
-  },
-  {
-   "id": "umer-trener-po-boksu-baykov",
-   "title": "Умер тренер по боксу Байков",
-   "link": "https://lenta.ru/news/2026/12/16/umer-trener-po-boksu-baykov/",
-   "category": "Спорт",
-   "date": "2026-12-16T07:57:38+00:00"
-  },
-  {
-   "id": "tsska-zainteresovalsya-futbolistom-palmeyrasa-vitorom-roke",
-   "title": "ЦСКА заинтересовался футболистом «Палмейраса» Витором Роке",
-   "link": "https://lenta.ru/news/2026/12/16/tsska-zainteresovalsya-futbolistom-palmeyrasa-vitorom-roke/",
-   "category": "Спорт",
-   "date": "2026-12-16T07:56:52+00:00"
-  },
-  {
-   "id": "akron-rassmatrivaet-igdisamova-na-post-glavnogo-trenera",
-   "title": "«Акрон» рассматривает Игдисамова на пост главного тренера",
-   "link": "https://lenta.ru/news/2026/12/16/akron-rassmatrivaet-igdisamova-na-post-glavnogo-trenera/",
-   "category": "Спорт",
-   "date": "2026-12-16T07:56:13+00:00"
-  },
-  {
-   "id": "spartak-zadumal-provesti-mezhdunarodnyy-turnir-v-rossii",
-   "title": "«Спартак» задумал провести международный турнир в России",
-   "link": "https://lenta.ru/news/2026/12/16/spartak-zadumal-provesti-mezhdunarodnyy-turnir-v-rossii/",
-   "category": "Спорт",
-   "date": "2026-12-16T07:55:30+00:00"
-  },
-  {
-   "id": "pittsburg-razgromil-tampu-v-matche-regulyarnogo-chempionata-nhl",
-   "title": "«Питтсбург» разгромил «Тампу» в матче регулярного чемпионата НХЛ",
-   "link": "https://lenta.ru/news/2026/12/16/pittsburg-razgromil-tampu-v-matche-regulyarnogo-chempionata-nhl/",
-   "category": "Спорт",
-   "date": "2026-12-16T07:54:54+00:00"
-  },
-  {
-   "id": "rossiya-sozdast-obhodyaschiy-lyubuyu-pro-mobilnyy-kompleks",
-   "title": "Россия создаст обходящий любую ПРО мобильный комплекс",
-   "link": "https://lenta.ru/news/2026/12/16/rossiya-sozdast-obhodyaschiy-lyubuyu-pro-mobilnyy-kompleks/",
+   "id": "nazvan-sposob-sohranit-elastichnost-sosudov",
+   "title": "Назван способ сохранить эластичность сосудов",
+   "link": "https://lenta.ru/news/2026/12/16/nazvan-sposob-sohranit-elastichnost-sosudov/",
    "category": "Наука и техника",
-   "date": "2026-12-16T07:50:00+00:00"
+   "date": "2026-12-16T17:39:00+00:00"
   },
   {
-   "id": "ovechkin-priblizilsya-k-rekordu-grettski",
-   "title": "Овечкин приблизился к рекорду Гретцки",
-   "link": "https://lenta.ru/news/2026/12/16/ovechkin-priblizilsya-k-rekordu-grettski/",
-   "category": "Спорт",
-   "date": "2026-12-16T07:44:00+00:00"
+   "id": "v-rossii-prizvali-ne-davat-stsenu-gruppe-tatu",
+   "title": "В России призвали не давать сцену группе «Тату»",
+   "link": "https://lenta.ru/news/2026/12/16/v-rossii-prizvali-ne-davat-stsenu-gruppe-tatu/",
+   "category": "Культура",
+   "date": "2026-12-16T17:33:09+00:00"
   },
   {
-   "id": "detroyt-pereigral-los-andzheles",
-   "title": "«Детройт» переиграл «Лос-Анджелес»",
-   "link": "https://lenta.ru/news/2026/12/16/detroyt-pereigral-los-andzheles/",
-   "category": "Спорт",
-   "date": "2026-12-16T07:44:00+00:00"
+   "id": "menshikov-zayavil-ob-otvraschenii-iz-za-blogerskogo-skandala-s-nasiliem",
+   "title": "Меньшиков заявил об отвращении из-за блогерского скандала с насилием",
+   "link": "https://lenta.ru/news/2026/12/16/menshikov-zayavil-ob-otvraschenii-iz-za-blogerskogo-skandala-s-nasiliem/",
+   "category": "Культура",
+   "date": "2026-12-16T17:32:00+00:00"
+  },
+  {
+   "id": "nazvana-idealnaya-zamenu-mayonezu-na-novogodnem-stole",
+   "title": "Названа идеальная замена майонезу на новогоднем столе",
+   "link": "https://lenta.ru/news/2026/12/16/nazvana-idealnaya-zamenu-mayonezu-na-novogodnem-stole/",
+   "category": "Забота о себе",
+   "date": "2026-12-16T17:29:00+00:00"
+  },
+  {
+   "id": "putin-dast-pribavku-k-pensii-rezhisseru-filma-budte-moim-muzhem",
+   "title": "Путин даст прибавку к пенсии режиссеру фильма «Будьте моим мужем»",
+   "link": "https://lenta.ru/news/2026/12/16/putin-dast-pribavku-k-pensii-rezhisseru-filma-budte-moim-muzhem/",
+   "category": "Культура",
+   "date": "2026-12-16T17:22:00+00:00"
+  },
+  {
+   "id": "ikornyy-somelie-nazval-glavnye-oshibki-pri-pokupke-ikry-k-novomu-godu",
+   "title": "Икорный сомелье назвал главные ошибки при покупке икры к Новому году",
+   "link": "https://lenta.ru/news/2026/12/16/ikornyy-somelie-nazval-glavnye-oshibki-pri-pokupke-ikry-k-novomu-godu/",
+   "category": "Забота о себе",
+   "date": "2026-12-16T17:18:00+00:00"
+  },
+  {
+   "id": "goblin-nazval-detskim-sadom-povedenie-evropeyskih-liderov-na-g20",
+   "title": "Гоблин назвал детским садом поведение европейских лидеров на G20",
+   "link": "https://lenta.ru/news/2026/12/16/goblin-nazval-detskim-sadom-povedenie-evropeyskih-liderov-na-g20/",
+   "category": "Интернет и СМИ",
+   "date": "2026-12-16T17:18:00+00:00"
+  },
+  {
+   "id": "desyatiletniy-turist-ruhnul-s-gory-v-italii-i-ne-vyzhil",
+   "title": "Десятилетний турист рухнул с горы в Италии и не выжил",
+   "link": "https://lenta.ru/news/2026/12/16/desyatiletniy-turist-ruhnul-s-gory-v-italii-i-ne-vyzhil/",
+   "category": "Путешествия",
+   "date": "2026-12-16T17:11:00+00:00"
+  },
+  {
+   "id": "sedokova-zayavila-ob-ustalosti-ot-travli-i-straha",
+   "title": "Седокова заявила об усталости от травли и страха",
+   "link": "https://lenta.ru/news/2026/12/16/sedokova-zayavila-ob-ustalosti-ot-travli-i-straha/",
+   "category": "Культура",
+   "date": "2026-12-16T17:09:00+00:00"
+  },
+  {
+   "id": "iphone-fail",
+   "title": "Названы главные провалы iPhone",
+   "link": "https://lenta.ru/news/2026/12/16/iphone-fail/",
+   "category": "Наука и техника",
+   "date": "2026-12-16T16:57:00+00:00"
+  },
+  {
+   "id": "v-seti-voshitilis-otvetom-lavrova-na-slova-kantslera-mertsa-o-rossii-na-g20",
+   "title": "В сети восхитились ответом Лаврова на слова канцлера Мерца о России на G20",
+   "link": "https://lenta.ru/news/2026/12/16/v-seti-voshitilis-otvetom-lavrova-na-slova-kantslera-mertsa-o-rossii-na-g20/",
+   "category": "Интернет и СМИ",
+   "date": "2026-12-16T16:38:00+00:00"
+  },
+  {
+   "id": "dietolog-dala-sovet-zhelayuschim-izbezhat-novogodnego-pereedaniya",
+   "title": "Диетолог дала совет желающим избежать новогоднего переедания",
+   "link": "https://lenta.ru/news/2026/12/16/dietolog-dala-sovet-zhelayuschim-izbezhat-novogodnego-pereedaniya/",
+   "category": "Забота о себе",
+   "date": "2026-12-16T16:30:00+00:00"
+  },
+  {
+   "id": "nazvan-poleznyy-produkt-dlya-snizheniya-riska-razvitiya-diabeta",
+   "title": "Назван полезный продукт для снижения риска развития диабета",
+   "link": "https://lenta.ru/news/2026/12/16/nazvan-poleznyy-produkt-dlya-snizheniya-riska-razvitiya-diabeta/",
+   "category": "Наука и техника",
+   "date": "2026-12-16T16:18:00+00:00"
+  },
+  {
+   "id": "populyarnyy-rossiyskiy-bloger-vpervye-stal-ottsom",
+   "title": "Популярный российский блогер впервые стал отцом",
+   "link": "https://lenta.ru/news/2026/12/16/populyarnyy-rossiyskiy-bloger-vpervye-stal-ottsom/",
+   "category": "Интернет и СМИ",
+   "date": "2026-12-16T16:14:00+00:00"
+  },
+  {
+   "id": "rossiyanam-raskryli-glavnye-ulovki-avtosalonov-po-navyazyvaniyu-uslug",
+   "title": "Россиянам раскрыли главные уловки автосалонов по навязыванию услуг",
+   "link": "https://lenta.ru/news/2026/12/16/rossiyanam-raskryli-glavnye-ulovki-avtosalonov-po-navyazyvaniyu-uslug/",
+   "category": "Авто",
+   "date": "2026-12-16T16:13:00+00:00"
+  },
+  {
+   "id": "benksi-predstavil-svoyu-novuyu-rabotu",
+   "title": "Бэнкси представил свою новую работу",
+   "link": "https://lenta.ru/news/2026/12/16/benksi-predstavil-svoyu-novuyu-rabotu/",
+   "category": "Культура",
+   "date": "2026-12-16T16:12:00+00:00"
   }
  ]
 }
