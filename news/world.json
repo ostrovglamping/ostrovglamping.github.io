@@ -1,8 +1,57 @@
 {
  "source": "Lenta.ru",
- "updated": "2026-12-19T15:14:26.015982+00:00",
+ "updated": "2026-12-19T19:24:13.809368+00:00",
  "count": 25,
  "items": [
+  {
+   "id": "rossiyskiy-zvukorezhisser-pogib-v-dtp-vmeste-s-zhenoy",
+   "title": "Российский звукорежиссер погиб в ДТП вместе с женой",
+   "link": "https://lenta.ru/news/2026/12/19/rossiyskiy-zvukorezhisser-pogib-v-dtp-vmeste-s-zhenoy/",
+   "category": "Культура",
+   "date": "2026-12-19T19:09:00+00:00"
+  },
+  {
+   "id": "trusova-vyigrala-chempionat-rossii",
+   "title": "Трусова выиграла чемпионат России",
+   "link": "https://lenta.ru/news/2026/12/19/trusova-vyigrala-chempionat-rossii/",
+   "category": "Спорт",
+   "date": "2026-12-19T18:52:00+00:00"
+  },
+  {
+   "id": "chempion-mira-po-letnemu-biatlonu-pogib-v-zone-svo",
+   "title": "Чемпион мира по летнему биатлону погиб в зоне СВО",
+   "link": "https://lenta.ru/news/2026/12/19/chempion-mira-po-letnemu-biatlonu-pogib-v-zone-svo/",
+   "category": "Спорт",
+   "date": "2026-12-19T17:54:05+00:00"
+  },
+  {
+   "id": "rossiyanam-perechislili-ploho-sochetayuschiesya-s-alkogolem-produkty",
+   "title": "Россиянам перечислили плохо сочетающиеся с алкоголем продукты",
+   "link": "https://lenta.ru/news/2026/12/19/rossiyanam-perechislili-ploho-sochetayuschiesya-s-alkogolem-produkty/",
+   "category": "Забота о себе",
+   "date": "2026-12-19T17:16:00+00:00"
+  },
+  {
+   "id": "nazvana-rasprostranennaya-oshibka-podschityvayuschih-kalorii-rossiyan-v-novogodnyuyu-noch",
+   "title": "Названа распространенная ошибка подсчитывающих калории россиян в новогоднюю ночь",
+   "link": "https://lenta.ru/news/2026/12/19/nazvana-rasprostranennaya-oshibka-podschityvayuschih-kalorii-rossiyan-v-novogodnyuyu-noch/",
+   "category": "Забота о себе",
+   "date": "2026-12-19T17:13:00+00:00"
+  },
+  {
+   "id": "sygravshuyu-rol-podrugi-dzheymsa-bonda-aktrisu-zahoteli-otmenit-na-ukraine",
+   "title": "Сыгравшую роль подруги Джеймса Бонда актрису захотели отменить на Украине",
+   "link": "https://lenta.ru/news/2026/12/19/sygravshuyu-rol-podrugi-dzheymsa-bonda-aktrisu-zahoteli-otmenit-na-ukraine/",
+   "category": "Культура",
+   "date": "2026-12-19T16:49:27+00:00"
+  },
+  {
+   "id": "robotu-vpervye-udalos-ispolnit-troynoe-salto-na-meste",
+   "title": "Роботу впервые удалось исполнить тройное сальто на месте",
+   "link": "https://lenta.ru/news/2026/12/19/robotu-vpervye-udalos-ispolnit-troynoe-salto-na-meste/",
+   "category": "Наука и техника",
+   "date": "2026-12-19T16:02:42+00:00"
+  },
   {
    "id": "narkolog-predupredil-ob-osoboy-opasnosti-alkogolya-v-dekabre",
    "title": "Нарколог предупредил об особой опасности алкоголя в декабре",
@@ -23,13 +72,6 @@
    "link": "https://lenta.ru/news/2026/12/19/zaharova-vyskazalas-ob-obeschanii-zelenskogo-dat-lyubuyu-dolzhnost-zaluzhnomu/",
    "category": "Забота о себе",
    "date": "2026-12-19T14:18:00+00:00"
-  },
-  {
-   "id": "vlasti-moskvy-trebovali-snesti-pristroyki-k-restoranu-butler-do-pozhara",
-   "title": "Власти Москвы требовали снести пристройки к ресторану Butler до пожара",
-   "link": "https://lenta.ru/news/2026/12/19/vlasti-moskvy-trebovali-snesti-pristroyki-k-restoranu-butler-do-pozhara/",
-   "category": "Забота о себе",
-   "date": "2026-12-19T13:58:00+00:00"
   },
   {
    "id": "rossiyanin-lishilsya-vozmozhnosti-zanimatsya-seksom-iz-za-neudachnogo-obrezaniya",
@@ -135,48 +177,6 @@
    "link": "https://lenta.ru/news/2026/12/19/populyarnaya-rossiyskaya-blogersha-rasskazala-o-problemah-s-psihicheskim-zdoroviem/",
    "category": "Интернет и СМИ",
    "date": "2026-12-19T08:33:00+00:00"
-  },
-  {
-   "id": "passazhir-rossiyskoy-aviakompanii-otpravilsya-na-posadku-v-drugoy-samolet-i-propustil-reys",
-   "title": "Пассажир российской авиакомпании отправился на посадку в другой самолет и пропустил рейс",
-   "link": "https://lenta.ru/news/2026/12/19/passazhir-rossiyskoy-aviakompanii-otpravilsya-na-posadku-v-drugoy-samolet-i-propustil-reys/",
-   "category": "Путешествия",
-   "date": "2026-12-19T08:23:00+00:00"
-  },
-  {
-   "id": "turtsiya-zayavila-o-zhelanii-zamenit-rossiyskie-s-400-drugimi-vooruzheniyami",
-   "title": "Турция заявила о желании заменить российские С-400 другими вооружениями",
-   "link": "https://lenta.ru/news/2026/12/19/turtsiya-zayavila-o-zhelanii-zamenit-rossiyskie-s-400-drugimi-vooruzheniyami/",
-   "category": "Наука и техника",
-   "date": "2026-12-19T08:22:00+00:00"
-  },
-  {
-   "id": "ekspert-nazvala-glavnuyu-opasnost-zakrytyh-pomescheniy-zimoy",
-   "title": "Эксперт назвала главную опасность закрытых помещений зимой",
-   "link": "https://lenta.ru/news/2026/12/19/ekspert-nazvala-glavnuyu-opasnost-zakrytyh-pomescheniy-zimoy/",
-   "category": "Забота о себе",
-   "date": "2026-12-19T08:15:00+00:00"
-  },
-  {
-   "id": "financial-times-nazvala-cheloveka-goda",
-   "title": "Financial Times назвала человека года",
-   "link": "https://lenta.ru/news/2026/12/19/financial-times-nazvala-cheloveka-goda/",
-   "category": "Интернет и СМИ",
-   "date": "2026-12-19T07:42:00+00:00"
-  },
-  {
-   "id": "shampanskoe-i-skorost-opyaneniya",
-   "title": "Врач предупредил о коварстве шампанского и игристых вин",
-   "link": "https://lenta.ru/news/2026/12/19/shampanskoe-i-skorost-opyaneniya/",
-   "category": "Забота о себе",
-   "date": "2026-12-19T07:36:00+00:00"
-  },
-  {
-   "id": "evrokomissiya-rekomendovala-peresmotret-vydannye-rossiyanam-shengenskie-vizy",
-   "title": "Еврокомиссия рекомендовала пересмотреть выданные россиянам шенгенские визы",
-   "link": "https://lenta.ru/news/2026/12/19/evrokomissiya-rekomendovala-peresmotret-vydannye-rossiyanam-shengenskie-vizy/",
-   "category": "Путешествия",
-   "date": "2026-12-19T07:09:00+00:00"
   }
  ]
 }
