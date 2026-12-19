@@ -1,14 +1,35 @@
 {
  "source": "Lenta.ru",
- "updated": "2026-12-18T23:58:18.687232+00:00",
+ "updated": "2026-12-19T03:44:34.608476+00:00",
  "count": 25,
  "items": [
+  {
+   "id": "politolog-ob-yasnil-smysl-otstavki-zaluzhnogo",
+   "title": "Политолог объяснил смысл отставки Залужного",
+   "link": "https://lenta.ru/news/2026/12/19/politolog-ob-yasnil-smysl-otstavki-zaluzhnogo/",
+   "category": "Интернет и СМИ",
+   "date": "2026-12-19T02:29:32+00:00"
+  },
+  {
+   "id": "fura-s-gazovymi-ballonami-protaranila-avtobus-s-rossiyskimi-turistami",
+   "title": "Фура с газовыми баллонами протаранила автобус с российскими туристами",
+   "link": "https://lenta.ru/news/2026/12/19/fura-s-gazovymi-ballonami-protaranila-avtobus-s-rossiyskimi-turistami/",
+   "category": "Путешествия",
+   "date": "2026-12-19T01:22:55+00:00"
+  },
+  {
+   "id": "amerikanskaya-gazeta-soobschila-o-kontse-gegemonii-ssha",
+   "title": "Американская газета предрекла конец гегемонии США",
+   "link": "https://lenta.ru/news/2026/12/19/amerikanskaya-gazeta-soobschila-o-kontse-gegemonii-ssha/",
+   "category": "Интернет и СМИ",
+   "date": "2026-12-19T00:40:00+00:00"
+  },
   {
    "id": "moshenniki-nachali-vmeshivatsya-v-rabotu-ii",
    "title": "Мошенники начали вмешиваться в работу ИИ",
    "link": "https://lenta.ru/news/2026/12/19/moshenniki-nachali-vmeshivatsya-v-rabotu-ii/",
    "category": "Интернет и СМИ",
-   "date": "2026-12-18T22:31:10+00:00"
+   "date": "2026-12-18T22:31:00+00:00"
   },
   {
    "id": "na-zapade-vspomnili-derzkiy-otvet-zaluzhnogo-na-predlozhenie-zelenskogo-o-vyborah-na-ukraine",
@@ -156,27 +177,6 @@
    "link": "https://lenta.ru/news/2026/12/18/vyyavlena-neozhidannaya-prichina-myshechnoy-slabosti-v-pozhilom-vozraste/",
    "category": "Наука и техника",
    "date": "2026-12-18T17:11:45+00:00"
-  },
-  {
-   "id": "agutin-i-varum-podnyali-tsennik-na-novogodnie-vystupleniya",
-   "title": "Агутин и Варум подняли ценник на новогодние выступления",
-   "link": "https://lenta.ru/news/2026/12/18/agutin-i-varum-podnyali-tsennik-na-novogodnie-vystupleniya/",
-   "category": "Культура",
-   "date": "2026-12-18T17:07:55+00:00"
-  },
-  {
-   "id": "anfisa-chehova-raskryla-plany-na-novyy-god",
-   "title": "Анфиса Чехова раскрыла планы на Новый год",
-   "link": "https://lenta.ru/news/2026/12/18/anfisa-chehova-raskryla-plany-na-novyy-god/",
-   "category": "Интернет и СМИ",
-   "date": "2026-12-18T16:56:00+00:00"
-  },
-  {
-   "id": "mitya-fomin-neozhidanno-otvetil-na-vopros-pro-deda-moroza",
-   "title": "Митя Фомин неожиданно ответил на вопрос про Деда Мороза",
-   "link": "https://lenta.ru/news/2026/12/18/mitya-fomin-neozhidanno-otvetil-na-vopros-pro-deda-moroza/",
-   "category": "Культура",
-   "date": "2026-12-18T16:45:00+00:00"
   }
  ]
 }
