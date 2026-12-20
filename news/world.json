@@ -1,8 +1,92 @@
 {
  "source": "Lenta.ru",
- "updated": "2026-12-20T01:30:50.325867+00:00",
+ "updated": "2026-12-20T07:17:23.660416+00:00",
  "count": 25,
  "items": [
+  {
+   "id": "nazvany-gruppy-s-naibolshim-riskom-tyazhelogo-techeniya-grippa",
+   "title": "Названы группы с наибольшим риском тяжелого течения гриппа",
+   "link": "https://lenta.ru/news/2026/12/20/nazvany-gruppy-s-naibolshim-riskom-tyazhelogo-techeniya-grippa/",
+   "category": "Наука и техника",
+   "date": "2026-12-20T06:45:35+00:00"
+  },
+  {
+   "id": "u-doktora-myasnikova-pochernelo-litso",
+   "title": "У доктора Мясникова почернело лицо",
+   "link": "https://lenta.ru/news/2026/12/20/u-doktora-myasnikova-pochernelo-litso/",
+   "category": "Интернет и СМИ",
+   "date": "2026-12-20T06:32:00+00:00"
+  },
+  {
+   "id": "stomotolog-rasskazal-o-nastoyaschem-vliyanii-kofe-na-zdorovie-zubov",
+   "title": "Стоматолог рассказал о настоящем влиянии кофе на здоровье зубов",
+   "link": "https://lenta.ru/news/2026/12/20/stomotolog-rasskazal-o-nastoyaschem-vliyanii-kofe-na-zdorovie-zubov/",
+   "category": "Забота о себе",
+   "date": "2026-12-20T05:47:00+00:00"
+  },
+  {
+   "id": "nazvany-poleznye-alternativy-mayoneznym-salatam",
+   "title": "Названы полезные альтернативы майонезным салатам",
+   "link": "https://lenta.ru/news/2026/12/20/nazvany-poleznye-alternativy-mayoneznym-salatam/",
+   "category": "Забота о себе",
+   "date": "2026-12-20T05:46:57+00:00"
+  },
+  {
+   "id": "rossiyanam-nazvali",
+   "title": "Россиянам рассказали о безопасном употреблении мандаринов",
+   "link": "https://lenta.ru/news/2026/12/20/rossiyanam-nazvali/",
+   "category": "Забота о себе",
+   "date": "2026-12-20T05:23:00+00:00"
+  },
+  {
+   "id": "rossiyanam-nazvali-sposoby-zaschity-telefona-ot-moshennikov",
+   "title": "Россиянам назвали способы защиты телефона от мошенников",
+   "link": "https://lenta.ru/news/2026/12/20/rossiyanam-nazvali-sposoby-zaschity-telefona-ot-moshennikov/",
+   "category": "Интернет и СМИ",
+   "date": "2026-12-20T04:03:00+00:00"
+  },
+  {
+   "id": "nazvany-faktory-riska-razvitiya-poslerodovoy-depressii",
+   "title": "Названы факторы риска развития послеродовой депрессии",
+   "link": "https://lenta.ru/news/2026/12/19/nazvany-faktory-riska-razvitiya-poslerodovoy-depressii/",
+   "category": "Забота о себе",
+   "date": "2026-12-20T03:54:41+00:00"
+  },
+  {
+   "id": "rossiyanam-nazvali-sposob-otlichit-gripp-ot-orvi",
+   "title": "Россиянам назвали способ отличить грипп от ОРВИ",
+   "link": "https://lenta.ru/news/2026/12/20/rossiyanam-nazvali-sposob-otlichit-gripp-ot-orvi/",
+   "category": "Забота о себе",
+   "date": "2026-12-20T03:45:01+00:00"
+  },
+  {
+   "id": "dvum-kategoriyam-voditeley-napomnili-o-neobhodimosti-zameny-prav-v-2027-godu",
+   "title": "Двум категориям водителей напомнили о необходимости замены прав в 2027 году",
+   "link": "https://lenta.ru/news/2026/12/20/dvum-kategoriyam-voditeley-napomnili-o-neobhodimosti-zameny-prav-v-2027-godu/",
+   "category": "Авто",
+   "date": "2026-12-20T03:43:00+00:00"
+  },
+  {
+   "id": "mvd-avstralii-soobschilo-o-kiberintsidente-na-fone-ataki",
+   "title": "МВД Австралии сообщило о киберинциденте на фоне атаки",
+   "link": "https://lenta.ru/news/2026/12/20/mvd-avstralii-soobschilo-o-kiberintsidente-na-fone-ataki/",
+   "category": "Интернет и СМИ",
+   "date": "2026-12-20T03:38:39+00:00"
+  },
+  {
+   "id": "kardiolog-perechislila-vredyaschie-zdorovyu-privychki",
+   "title": "Кардиолог перечислила вредящие здоровью привычки",
+   "link": "https://lenta.ru/news/2026/12/20/kardiolog-perechislila-vredyaschie-zdorovyu-privychki/",
+   "category": "Забота о себе",
+   "date": "2026-12-20T02:41:16+00:00"
+  },
+  {
+   "id": "v-mvd-raskryli-shemy-obmana-s-trudoustroystvom",
+   "title": "В МВД раскрыли схемы обмана с трудоустройством",
+   "link": "https://lenta.ru/news/2026/12/20/v-mvd-raskryli-shemy-obmana-s-trudoustroystvom/",
+   "category": "Интернет и СМИ",
+   "date": "2026-12-20T02:33:00+00:00"
+  },
   {
    "id": "raskryty-sroki-prevrascheniya-zemli-v-neprigodnuyu-dlya-zhizni-planetu",
    "title": "Раскрыты сроки превращения Земли в непригодную для жизни планету",
@@ -93,90 +177,6 @@
    "link": "https://lenta.ru/news/2026/12/19/robotu-vpervye-udalos-ispolnit-troynoe-salto-na-meste/",
    "category": "Наука и техника",
    "date": "2026-12-19T16:02:42+00:00"
-  },
-  {
-   "id": "narkolog-predupredil-ob-osoboy-opasnosti-alkogolya-v-dekabre",
-   "title": "Нарколог предупредил об особой опасности алкоголя в декабре",
-   "link": "https://lenta.ru/news/2026/12/19/narkolog-predupredil-ob-osoboy-opasnosti-alkogolya-v-dekabre/",
-   "category": "Забота о себе",
-   "date": "2026-12-19T14:35:00+00:00"
-  },
-  {
-   "id": "rossiyanin-opisal-kulturu-frantsii-slovami-ne-prinyato-zvat-gostey-domoy",
-   "title": "Россиянин описал культуру Франции словами «счет делят с аптекарской точностью»",
-   "link": "https://lenta.ru/news/2026/12/19/rossiyanin-opisal-kulturu-frantsii-slovami-ne-prinyato-zvat-gostey-domoy/",
-   "category": "Путешествия",
-   "date": "2026-12-19T14:34:00+00:00"
-  },
-  {
-   "id": "zaharova-vyskazalas-ob-obeschanii-zelenskogo-dat-lyubuyu-dolzhnost-zaluzhnomu",
-   "title": "Захарова высказалась об обещании Зеленского дать любую должность Залужному",
-   "link": "https://lenta.ru/news/2026/12/19/zaharova-vyskazalas-ob-obeschanii-zelenskogo-dat-lyubuyu-dolzhnost-zaluzhnomu/",
-   "category": "Забота о себе",
-   "date": "2026-12-19T14:18:00+00:00"
-  },
-  {
-   "id": "rossiyanin-lishilsya-vozmozhnosti-zanimatsya-seksom-iz-za-neudachnogo-obrezaniya",
-   "title": "Россиянин лишился возможности заниматься сексом из-за неудачного обрезания",
-   "link": "https://lenta.ru/news/2026/12/19/rossiyanin-lishilsya-vozmozhnosti-zanimatsya-seksom-iz-za-neudachnogo-obrezaniya/",
-   "category": "Забота о себе",
-   "date": "2026-12-19T13:51:00+00:00"
-  },
-  {
-   "id": "psiholog-nazvala-sposoby-sozdat-prazdnichnoe-nastroenie-pered-novym-godom",
-   "title": "Психолог назвала способы создать праздничное настроение перед Новым годом",
-   "link": "https://lenta.ru/news/2026/12/19/psiholog-nazvala-sposoby-sozdat-prazdnichnoe-nastroenie-pered-novym-godom/",
-   "category": "Забота о себе",
-   "date": "2026-12-19T13:04:00+00:00"
-  },
-  {
-   "id": "vnezapno",
-   "title": "Считавшуюся вымершей акулу нашли в интернете",
-   "link": "https://lenta.ru/news/2026/12/19/vnezapno/",
-   "category": "Наука и техника",
-   "date": "2026-12-19T12:57:00+00:00"
-  },
-  {
-   "id": "rossiyanka-predupredila-sootechestvennikov-ob-osobennostyah-oae-pered-pervoy-poezdkoy",
-   "title": "Россиянка предупредила соотечественников об особенностях ОАЭ перед первой поездкой",
-   "link": "https://lenta.ru/news/2026/12/19/rossiyanka-predupredila-sootechestvennikov-ob-osobennostyah-oae-pered-pervoy-poezdkoy/",
-   "category": "Путешествия",
-   "date": "2026-12-19T12:34:00+00:00"
-  },
-  {
-   "id": "pevitsa-slava-podarila-nesovershennoletney-docheri-kvartiru-v-tsentre-moskvy",
-   "title": "Певица Слава подарила несовершеннолетней дочери квартиру в центре Москвы",
-   "link": "https://lenta.ru/news/2026/12/19/pevitsa-slava-podarila-nesovershennoletney-docheri-kvartiru-v-tsentre-moskvy/",
-   "category": "Культура",
-   "date": "2026-12-19T12:22:00+00:00"
-  },
-  {
-   "id": "vrach-predupredila-o-posledstviyah-zloupotrebleniya-mayonezom",
-   "title": "Врач предупредила о последствиях злоупотребления майонезом",
-   "link": "https://lenta.ru/news/2026/12/19/vrach-predupredila-o-posledstviyah-zloupotrebleniya-mayonezom/",
-   "category": "Забота о себе",
-   "date": "2026-12-19T11:31:00+00:00"
-  },
-  {
-   "id": "astronomy-ob-yasnili-snyatoe-amerikanskim-teleskopom-nlo",
-   "title": "Астрономы объяснили снятое американским телескопом НЛО",
-   "link": "https://lenta.ru/news/2026/12/19/astronomy-ob-yasnili-snyatoe-amerikanskim-teleskopom-nlo/",
-   "category": "Наука и техника",
-   "date": "2026-12-19T10:31:00+00:00"
-  },
-  {
-   "id": "zakonnost-rekomendatsiy-evrokomissii-peresmotret-vydannye-rossiyanam-shengeny-otsenili",
-   "title": "Законность рекомендаций Еврокомиссии пересмотреть выданные россиянам шенгены оценили",
-   "link": "https://lenta.ru/news/2026/12/19/zakonnost-rekomendatsiy-evrokomissii-peresmotret-vydannye-rossiyanam-shengeny-otsenili/",
-   "category": "Путешествия",
-   "date": "2026-12-19T10:27:00+00:00"
-  },
-  {
-   "id": "perechisleny-dokumenty-dlya-zaschity-shengenskoy-vizy-ot-annulirovaniya-na-granitse",
-   "title": "Перечислены документы для защиты шенгенской визы от аннулирования на границе",
-   "link": "https://lenta.ru/news/2026/12/19/perechisleny-dokumenty-dlya-zaschity-shengenskoy-vizy-ot-annulirovaniya-na-granitse/",
-   "category": "Путешествия",
-   "date": "2026-12-19T10:19:00+00:00"
   }
  ]
 }
