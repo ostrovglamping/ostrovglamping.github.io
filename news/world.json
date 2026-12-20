@@ -1,8 +1,43 @@
 {
  "source": "Lenta.ru",
- "updated": "2026-12-20T13:53:23.424963+00:00",
+ "updated": "2026-12-20T18:01:37.533018+00:00",
  "count": 25,
  "items": [
+  {
+   "id": "razreshil",
+   "title": "Священник разрешил молодежи «могать»",
+   "link": "https://lenta.ru/news/2026/12/20/razreshil/",
+   "category": "Интернет и СМИ",
+   "date": "2026-12-20T16:22:00+00:00"
+  },
+  {
+   "id": "brekotkin",
+   "title": "Брекоткин из «Уральских пельменей» объяснил отказ вести соцсети",
+   "link": "https://lenta.ru/news/2026/12/20/brekotkin/",
+   "category": "Интернет и СМИ",
+   "date": "2026-12-20T15:10:00+00:00"
+  },
+  {
+   "id": "vrach-nazvala-odno-iz-samyh-poleznyh-blyud-na-novogodnem-stole-rossiyan",
+   "title": "Врач назвала одно из самых полезных блюд на новогоднем столе россиян",
+   "link": "https://lenta.ru/news/2026/12/20/vrach-nazvala-odno-iz-samyh-poleznyh-blyud-na-novogodnem-stole-rossiyan/",
+   "category": "Забота о себе",
+   "date": "2026-12-20T14:30:00+00:00"
+  },
+  {
+   "id": "gogunskiy-hvalil-organizovavshee-prazdnik-v-sgorevshem-restorane-butler-agentstvo",
+   "title": "Гогунский хвалил организовавшее праздник в сгоревшем ресторане Butler агентство",
+   "link": "https://lenta.ru/news/2026/12/20/gogunskiy-hvalil-organizovavshee-prazdnik-v-sgorevshem-restorane-butler-agentstvo/",
+   "category": "Культура",
+   "date": "2026-12-20T14:16:00+00:00"
+  },
+  {
+   "id": "trusova-vystupit-na-chempionate-evropy-v-2027-godu",
+   "title": "Трусова выступит на чемпионате Европы в 2027 году",
+   "link": "https://lenta.ru/news/2026/12/20/trusova-vystupit-na-chempionate-evropy-v-2027-godu/",
+   "category": "Спорт",
+   "date": "2026-12-20T13:55:00+00:00"
+  },
   {
    "id": "glavniye",
    "title": "Россиянам назвали главные схемы мошенников в 2026 году",
@@ -142,41 +177,6 @@
    "link": "https://lenta.ru/news/2026/12/20/u-doktora-myasnikova-pochernelo-litso/",
    "category": "Интернет и СМИ",
    "date": "2026-12-20T06:32:00+00:00"
-  },
-  {
-   "id": "aeroporty-chetyreh-rossiyskih-gorodov-priostanovili-rabotu",
-   "title": "Аэропорты четырех российских городов приостановили работу",
-   "link": "https://lenta.ru/news/2026/12/20/aeroporty-chetyreh-rossiyskih-gorodov-priostanovili-rabotu/",
-   "category": "Путешествия",
-   "date": "2026-12-20T06:25:00+00:00"
-  },
-  {
-   "id": "stomotolog-rasskazal-o-nastoyaschem-vliyanii-kofe-na-zdorovie-zubov",
-   "title": "Стоматолог рассказал о настоящем влиянии кофе на здоровье зубов",
-   "link": "https://lenta.ru/news/2026/12/20/stomotolog-rasskazal-o-nastoyaschem-vliyanii-kofe-na-zdorovie-zubov/",
-   "category": "Забота о себе",
-   "date": "2026-12-20T05:47:00+00:00"
-  },
-  {
-   "id": "nazvany-poleznye-alternativy-mayoneznym-salatam",
-   "title": "Названы полезные альтернативы майонезным салатам",
-   "link": "https://lenta.ru/news/2026/12/20/nazvany-poleznye-alternativy-mayoneznym-salatam/",
-   "category": "Забота о себе",
-   "date": "2026-12-20T05:46:57+00:00"
-  },
-  {
-   "id": "rossiyanam-nazvali",
-   "title": "Россиянам рассказали о безопасном употреблении мандаринов",
-   "link": "https://lenta.ru/news/2026/12/20/rossiyanam-nazvali/",
-   "category": "Забота о себе",
-   "date": "2026-12-20T05:23:00+00:00"
-  },
-  {
-   "id": "rossiyanam-nazvali-sposoby-zaschity-telefona-ot-moshennikov",
-   "title": "Россиянам назвали способы защиты телефона от мошенников",
-   "link": "https://lenta.ru/news/2026/12/20/rossiyanam-nazvali-sposoby-zaschity-telefona-ot-moshennikov/",
-   "category": "Интернет и СМИ",
-   "date": "2026-12-20T04:03:00+00:00"
   }
  ]
 }
