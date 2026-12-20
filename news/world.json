@@ -1,8 +1,22 @@
 {
  "source": "Lenta.ru",
- "updated": "2026-12-19T22:37:47.579644+00:00",
+ "updated": "2026-12-20T01:30:50.325867+00:00",
  "count": 25,
  "items": [
+  {
+   "id": "raskryty-sroki-prevrascheniya-zemli-v-neprigodnuyu-dlya-zhizni-planetu",
+   "title": "Раскрыты сроки превращения Земли в непригодную для жизни планету",
+   "link": "https://lenta.ru/news/2026/12/20/raskryty-sroki-prevrascheniya-zemli-v-neprigodnuyu-dlya-zhizni-planetu/",
+   "category": "Наука и техника",
+   "date": "2026-12-20T01:02:00+00:00"
+  },
+  {
+   "id": "iihf-vynesla-reshenie-po-apellyatsii-na-dopusk-rossii-k-turniram",
+   "title": "IIHF вынесла решение по апелляции на допуск России к турнирам",
+   "link": "https://lenta.ru/news/2026/12/20/iihf-vynesla-reshenie-po-apellyatsii-na-dopusk-rossii-k-turniram/",
+   "category": "Спорт",
+   "date": "2026-12-19T23:23:00+00:00"
+  },
   {
    "id": "mototsiklist-ukral-telefon-zhurnalistki-i-transliroval-svoe-begstvo-na-tv",
    "title": "Мотоциклист украл телефон журналистки и транслировал свое бегство на ТВ",
@@ -163,20 +177,6 @@
    "link": "https://lenta.ru/news/2026/12/19/perechisleny-dokumenty-dlya-zaschity-shengenskoy-vizy-ot-annulirovaniya-na-granitse/",
    "category": "Путешествия",
    "date": "2026-12-19T10:19:00+00:00"
-  },
-  {
-   "id": "zvezdnyy-advokat-prokommentiroval-proverku-mvd-dzharahova-i-sardarova",
-   "title": "Звездный адвокат прокомментировал проверку МВД Джарахова и Сардарова",
-   "link": "https://lenta.ru/news/2026/12/19/zvezdnyy-advokat-prokommentiroval-proverku-mvd-dzharahova-i-sardarova/",
-   "category": "Интернет и СМИ",
-   "date": "2026-12-19T10:09:00+00:00"
-  },
-  {
-   "id": "raskryty-krupnye-traty-gazmanova-na-obsluzhivayuschiy-personal",
-   "title": "Раскрыты крупные траты Газманова на обслуживающий персонал",
-   "link": "https://lenta.ru/news/2026/12/19/raskryty-krupnye-traty-gazmanova-na-obsluzhivayuschiy-personal/",
-   "category": "Культура",
-   "date": "2026-12-19T10:00:00+00:00"
   }
  ]
 }
