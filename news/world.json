@@ -1,8 +1,29 @@
 {
  "source": "Lenta.ru",
- "updated": "2026-12-20T18:01:37.533018+00:00",
+ "updated": "2026-12-20T21:59:15.457962+00:00",
  "count": 25,
  "items": [
+  {
+   "id": "otpechatki",
+   "title": "Назван дешевый способ очистить бытовую технику от отпечатков пальцев",
+   "link": "https://lenta.ru/news/2026/12/21/otpechatki/",
+   "category": "Наука и техника",
+   "date": "2026-12-20T21:31:33+00:00"
+  },
+  {
+   "id": "simonyan-soobschila-o-predstoyaschem-lechenii",
+   "title": "Симоньян сообщила о предстоящем лечении",
+   "link": "https://lenta.ru/news/2026/12/20/simonyan-soobschila-o-predstoyaschem-lechenii/",
+   "category": "Интернет и СМИ",
+   "date": "2026-12-20T20:06:00+00:00"
+  },
+  {
+   "id": "bari-alibasovu",
+   "title": "Бари Алибасову срочно потребовалась помощь врачей",
+   "link": "https://lenta.ru/news/2026/12/20/bari-alibasovu/",
+   "category": "Культура",
+   "date": "2026-12-20T18:00:00+00:00"
+  },
   {
    "id": "razreshil",
    "title": "Священник разрешил молодежи «могать»",
@@ -156,27 +177,6 @@
    "link": "https://lenta.ru/news/2026/12/20/rossiyan-predupredili-o-novoy-sheme-moshennikov/",
    "category": "Интернет и СМИ",
    "date": "2026-12-20T07:46:55+00:00"
-  },
-  {
-   "id": "rossiyanka-opisala-poezdku-v-tailand-slovami-nam-otmenili-zhilie-za-nedelyu-do-priezda",
-   "title": "Россиянка описала поездку в Таиланд словами «нам отменили жилье за неделю до приезда»",
-   "link": "https://lenta.ru/news/2026/12/20/rossiyanka-opisala-poezdku-v-tailand-slovami-nam-otmenili-zhilie-za-nedelyu-do-priezda/",
-   "category": "Путешествия",
-   "date": "2026-12-20T07:36:36+00:00"
-  },
-  {
-   "id": "nazvany-gruppy-s-naibolshim-riskom-tyazhelogo-techeniya-grippa",
-   "title": "Названы группы с наибольшим риском тяжелого течения гриппа",
-   "link": "https://lenta.ru/news/2026/12/20/nazvany-gruppy-s-naibolshim-riskom-tyazhelogo-techeniya-grippa/",
-   "category": "Наука и техника",
-   "date": "2026-12-20T06:45:35+00:00"
-  },
-  {
-   "id": "u-doktora-myasnikova-pochernelo-litso",
-   "title": "У доктора Мясникова почернело лицо",
-   "link": "https://lenta.ru/news/2026/12/20/u-doktora-myasnikova-pochernelo-litso/",
-   "category": "Интернет и СМИ",
-   "date": "2026-12-20T06:32:00+00:00"
   }
  ]
 }
