@@ -1,8 +1,71 @@
 {
  "source": "Lenta.ru",
- "updated": "2026-12-23T19:23:08.814454+00:00",
+ "updated": "2026-12-23T23:53:46.069290+00:00",
  "count": 25,
  "items": [
+  {
+   "id": "bad-gift",
+   "title": "Раскрыта опасность покупки умных устройств в подарок",
+   "link": "https://lenta.ru/news/2026/12/24/bad-gift/",
+   "category": "Наука и техника",
+   "date": "2026-12-23T23:31:09+00:00"
+  },
+  {
+   "id": "nahodka-v-filtre-dlya-vody-vyzvala-otvraschenie-u-polzovateley-seti",
+   "title": "Находка в фильтре для воды вызвала отвращение у пользователей сети",
+   "link": "https://lenta.ru/news/2026/12/24/nahodka-v-filtre-dlya-vody-vyzvala-otvraschenie-u-polzovateley-seti/",
+   "category": "Интернет и СМИ",
+   "date": "2026-12-23T23:31:05+00:00"
+  },
+  {
+   "id": "uehavshiy-v-ssha-bloger-inoagent-pozhalovalsya-na-travlyu-ot-sumasshedshih-emigrantok",
+   "title": "Уехавший в США блогер-иноагент пожаловался на травлю от «сумасшедших» эмигранток",
+   "link": "https://lenta.ru/news/2026/12/24/uehavshiy-v-ssha-bloger-inoagent-pozhalovalsya-na-travlyu-ot-sumasshedshih-emigrantok/",
+   "category": "Интернет и СМИ",
+   "date": "2026-12-23T22:00:52+00:00"
+  },
+  {
+   "id": "ilon-mask-predskazal",
+   "title": "Илон Маск предсказал очень странный год",
+   "link": "https://lenta.ru/news/2026/12/24/ilon-mask-predskazal/",
+   "category": "Интернет и СМИ",
+   "date": "2026-12-23T21:48:00+00:00"
+  },
+  {
+   "id": "populyarnaya-yagoda-okazalas-sredstvom-protiv-vistseralnogo-zhira",
+   "title": "Популярная ягода оказалась средством против висцерального жира",
+   "link": "https://lenta.ru/news/2026/12/24/populyarnaya-yagoda-okazalas-sredstvom-protiv-vistseralnogo-zhira/",
+   "category": "Наука и техника",
+   "date": "2026-12-23T21:30:17+00:00"
+  },
+  {
+   "id": "obladatel-kubka-stenli-vspomnil-o-zhizni-v-chelyabinske-na-tri-tysyachi-rubley-v-mesyats",
+   "title": "Обладатель Кубка Стэнли вспомнил о жизни в Челябинске на три тысячи рублей в месяц",
+   "link": "https://lenta.ru/news/2026/12/23/obladatel-kubka-stenli-vspomnil-o-zhizni-v-chelyabinske-na-tri-tysyachi-rubley-v-mesyats/",
+   "category": "Спорт",
+   "date": "2026-12-23T20:50:02+00:00"
+  },
+  {
+   "id": "izvestnaya-yumoristka-posetila-evropeyskiy-prazdnik-na-kladbische-i-podelilas-vpechatleniyami",
+   "title": "Известная юмористка посетила европейский праздник на кладбище и поделилась впечатлениями",
+   "link": "https://lenta.ru/news/2026/12/23/izvestnaya-yumoristka-posetila-evropeyskiy-prazdnik-na-kladbische-i-podelilas-vpechatleniyami/",
+   "category": "Интернет и СМИ",
+   "date": "2026-12-23T20:15:41+00:00"
+  },
+  {
+   "id": "mezhdunarodnyy-soyuz-biatlonistov-podderzhal-verdikt-cas-po-isku-iz-rossii",
+   "title": "Международный союз биатлонистов поддержал вердикт CAS по иску из России",
+   "link": "https://lenta.ru/news/2026/12/23/mezhdunarodnyy-soyuz-biatlonistov-podderzhal-verdikt-cas-po-isku-iz-rossii/",
+   "category": "Спорт",
+   "date": "2026-12-23T19:46:27+00:00"
+  },
+  {
+   "id": "v-ssha-predupredili-zelenskogo-o-posledstviyah-konflikta-s-trampom",
+   "title": "В США предупредили Зеленского о последствиях конфликта с Трампом",
+   "link": "https://lenta.ru/news/2026/12/23/v-ssha-predupredili-zelenskogo-o-posledstviyah-konflikta-s-trampom/",
+   "category": "Интернет и СМИ",
+   "date": "2026-12-23T19:28:00+00:00"
+  },
   {
    "id": "izvestnyy-veduschiy-uznal-o-rake-blagodarya-vizazhistam",
    "title": "Известный ведущий узнал о раке благодаря визажистам",
@@ -114,69 +177,6 @@
    "link": "https://lenta.ru/news/2026/12/23/sergey-lazarev-priehal-k-fanatke-v-irkutsk/",
    "category": "Культура",
    "date": "2026-12-23T16:48:24+00:00"
-  },
-  {
-   "id": "zvezda-bumera-zayavil-ob-otvetstvennosti-za-svoyu-rol",
-   "title": "Звезда «Бумера» заявил об ответственности за свою роль",
-   "link": "https://lenta.ru/news/2026/12/23/zvezda-bumera-zayavil-ob-otvetstvennosti-za-svoyu-rol/",
-   "category": "Культура",
-   "date": "2026-12-23T16:45:15+00:00"
-  },
-  {
-   "id": "general-perechislil-luchshie-drony-vs-rossii",
-   "title": "Генерал перечислил лучшие дроны ВС России",
-   "link": "https://lenta.ru/news/2026/12/23/general-perechislil-luchshie-drony-vs-rossii/",
-   "category": "Наука и техника",
-   "date": "2026-12-23T16:17:00+00:00"
-  },
-  {
-   "id": "prezident-putin-vruchil-baskovu-orden",
-   "title": "Президент Путин вручил Баскову орден",
-   "link": "https://lenta.ru/news/2026/12/23/prezident-putin-vruchil-baskovu-orden/",
-   "category": "Культура",
-   "date": "2026-12-23T16:15:37+00:00"
-  },
-  {
-   "id": "cas-otklonil-isk-po-delu-o-dopuske-rossiyskih-biatlonistov",
-   "title": "CAS отклонил иск по делу о допуске российских биатлонистов",
-   "link": "https://lenta.ru/news/2026/12/23/cas-otklonil-isk-po-delu-o-dopuske-rossiyskih-biatlonistov/",
-   "category": "Спорт",
-   "date": "2026-12-23T16:13:48+00:00"
-  },
-  {
-   "id": "avtogigant-reshil-ostanovit-svoy-krupneyshiy-zavod",
-   "title": "Автогигант решил остановить свой крупнейший завод",
-   "link": "https://lenta.ru/news/2026/12/23/avtogigant-reshil-ostanovit-svoy-krupneyshiy-zavod/",
-   "category": "Авто",
-   "date": "2026-12-23T16:12:00+00:00"
-  },
-  {
-   "id": "yapontsam-predlozhili-vstretit-novyy-god-v-rossii",
-   "title": "Японцам предложили встретить Новый год в России",
-   "link": "https://lenta.ru/news/2026/12/23/yapontsam-predlozhili-vstretit-novyy-god-v-rossii/",
-   "category": "Путешествия",
-   "date": "2026-12-23T16:04:00+00:00"
-  },
-  {
-   "id": "vrach-dala-neobychnyy-sovet-dlya-poleznogo-i-schastlivogo-novogodnego-zastolya",
-   "title": "Врач дала совет для полезного и счастливого новогоднего застолья",
-   "link": "https://lenta.ru/news/2026/12/23/vrach-dala-neobychnyy-sovet-dlya-poleznogo-i-schastlivogo-novogodnego-zastolya/",
-   "category": "Интернет и СМИ",
-   "date": "2026-12-23T16:03:28+00:00"
-  },
-  {
-   "id": "natasha-koroleva-otkazalas-ot-vystupleniy-v-novogodnyuyu-noch",
-   "title": "Наташа Королева отказалась от выступлений в новогоднюю ночь",
-   "link": "https://lenta.ru/news/2026/12/23/natasha-koroleva-otkazalas-ot-vystupleniy-v-novogodnyuyu-noch/",
-   "category": "Культура",
-   "date": "2026-12-23T15:54:00+00:00"
-  },
-  {
-   "id": "zvezda-papinyh-dochek-ob-yasnila-otkaz-ot-usynovleniya",
-   "title": "Звезда «Папиных дочек» объяснила отказ от усыновления",
-   "link": "https://lenta.ru/news/2026/12/23/zvezda-papinyh-dochek-ob-yasnila-otkaz-ot-usynovleniya/",
-   "category": "Культура",
-   "date": "2026-12-23T15:46:22+00:00"
   }
  ]
 }
