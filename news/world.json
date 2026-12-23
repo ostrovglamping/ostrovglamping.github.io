@@ -1,8 +1,71 @@
 {
  "source": "Lenta.ru",
- "updated": "2026-12-22T19:43:43.074759+00:00",
+ "updated": "2026-12-23T00:00:08.441618+00:00",
  "count": 25,
  "items": [
+  {
+   "id": "turnoff",
+   "title": "Раскрыта опасность отключения электроприборов из розетки",
+   "link": "https://lenta.ru/news/2026/12/23/turnoff/",
+   "category": "Наука и техника",
+   "date": "2026-12-22T23:31:27+00:00"
+  },
+  {
+   "id": "reshivshiy-poradovat-babushku-vnuk-sprovotsiroval-haos-v-dome-prestarelyh",
+   "title": "Решивший порадовать бабушку внук спровоцировал хаос в доме престарелых",
+   "link": "https://lenta.ru/news/2026/12/23/reshivshiy-poradovat-babushku-vnuk-sprovotsiroval-haos-v-dome-prestarelyh/",
+   "category": "Интернет и СМИ",
+   "date": "2026-12-22T23:31:19+00:00"
+  },
+  {
+   "id": "bonya-pokazala-ustroennyy-docheryu-podrostkom-bardak-i-uzhasnula-polzovateley-seti",
+   "title": "Боня показала устроенный дочерью-подростком бардак и ужаснула пользователей сети",
+   "link": "https://lenta.ru/news/2026/12/23/bonya-pokazala-ustroennyy-docheryu-podrostkom-bardak-i-uzhasnula-polzovateley-seti/",
+   "category": "Интернет и СМИ",
+   "date": "2026-12-22T22:00:53+00:00"
+  },
+  {
+   "id": "rossiyan-predupredili-o-nepriyatnom-posledstvii-zapora-i-diarei",
+   "title": "Россиян предупредили о неприятном последствии запора и диареи",
+   "link": "https://lenta.ru/news/2026/12/23/rossiyan-predupredili-o-nepriyatnom-posledstvii-zapora-i-diarei/",
+   "category": "Забота о себе",
+   "date": "2026-12-22T22:00:43+00:00"
+  },
+  {
+   "id": "v-novogodnem-frukte-nashli-veschestvo-protiv-vospaleniya-kishechnika",
+   "title": "В новогоднем фрукте нашли вещество против воспаления кишечника",
+   "link": "https://lenta.ru/news/2026/12/23/v-novogodnem-frukte-nashli-veschestvo-protiv-vospaleniya-kishechnika/",
+   "category": "Наука и техника",
+   "date": "2026-12-22T21:30:22+00:00"
+  },
+  {
+   "id": "long-afini",
+   "title": "«Здесь покоится ангел». Европейскую столицу потрясло жестокое убийство туристки. Ее тело нашли в чемодане в центре города",
+   "link": "https://lenta.ru/news/2026/12/23/long-afini/",
+   "category": "Путешествия",
+   "date": "2026-12-22T21:01:25+00:00"
+  },
+  {
+   "id": "mask-rasskazal-o-vozvraschayuschey-zrenie-tehnologii",
+   "title": "Маск рассказал о возвращающей зрение технологии",
+   "link": "https://lenta.ru/news/2026/12/22/mask-rasskazal-o-vozvraschayuschey-zrenie-tehnologii/",
+   "category": "Наука и техника",
+   "date": "2026-12-22T20:46:00+00:00"
+  },
+  {
+   "id": "populyarnye-preparaty-dlya-pohudeniya-svyazali-s-riskom-nezaplanirovannoy-beremennosti",
+   "title": "Популярные препараты для похудения связали с риском незапланированной беременности",
+   "link": "https://lenta.ru/news/2026/12/22/populyarnye-preparaty-dlya-pohudeniya-svyazali-s-riskom-nezaplanirovannoy-beremennosti/",
+   "category": "Забота о себе",
+   "date": "2026-12-22T20:24:00+00:00"
+  },
+  {
+   "id": "uehavshaya-iz-rossii-v-ssha-blogersha-stolknulas-s-krokodilami",
+   "title": "Уехавшая из России в США блогерша столкнулась с крокодилами",
+   "link": "https://lenta.ru/news/2026/12/22/uehavshaya-iz-rossii-v-ssha-blogersha-stolknulas-s-krokodilami/",
+   "category": "Интернет и СМИ",
+   "date": "2026-12-22T20:15:00+00:00"
+  },
   {
    "id": "populyarnyy-rossiyskiy-komik-silno-zabolel",
    "title": "Популярный российский комик сильно заболел",
@@ -114,69 +177,6 @@
    "link": "https://lenta.ru/news/2026/12/22/rossiyskim-turistam-dali-sovety-na-fone-vspyshki-neizvestnoy-bolezni-v-egipte/",
    "category": "Путешествия",
    "date": "2026-12-22T16:03:00+00:00"
-  },
-  {
-   "id": "problemy-sistemy-ohlazhdeniya-mks-sochli-nekritichnymi",
-   "title": "Проблемы системы охлаждения МКС сочли некритичными",
-   "link": "https://lenta.ru/news/2026/12/22/problemy-sistemy-ohlazhdeniya-mks-sochli-nekritichnymi/",
-   "category": "Наука и техника",
-   "date": "2026-12-22T16:02:00+00:00"
-  },
-  {
-   "id": "gibridnyy-krossover-volkswagen-poluchil-pyat-zvezd-c-ncap",
-   "title": "Гибридный кроссовер Volkswagen получил пять звезд C-NCAP",
-   "link": "https://lenta.ru/news/2026/12/22/gibridnyy-krossover-volkswagen-poluchil-pyat-zvezd-c-ncap/",
-   "category": "Авто",
-   "date": "2026-12-22T16:01:00+00:00"
-  },
-  {
-   "id": "otkazavsheysya-ot-prosekko-volochkovoy-predlozhili-otpravitsya-v-sibir",
-   "title": "Отказавшейся от просекко Волочковой предложили отправиться в Сибирь",
-   "link": "https://lenta.ru/news/2026/12/22/otkazavsheysya-ot-prosekko-volochkovoy-predlozhili-otpravitsya-v-sibir/",
-   "category": "Культура",
-   "date": "2026-12-22T15:50:00+00:00"
-  },
-  {
-   "id": "psiholog-ob-yasnila-voznikayuschee-v-kontse-dekabrya-chuvstvo-toski",
-   "title": "Психолог объяснила возникающее в конце декабря чувство тоски",
-   "link": "https://lenta.ru/news/2026/12/22/psiholog-ob-yasnila-voznikayuschee-v-kontse-dekabrya-chuvstvo-toski/",
-   "category": "Забота о себе",
-   "date": "2026-12-22T15:47:00+00:00"
-  },
-  {
-   "id": "nazvana-glavnaya-oshibka-v-vospitanii-detey",
-   "title": "Названа главная ошибка в воспитании детей",
-   "link": "https://lenta.ru/news/2026/12/22/nazvana-glavnaya-oshibka-v-vospitanii-detey/",
-   "category": "Забота о себе",
-   "date": "2026-12-22T15:36:46+00:00"
-  },
-  {
-   "id": "rossiyan-prizvali-srochno-vyzyvat-skoruyu-pri-poyavlenii-chetyreh-simptomov",
-   "title": "Россиян призвали срочно вызывать скорую при появлении четырех симптомов",
-   "link": "https://lenta.ru/news/2026/12/22/rossiyan-prizvali-srochno-vyzyvat-skoruyu-pri-poyavlenii-chetyreh-simptomov/",
-   "category": "Забота о себе",
-   "date": "2026-12-22T15:34:00+00:00"
-  },
-  {
-   "id": "gagarina-obratilas-k-vladimiru-putinu",
-   "title": "Гагарина обратилась к Владимиру Путину",
-   "link": "https://lenta.ru/news/2026/12/22/gagarina-obratilas-k-vladimiru-putinu/",
-   "category": "Культура",
-   "date": "2026-12-22T15:33:00+00:00"
-  },
-  {
-   "id": "skabeeva-ukazala-na-signal-zelenskogo-zaluzhnomu",
-   "title": "Скабеева указала на сигнал Зеленского Залужному",
-   "link": "https://lenta.ru/news/2026/12/22/skabeeva-ukazala-na-signal-zelenskogo-zaluzhnomu/",
-   "category": "Интернет и СМИ",
-   "date": "2026-12-22T15:27:00+00:00"
-  },
-  {
-   "id": "moskovskih-avtomobilistov-predupredili-ob-opasnosti-na-dorogah",
-   "title": "Московских автомобилистов предупредили об опасности на дорогах",
-   "link": "https://lenta.ru/news/2026/12/22/moskovskih-avtomobilistov-predupredili-ob-opasnosti-na-dorogah/",
-   "category": "Авто",
-   "date": "2026-12-22T15:22:00+00:00"
   }
  ]
 }
