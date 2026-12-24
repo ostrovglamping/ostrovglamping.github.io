@@ -1,8 +1,78 @@
 {
  "source": "Lenta.ru",
- "updated": "2026-12-23T23:53:46.069290+00:00",
+ "updated": "2026-12-24T03:55:12.420780+00:00",
  "count": 25,
  "items": [
+  {
+   "id": "raskryty-luchshie-turisticheskie-napravleniya-na-vesnu",
+   "title": "Раскрыты лучшие туристические направления на весну",
+   "link": "https://lenta.ru/news/2026/12/24/raskryty-luchshie-turisticheskie-napravleniya-na-vesnu/",
+   "category": "Путешествия",
+   "date": "2026-12-24T03:40:27+00:00"
+  },
+  {
+   "id": "nazvany-bezopasnye-posle-40-let-nagruzki",
+   "title": "Названы безопасные после 40 лет нагрузки",
+   "link": "https://lenta.ru/news/2026/12/24/nazvany-bezopasnye-posle-40-let-nagruzki/",
+   "category": "Спорт",
+   "date": "2026-12-24T03:40:23+00:00"
+  },
+  {
+   "id": "ginekolog-rasskazal-o-taynoy-fantazii-i-poteryal-druzey",
+   "title": "Гинеколог рассказал о тайной фантазии и потерял друзей",
+   "link": "https://lenta.ru/news/2026/12/24/ginekolog-rasskazal-o-taynoy-fantazii-i-poteryal-druzey/",
+   "category": "Интернет и СМИ",
+   "date": "2026-12-24T03:01:35+00:00"
+  },
+  {
+   "id": "rossiyanam-perechislili-pervye-priznaki-priblizhayuschegosya-razvoda",
+   "title": "Россиянам перечислили первые признаки приближающегося развода",
+   "link": "https://lenta.ru/news/2026/12/24/rossiyanam-perechislili-pervye-priznaki-priblizhayuschegosya-razvoda/",
+   "category": "Забота о себе",
+   "date": "2026-12-24T03:01:31+00:00"
+  },
+  {
+   "id": "iskra",
+   "title": "Появление искр в микроволновке объяснили",
+   "link": "https://lenta.ru/news/2026/12/24/iskra/",
+   "category": "Наука и техника",
+   "date": "2026-12-24T03:01:27+00:00"
+  },
+  {
+   "id": "nazvany-bezopasnye-sroki-prigotovleniya-prazdnichnyh-blyud",
+   "title": "Названы безопасные сроки приготовления праздничных блюд",
+   "link": "https://lenta.ru/news/2026/12/24/nazvany-bezopasnye-sroki-prigotovleniya-prazdnichnyh-blyud/",
+   "category": "Забота о себе",
+   "date": "2026-12-24T02:32:50+00:00"
+  },
+  {
+   "id": "rossiyanka-opisala-massazhistov-v-tailande-frazoy-ne-vstayut-na-golovy-klientov",
+   "title": "Россиянка описала массажистов в Таиланде фразой «не встают на головы клиентов»",
+   "link": "https://lenta.ru/news/2026/12/24/rossiyanka-opisala-massazhistov-v-tailande-frazoy-ne-vstayut-na-golovy-klientov/",
+   "category": "Путешествия",
+   "date": "2026-12-24T02:32:43+00:00"
+  },
+  {
+   "id": "avtogigant-zapatentoval-neobychnuyu-tehnologiyu",
+   "title": "Автогигант запатентовал необычную технологию",
+   "link": "https://lenta.ru/news/2026/12/24/avtogigant-zapatentoval-neobychnuyu-tehnologiyu/",
+   "category": "Авто",
+   "date": "2026-12-24T02:32:40+00:00"
+  },
+  {
+   "id": "obnaruzheny-ostanki-ranee-neizvestnyh-nauke-suschestv",
+   "title": "Обнаружены останки ранее неизвестных науке существ",
+   "link": "https://lenta.ru/news/2026/12/24/obnaruzheny-ostanki-ranee-neizvestnyh-nauke-suschestv/",
+   "category": "Наука и техника",
+   "date": "2026-12-24T01:31:06+00:00"
+  },
+  {
+   "id": "devushka-iz-bogatoy-semi-ustydilas-parnya-rabotyagi-po-neozhidannoy-prichine",
+   "title": "Девушка из богатой семьи устыдилась парня-работяги по неожиданной причине",
+   "link": "https://lenta.ru/news/2026/12/24/devushka-iz-bogatoy-semi-ustydilas-parnya-rabotyagi-po-neozhidannoy-prichine/",
+   "category": "Интернет и СМИ",
+   "date": "2026-12-24T01:00:00+00:00"
+  },
   {
    "id": "bad-gift",
    "title": "Раскрыта опасность покупки умных устройств в подарок",
@@ -107,76 +177,6 @@
    "link": "https://lenta.ru/news/2026/12/23/kanadskiy-hokkeist-rasskazal-o-zhelaemyh-blyudah-s-novogodnego-stola-rossii/",
    "category": "Спорт",
    "date": "2026-12-23T17:46:18+00:00"
-  },
-  {
-   "id": "rossiyskie-turisty-massovo-ustremilis-v-odnu-stranu-afriki",
-   "title": "Российские туристы массово устремились в одну страну Африки",
-   "link": "https://lenta.ru/news/2026/12/23/rossiyskie-turisty-massovo-ustremilis-v-odnu-stranu-afriki/",
-   "category": "Путешествия",
-   "date": "2026-12-23T17:32:03+00:00"
-  },
-  {
-   "id": "passazhir-ugodil-v-tyurmu-posle-spora-ob-otkinutom-kresle-v-samolete",
-   "title": "Пассажир угодил в тюрьму после спора об откинутом кресле в самолете",
-   "link": "https://lenta.ru/news/2026/12/23/passazhir-ugodil-v-tyurmu-posle-spora-ob-otkinutom-kresle-v-samolete/",
-   "category": "Путешествия",
-   "date": "2026-12-23T17:06:35+00:00"
-  },
-  {
-   "id": "goblin-dal-sovet-adskim-komikam",
-   "title": "Гоблин дал совет «адским комикам»",
-   "link": "https://lenta.ru/news/2026/12/23/goblin-dal-sovet-adskim-komikam/",
-   "category": "Интернет и СМИ",
-   "date": "2026-12-23T17:05:00+00:00"
-  },
-  {
-   "id": "v-rossii-rasskazali-o-dorabotke-peroeda",
-   "title": "В России рассказали о доработке «Пероеда»",
-   "link": "https://lenta.ru/news/2026/12/23/v-rossii-rasskazali-o-dorabotke-peroeda/",
-   "category": "Наука и техника",
-   "date": "2026-12-23T17:04:05+00:00"
-  },
-  {
-   "id": "apellyatsionnaya-kollegiya-apl-rassmotrela-zhalobu-manchester-siti",
-   "title": "Апелляционная коллегия АПЛ рассмотрела жалобу «Манчестер Сити»",
-   "link": "https://lenta.ru/news/2026/12/23/apellyatsionnaya-kollegiya-apl-rassmotrela-zhalobu-manchester-siti/",
-   "category": "Спорт",
-   "date": "2026-12-23T17:00:44+00:00"
-  },
-  {
-   "id": "smolskie-vyigrali-singl-mikst-na-kubke-podmoskovya",
-   "title": "Смольские выиграли сингл-микст на Кубке Подмосковья",
-   "link": "https://lenta.ru/news/2026/12/23/smolskie-vyigrali-singl-mikst-na-kubke-podmoskovya/",
-   "category": "Спорт",
-   "date": "2026-12-23T16:59:43+00:00"
-  },
-  {
-   "id": "mishin-otsenil-vklyuchenie-semenenko-v-sostav-na-chempionat-evropy",
-   "title": "Мишин оценил включение Семененко в состав на чемпионат Европы",
-   "link": "https://lenta.ru/news/2026/12/23/mishin-otsenil-vklyuchenie-semenenko-v-sostav-na-chempionat-evropy/",
-   "category": "Спорт",
-   "date": "2026-12-23T16:58:43+00:00"
-  },
-  {
-   "id": "tyukavin-otkazalsya-perehodit-v-zenit-zimoy",
-   "title": "Тюкавин отказался переходить в «Зенит» зимой",
-   "link": "https://lenta.ru/news/2026/12/23/tyukavin-otkazalsya-perehodit-v-zenit-zimoy/",
-   "category": "Спорт",
-   "date": "2026-12-23T16:57:40+00:00"
-  },
-  {
-   "id": "angliyskiy-futbolist-rasskazal-ob-uvlechenii-russkim-pisatelem",
-   "title": "Английский футболист рассказал об увлечении русским писателем",
-   "link": "https://lenta.ru/news/2026/12/23/angliyskiy-futbolist-rasskazal-ob-uvlechenii-russkim-pisatelem/",
-   "category": "Спорт",
-   "date": "2026-12-23T16:55:56+00:00"
-  },
-  {
-   "id": "sergey-lazarev-priehal-k-fanatke-v-irkutsk",
-   "title": "Сергей Лазарев приехал к фанатке в Иркутск",
-   "link": "https://lenta.ru/news/2026/12/23/sergey-lazarev-priehal-k-fanatke-v-irkutsk/",
-   "category": "Культура",
-   "date": "2026-12-23T16:48:24+00:00"
   }
  ]
 }
