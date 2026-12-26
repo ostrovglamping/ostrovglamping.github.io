@@ -1,8 +1,36 @@
 {
  "source": "Lenta.ru",
- "updated": "2026-12-26T19:11:37.643264+00:00",
+ "updated": "2026-12-26T23:12:46.368849+00:00",
  "count": 25,
  "items": [
+  {
+   "id": "zaharova-postavila-diagnoz-inostrannym-zhurnalistam",
+   "title": "Захарова поставила диагноз иностранным журналистам",
+   "link": "https://lenta.ru/news/2026/12/27/zaharova-postavila-diagnoz-inostrannym-zhurnalistam/",
+   "category": "Интернет и СМИ",
+   "date": "2026-12-26T22:42:00+00:00"
+  },
+  {
+   "id": "poyavilis-podrobnosti-o-sostoyanii-popavshego-v-reanimatsiyu-solista-nepary",
+   "title": "Появились подробности о состоянии попавшего в реанимацию солиста «Непары»",
+   "link": "https://lenta.ru/news/2026/12/26/poyavilis-podrobnosti-o-sostoyanii-popavshego-v-reanimatsiyu-solista-nepary/",
+   "category": "Культура",
+   "date": "2026-12-26T20:48:23+00:00"
+  },
+  {
+   "id": "evropu-vysmeyali-posle-zayavleniya-putina",
+   "title": "Европу высмеяли после заявления Путина",
+   "link": "https://lenta.ru/news/2026/12/26/evropu-vysmeyali-posle-zayavleniya-putina/",
+   "category": "Интернет и СМИ",
+   "date": "2026-12-26T20:11:21+00:00"
+  },
+  {
+   "id": "izvestnyy-rossiyskiy-legkoatlet-umer-v-38-let",
+   "title": "Известный российский легкоатлет умер в 38 лет",
+   "link": "https://lenta.ru/news/2026/12/26/izvestnyy-rossiyskiy-legkoatlet-umer-v-38-let/",
+   "category": "Спорт",
+   "date": "2026-12-26T19:41:00+00:00"
+  },
   {
    "id": "voditel-nivy-pogib-pri-stolknovenii-s-lastochkoy-v-samarskoy-oblasti",
    "title": "Водитель «Нивы» погиб при столкновении с «Ласточкой» в Самарской области",
@@ -149,34 +177,6 @@
    "link": "https://lenta.ru/news/2026/12/26/putin-poruchil-rassmotret-zayavku-rossii-na-chempionaty-po-plavaniyu/",
    "category": "Спорт",
    "date": "2026-12-26T10:31:16+00:00"
-  },
-  {
-   "id": "parma-obygrala-mba-v-chempionate-edinoy-ligi-vtb",
-   "title": "«Парма» обыграла МБА в чемпионате Единой лиги ВТБ",
-   "link": "https://lenta.ru/news/2026/12/26/parma-obygrala-mba-v-chempionate-edinoy-ligi-vtb/",
-   "category": "Спорт",
-   "date": "2026-12-26T10:29:13+00:00"
-  },
-  {
-   "id": "dyukov-dopustil-otmenu-otstraneniya-sbornoy-rossii-fifa",
-   "title": "Дюков допустил отмену отстранения сборной России ФИФА",
-   "link": "https://lenta.ru/news/2026/12/26/dyukov-dopustil-otmenu-otstraneniya-sbornoy-rossii-fifa/",
-   "category": "Спорт",
-   "date": "2026-12-26T10:27:45+00:00"
-  },
-  {
-   "id": "batrakov-popal-v-spisok-luchshih-molodyh-futbolistov-mira",
-   "title": "Батраков попал в список лучших молодых футболистов мира",
-   "link": "https://lenta.ru/news/2026/12/26/batrakov-popal-v-spisok-luchshih-molodyh-futbolistov-mira/",
-   "category": "Спорт",
-   "date": "2026-12-26T10:26:41+00:00"
-  },
-  {
-   "id": "zhena-top-menedzhera-fifa-zabyla-dragotsennosti-na-100-tysyach-dollarov-v-otele",
-   "title": "Жена топ-менеджера ФИФА забыла драгоценности на 100 тысяч долларов в отеле",
-   "link": "https://lenta.ru/news/2026/12/26/zhena-top-menedzhera-fifa-zabyla-dragotsennosti-na-100-tysyach-dollarov-v-otele/",
-   "category": "Спорт",
-   "date": "2026-12-26T10:25:11+00:00"
   }
  ]
 }
