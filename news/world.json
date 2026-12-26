@@ -1,8 +1,29 @@
 {
  "source": "Lenta.ru",
- "updated": "2026-12-25T21:44:33.832557+00:00",
+ "updated": "2026-12-26T01:54:29.328532+00:00",
  "count": 25,
  "items": [
+  {
+   "id": "rossiyanam-dali-sovet-naschet-novogodnego-zastolya",
+   "title": "Академик дал россиянам совет насчет новогоднего застолья",
+   "link": "https://lenta.ru/news/2026/12/26/rossiyanam-dali-sovet-naschet-novogodnego-zastolya/",
+   "category": "Забота о себе",
+   "date": "2026-12-25T23:43:00+00:00"
+  },
+  {
+   "id": "v-rossiyskom-regione-dva-cheloveka-stali-zhertvoy-massovogo-dtp",
+   "title": "В российском регионе два человека стали жертвой массового ДТП",
+   "link": "https://lenta.ru/news/2026/12/26/v-rossiyskom-regione-dva-cheloveka-stali-zhertvoy-massovogo-dtp/",
+   "category": "Авто",
+   "date": "2026-12-25T22:47:13+00:00"
+  },
+  {
+   "id": "nazvany-sroki-zapuska-rossiyskogo-analoga-starlink-po-vsemu-miru",
+   "title": "Названы сроки запуска российского аналога Starlink «по всему миру»",
+   "link": "https://lenta.ru/news/2026/12/26/nazvany-sroki-zapuska-rossiyskogo-analoga-starlink-po-vsemu-miru/",
+   "category": "Интернет и СМИ",
+   "date": "2026-12-25T21:48:02+00:00"
+  },
   {
    "id": "shlemenko-stal-chempionom-aca",
    "title": "Шлеменко стал чемпионом ACA",
@@ -156,27 +177,6 @@
    "link": "https://lenta.ru/news/2026/12/25/hokkeist-tsska-rasskazal-o-vyrosshem-na-krasnoy-i-chernoy-ikre-rebenke/",
    "category": "Спорт",
    "date": "2026-12-25T16:09:17+00:00"
-  },
-  {
-   "id": "domogavshiysya-zhenschiny-v-samolete-passazhiry-ob-yasnilsya-frazoy-ona-sama-podavala-znaki",
-   "title": "Домогавшийся женщины в самолете пассажир объяснился фразой «она сама подавала знаки»",
-   "link": "https://lenta.ru/news/2026/12/25/domogavshiysya-zhenschiny-v-samolete-passazhiry-ob-yasnilsya-frazoy-ona-sama-podavala-znaki/",
-   "category": "Путешествия",
-   "date": "2026-12-25T16:07:26+00:00"
-  },
-  {
-   "id": "evropeyskaya-stantsiya-uletit-k-asteroidu-benguella",
-   "title": "Европейская станция улетит к астероиду Бенгуэлла",
-   "link": "https://lenta.ru/news/2026/12/25/evropeyskaya-stantsiya-uletit-k-asteroidu-benguella/",
-   "category": "Наука и техника",
-   "date": "2026-12-25T16:04:27+00:00"
-  },
-  {
-   "id": "kartunkova",
-   "title": "Звезда КВН погналась с вешалкой за непослушными детьми",
-   "link": "https://lenta.ru/news/2026/12/25/kartunkova/",
-   "category": "Интернет и СМИ",
-   "date": "2026-12-25T16:01:02+00:00"
   }
  ]
 }
