@@ -1,8 +1,43 @@
 {
  "source": "Lenta.ru",
- "updated": "2026-12-26T14:31:48.231819+00:00",
+ "updated": "2026-12-26T19:11:37.643264+00:00",
  "count": 25,
  "items": [
+  {
+   "id": "voditel-nivy-pogib-pri-stolknovenii-s-lastochkoy-v-samarskoy-oblasti",
+   "title": "Водитель «Нивы» погиб при столкновении с «Ласточкой» в Самарской области",
+   "link": "https://lenta.ru/news/2026/12/26/voditel-nivy-pogib-pri-stolknovenii-s-lastochkoy-v-samarskoy-oblasti/",
+   "category": "Авто",
+   "date": "2026-12-26T17:52:46+00:00"
+  },
+  {
+   "id": "solist-nepary-shoua-popal-v-reanimatsiyu-v-den-rozhdeniya",
+   "title": "Солист «Непары» Шоуа попал в реанимацию в день рождения",
+   "link": "https://lenta.ru/news/2026/12/26/solist-nepary-shoua-popal-v-reanimatsiyu-v-den-rozhdeniya/",
+   "category": "Культура",
+   "date": "2026-12-26T15:12:33+00:00"
+  },
+  {
+   "id": "v-krymu-poobeschali-prodolzhit-borbu-za-vozvraschenie-skifskogo-zolota",
+   "title": "В Крыму пообещали продолжить борьбу за возвращение скифского золота",
+   "link": "https://lenta.ru/news/2026/12/26/v-krymu-poobeschali-prodolzhit-borbu-za-vozvraschenie-skifskogo-zolota/",
+   "category": "Культура",
+   "date": "2026-12-26T14:45:11+00:00"
+  },
+  {
+   "id": "medvedeva-otsenila-perspektivy-figurista-malinina",
+   "title": "Медведева оценила перспективы фигуриста Малинина",
+   "link": "https://lenta.ru/news/2026/12/26/medvedeva-otsenila-perspektivy-figurista-malinina/",
+   "category": "Спорт",
+   "date": "2026-12-26T14:38:21+00:00"
+  },
+  {
+   "id": "rossiyskie-turisty-ostalis-bez-deneg-za-granitsey-pered-novym-godom",
+   "title": "Российские туристы остались без денег за границей перед Новым годом",
+   "link": "https://lenta.ru/news/2026/12/26/rossiyskie-turisty-ostalis-bez-deneg-za-granitsey-pered-novym-godom/",
+   "category": "Путешествия",
+   "date": "2026-12-26T14:29:00+00:00"
+  },
   {
    "id": "nazvany-problemy-vozvrascheniya-rossiyskih-hokkeistov-na-turniry",
    "title": "Названы проблемы возвращения российских хоккеистов на турниры",
@@ -142,41 +177,6 @@
    "link": "https://lenta.ru/news/2026/12/26/zhena-top-menedzhera-fifa-zabyla-dragotsennosti-na-100-tysyach-dollarov-v-otele/",
    "category": "Спорт",
    "date": "2026-12-26T10:25:11+00:00"
-  },
-  {
-   "id": "rekordsmen-v-bege-umer-v-28-let",
-   "title": "Рекордсмен в беге умер в 28 лет",
-   "link": "https://lenta.ru/news/2026/12/26/rekordsmen-v-bege-umer-v-28-let/",
-   "category": "Спорт",
-   "date": "2026-12-26T09:21:11+00:00"
-  },
-  {
-   "id": "syn-bari-alibasova-rasskazal-o-sostoyanii-ego-zdorovya",
-   "title": "Сын Бари Алибасова рассказал о состоянии здоровья продюсера",
-   "link": "https://lenta.ru/news/2026/12/26/syn-bari-alibasova-rasskazal-o-sostoyanii-ego-zdorovya/",
-   "category": "Культура",
-   "date": "2026-12-26T09:19:57+00:00"
-  },
-  {
-   "id": "trusova-rasskazala-o-travmah-s-kotorymi-vystupala-ves-sezon",
-   "title": "Трусова рассказала о травмах, с которыми выступала весь сезон",
-   "link": "https://lenta.ru/news/2026/12/26/trusova-rasskazala-o-travmah-s-kotorymi-vystupala-ves-sezon/",
-   "category": "Спорт",
-   "date": "2026-12-26T09:19:57+00:00"
-  },
-  {
-   "id": "uefa-nachal-rassledovanie-iz-za-bannerov-galatasaraya",
-   "title": "УЕФА начал расследование из-за баннеров «Галатасарая»",
-   "link": "https://lenta.ru/news/2026/12/26/uefa-nachal-rassledovanie-iz-za-bannerov-galatasaraya/",
-   "category": "Спорт",
-   "date": "2026-12-26T09:18:11+00:00"
-  },
-  {
-   "id": "sobolenko-obygrala-osaku-i-vyshla-v-polufinal-the-six",
-   "title": "Соболенко обыграла Осаку и вышла в полуфинал The Six",
-   "link": "https://lenta.ru/news/2026/12/26/sobolenko-obygrala-osaku-i-vyshla-v-polufinal-the-six/",
-   "category": "Спорт",
-   "date": "2026-12-26T09:16:36+00:00"
   }
  ]
 }
