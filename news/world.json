@@ -1,8 +1,29 @@
 {
  "source": "Lenta.ru",
- "updated": "2026-12-26T23:12:46.368849+00:00",
+ "updated": "2026-12-27T03:09:13.214969+00:00",
  "count": 25,
  "items": [
+  {
+   "id": "zagadochno-ischeznuvshaya-vo-vietname-rossiyskaya-model-nashlas",
+   "title": "Загадочно исчезнувшая во Вьетнаме российская модель нашлась",
+   "link": "https://lenta.ru/news/2026/12/27/zagadochno-ischeznuvshaya-vo-vietname-rossiyskaya-model-nashlas/",
+   "category": "Путешествия",
+   "date": "2026-12-27T03:02:36+00:00"
+  },
+  {
+   "id": "nazvany-neochevidnye-priznaki-pnevmonii",
+   "title": "Названы неочевидные признаки пневмонии",
+   "link": "https://lenta.ru/news/2026/12/27/nazvany-neochevidnye-priznaki-pnevmonii/",
+   "category": "Наука и техника",
+   "date": "2026-12-27T01:23:05+00:00"
+  },
+  {
+   "id": "zhena-popavshego-v-reanimatsiyu-solista-nepary-rasskazala-o-ego-sostoyanii",
+   "title": "Жена попавшего в реанимацию солиста «Непары» рассказала о его состоянии",
+   "link": "https://lenta.ru/news/2026/12/27/zhena-popavshego-v-reanimatsiyu-solista-nepary-rasskazala-o-ego-sostoyanii/",
+   "category": "Культура",
+   "date": "2026-12-27T00:04:00+00:00"
+  },
   {
    "id": "zaharova-postavila-diagnoz-inostrannym-zhurnalistam",
    "title": "Захарова поставила диагноз иностранным журналистам",
@@ -156,27 +177,6 @@
    "link": "https://lenta.ru/news/2026/12/26/infantino-otvetil-na-kritiku-rasshireniya-formata-chempionata-mira/",
    "category": "Спорт",
    "date": "2026-12-26T10:34:55+00:00"
-  },
-  {
-   "id": "rodnina-otsenila-zayavlenie-zagitovoy-o-zavershenii-kariery",
-   "title": "Роднина оценила заявление Загитовой о завершении карьеры",
-   "link": "https://lenta.ru/news/2026/12/26/rodnina-otsenila-zayavlenie-zagitovoy-o-zavershenii-kariery/",
-   "category": "Спорт",
-   "date": "2026-12-26T10:33:53+00:00"
-  },
-  {
-   "id": "putin-poruchil-razrabotat-kontseptsiyu-razvitiya-massovogo-sporta",
-   "title": "Путин поручил разработать концепцию развития массового спорта",
-   "link": "https://lenta.ru/news/2026/12/26/putin-poruchil-razrabotat-kontseptsiyu-razvitiya-massovogo-sporta/",
-   "category": "Спорт",
-   "date": "2026-12-26T10:32:06+00:00"
-  },
-  {
-   "id": "putin-poruchil-rassmotret-zayavku-rossii-na-chempionaty-po-plavaniyu",
-   "title": "Путин поручил рассмотреть заявку России на чемпионаты по плаванию",
-   "link": "https://lenta.ru/news/2026/12/26/putin-poruchil-rassmotret-zayavku-rossii-na-chempionaty-po-plavaniyu/",
-   "category": "Спорт",
-   "date": "2026-12-26T10:31:16+00:00"
   }
  ]
 }
