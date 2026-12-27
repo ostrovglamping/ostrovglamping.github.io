@@ -1,8 +1,78 @@
 {
  "source": "Lenta.ru",
- "updated": "2026-12-27T17:10:18.276246+00:00",
+ "updated": "2026-12-27T21:39:00.439599+00:00",
  "count": 25,
  "items": [
+  {
+   "id": "admiral-vladimirskiy-baltflota-posetit-antarktidu",
+   "title": "«Адмирал Владимирский» Балтфлота посетит Антарктиду",
+   "link": "https://lenta.ru/news/2026/12/28/admiral-vladimirskiy-baltflota-posetit-antarktidu/",
+   "category": "Наука и техника",
+   "date": "2026-12-27T21:30:47+00:00"
+  },
+  {
+   "id": "poyavilos-novoe-zayavlenie-o-dvizhenii-avtotransporta-po-krymskomu-mostu",
+   "title": "Появилось новое заявление о движении автотранспорта по Крымскому мосту",
+   "link": "https://lenta.ru/news/2026/12/28/poyavilos-novoe-zayavlenie-o-dvizhenii-avtotransporta-po-krymskomu-mostu/",
+   "category": "Путешествия",
+   "date": "2026-12-27T21:29:00+00:00"
+  },
+  {
+   "id": "rossiyan-predupredili-o-novoy-sheme-vzloma-akkauntov-v-telegram",
+   "title": "Россиян предупредили о новой схеме взлома аккаунтов в Telegram",
+   "link": "https://lenta.ru/news/2026/12/28/rossiyan-predupredili-o-novoy-sheme-vzloma-akkauntov-v-telegram/",
+   "category": "Интернет и СМИ",
+   "date": "2026-12-27T21:15:50+00:00"
+  },
+  {
+   "id": "ukrainskaya-olimpiyskaya-chempionka-otreagirovala-na-smert-tarasovoy",
+   "title": "Украинская олимпийская чемпионка отреагировала на смерть Тарасовой",
+   "link": "https://lenta.ru/news/2026/12/27/ukrainskaya-olimpiyskaya-chempionka-otreagirovala-na-smert-tarasovoy/",
+   "category": "Спорт",
+   "date": "2026-12-27T20:41:00+00:00"
+  },
+  {
+   "id": "populyarnyy-rossiyskiy-akter-podderzhal-popravki-o-pokaze-kureniya-v-kino",
+   "title": "Популярный российский актер поддержал поправки о показе курения в кино",
+   "link": "https://lenta.ru/news/2026/12/27/populyarnyy-rossiyskiy-akter-podderzhal-popravki-o-pokaze-kureniya-v-kino/",
+   "category": "Культура",
+   "date": "2026-12-27T20:23:00+00:00"
+  },
+  {
+   "id": "dvukratnyy-olimpiyskiy-chempion-iz-yaponii-na-russkom-yazyke-vyskazalsya-o-smerti-tarasovoy",
+   "title": "Двукратный олимпийский чемпион из Японии на русском языке высказался о смерти Тарасовой",
+   "link": "https://lenta.ru/news/2026/12/27/dvukratnyy-olimpiyskiy-chempion-iz-yaponii-na-russkom-yazyke-vyskazalsya-o-smerti-tarasovoy/",
+   "category": "Спорт",
+   "date": "2026-12-27T19:27:13+00:00"
+  },
+  {
+   "id": "yagudin-cherez-slezy-obratilsya-k-tatyane-tarasovoy",
+   "title": "Ягудин через слезы обратился к Татьяне Тарасовой",
+   "link": "https://lenta.ru/news/2026/12/27/yagudin-cherez-slezy-obratilsya-k-tatyane-tarasovoy/",
+   "category": "Спорт",
+   "date": "2026-12-27T18:45:00+00:00"
+  },
+  {
+   "id": "vrach-nevrolog-rasskazala-o-posledstviyah-raboty-v-mnogozadachnom-rezhime",
+   "title": "Врач-невролог рассказала о последствиях работы в многозадачном режиме",
+   "link": "https://lenta.ru/news/2026/12/27/vrach-nevrolog-rasskazala-o-posledstviyah-raboty-v-mnogozadachnom-rezhime/",
+   "category": "Забота о себе",
+   "date": "2026-12-27T18:35:33+00:00"
+  },
+  {
+   "id": "navka-otreagirovala-na-smert-tarasovoy",
+   "title": "Навка отреагировала на смерть Тарасовой",
+   "link": "https://lenta.ru/news/2026/12/27/navka-otreagirovala-na-smert-tarasovoy/",
+   "category": "Спорт",
+   "date": "2026-12-27T18:12:47+00:00"
+  },
+  {
+   "id": "gustoy-tuman-paralizoval-aviasoobschenie-v-moskve",
+   "title": "Густой туман парализовал авиасообщение в Москве",
+   "link": "https://lenta.ru/news/2026/12/27/gustoy-tuman-paralizoval-aviasoobschenie-v-moskve/",
+   "category": "Путешествия",
+   "date": "2026-12-27T17:51:00+00:00"
+  },
   {
    "id": "rasstrel",
    "title": "В Кремле оценили мем о расстреле россиян",
@@ -107,76 +177,6 @@
    "link": "https://lenta.ru/news/2026/12/27/trusovu-pozdravili-s-pobedoy-na-chempionate-rossii-na-shou/",
    "category": "Спорт",
    "date": "2026-12-27T14:15:22+00:00"
-  },
-  {
-   "id": "sbornaya-chehii-razgromila-norvegiyu-na-starte-mchm-2027",
-   "title": "Сборная Чехии разгромила Норвегию на старте МЧМ-2027",
-   "link": "https://lenta.ru/news/2026/12/27/sbornaya-chehii-razgromila-norvegiyu-na-starte-mchm-2027/",
-   "category": "Спорт",
-   "date": "2026-12-27T14:14:32+00:00"
-  },
-  {
-   "id": "trener-al-hilyalya-indzagi-perenes-ekstrennuyu-operatsiyu",
-   "title": "Тренер «Аль-Хиляля» Индзаги перенес экстренную операцию",
-   "link": "https://lenta.ru/news/2026/12/27/trener-al-hilyalya-indzagi-perenes-ekstrennuyu-operatsiyu/",
-   "category": "Спорт",
-   "date": "2026-12-27T14:13:50+00:00"
-  },
-  {
-   "id": "medvedeva-otsenila-motivatsiyu-trusovoy-posle-vozvrascheniya-v-sport",
-   "title": "Медведева оценила мотивацию Трусовой после возвращения в спорт",
-   "link": "https://lenta.ru/news/2026/12/27/medvedeva-otsenila-motivatsiyu-trusovoy-posle-vozvrascheniya-v-sport/",
-   "category": "Спорт",
-   "date": "2026-12-27T14:13:11+00:00"
-  },
-  {
-   "id": "dinamo-i-zenit-kazan-vyshli-v-final-superkubka-rossii",
-   "title": "«Динамо» и «Зенит-Казань» вышли в финал Суперкубка России",
-   "link": "https://lenta.ru/news/2026/12/27/dinamo-i-zenit-kazan-vyshli-v-final-superkubka-rossii/",
-   "category": "Спорт",
-   "date": "2026-12-27T14:10:27+00:00"
-  },
-  {
-   "id": "kihira-vpervye-vyigrala-chempionat-yaponii-v-tantsah-na-ldu",
-   "title": "Кихира впервые выиграла чемпионат Японии в танцах на льду",
-   "link": "https://lenta.ru/news/2026/12/27/kihira-vpervye-vyigrala-chempionat-yaponii-v-tantsah-na-ldu/",
-   "category": "Спорт",
-   "date": "2026-12-27T14:09:54+00:00"
-  },
-  {
-   "id": "florida-razgromila-tampu-v-samom-grubom-matche-sezona",
-   "title": "«Флорида» разгромила «Тампу» в самом грубом матче сезона",
-   "link": "https://lenta.ru/news/2026/12/27/florida-razgromila-tampu-v-samom-grubom-matche-sezona/",
-   "category": "Спорт",
-   "date": "2026-12-27T14:09:15+00:00"
-  },
-  {
-   "id": "tarasovu-pohoronyat-na-vagankovskom-kladbische",
-   "title": "Тарасову похоронят на Ваганьковском кладбище",
-   "link": "https://lenta.ru/news/2026/12/27/tarasovu-pohoronyat-na-vagankovskom-kladbische/",
-   "category": "Спорт",
-   "date": "2026-12-27T14:05:24+00:00"
-  },
-  {
-   "id": "nazvano-vremya-ozhidaniya-na-rossiysko-polskoy-granitse",
-   "title": "Польша усилила досмотры на границе с Россией",
-   "link": "https://lenta.ru/news/2026/12/27/nazvano-vremya-ozhidaniya-na-rossiysko-polskoy-granitse/",
-   "category": "Путешествия",
-   "date": "2026-12-27T13:25:00+00:00"
-  },
-  {
-   "id": "long-tatyana-tarasova",
-   "title": "Умерла тренер Татьяна Тарасова, воспитавшая множество фигуристов-чемпионов. Ее обожали миллионы россиян",
-   "link": "https://lenta.ru/news/2026/12/27/long-tatyana-tarasova/",
-   "category": "Спорт",
-   "date": "2026-12-27T13:08:00+00:00"
-  },
-  {
-   "id": "osnova",
-   "title": "Тутта Ларсен высказалась об уехавших из России артистах",
-   "link": "https://lenta.ru/news/2026/12/27/osnova/",
-   "category": "Интернет и СМИ",
-   "date": "2026-12-27T13:00:00+00:00"
   }
  ]
 }
