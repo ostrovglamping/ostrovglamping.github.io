@@ -1,14 +1,126 @@
 {
  "source": "Lenta.ru",
- "updated": "2026-12-29T23:58:57.756080+00:00",
+ "updated": "2026-12-30T04:58:54.601929+00:00",
  "count": 25,
  "items": [
+  {
+   "id": "nadejno",
+   "title": "Развеян миф о надежности современной бытовой техники",
+   "link": "https://lenta.ru/news/2026/12/30/nadejno/",
+   "category": "Наука и техника",
+   "date": "2026-12-30T04:47:09+00:00"
+  },
+  {
+   "id": "effektivnost-populyarnyh-sposobov-otrezvleniya-avtomobilistov-otsenili",
+   "title": "Эффективность популярных способов отрезвления автомобилистов оценили",
+   "link": "https://lenta.ru/news/2026/12/30/effektivnost-populyarnyh-sposobov-otrezvleniya-avtomobilistov-otsenili/",
+   "category": "Авто",
+   "date": "2026-12-30T04:32:04+00:00"
+  },
+  {
+   "id": "rossiyanka-opisala-poezdku-v-gorod-evropy-frazoy-vysokie-tseny-i-kilometrovye-ocheredi",
+   "title": "Россиянка описала поездку в город Европы фразой «высокие цены и километровые очереди»",
+   "link": "https://lenta.ru/news/2026/12/30/rossiyanka-opisala-poezdku-v-gorod-evropy-frazoy-vysokie-tseny-i-kilometrovye-ocheredi/",
+   "category": "Путешествия",
+   "date": "2026-12-30T04:32:00+00:00"
+  },
+  {
+   "id": "rossiyanam-dali-sovet-po-organizatsii-dieticheskogo-menyu-na-novyy-god",
+   "title": "Россиянам дали совет по организации диетического меню на Новый год",
+   "link": "https://lenta.ru/news/2026/12/30/rossiyanam-dali-sovet-po-organizatsii-dieticheskogo-menyu-na-novyy-god/",
+   "category": "Забота о себе",
+   "date": "2026-12-30T04:31:50+00:00"
+  },
+  {
+   "id": "nazvany-glavnye-shemy-moshennikov-pered-novym-godom",
+   "title": "Названы главные схемы мошенников перед Новым годом",
+   "link": "https://lenta.ru/news/2026/12/30/nazvany-glavnye-shemy-moshennikov-pered-novym-godom/",
+   "category": "Интернет и СМИ",
+   "date": "2026-12-30T04:31:00+00:00"
+  },
+  {
+   "id": "zhurova-nazvala-luchshih-rossiyskih-sportsmenov-po-itogam-2026-goda",
+   "title": "Журова назвала лучших российских спортсменов по итогам 2026 года",
+   "link": "https://lenta.ru/news/2026/12/29/zhurova-nazvala-luchshih-rossiyskih-sportsmenov-po-itogam-2026-goda/",
+   "category": "Спорт",
+   "date": "2026-12-30T04:00:00+00:00"
+  },
+  {
+   "id": "shef-povar-raskryl-retsept-poleznogo-salata-olivie",
+   "title": "Шеф-повар раскрыл рецепт полезного салата оливье",
+   "link": "https://lenta.ru/news/2026/12/30/shef-povar-raskryl-retsept-poleznogo-salata-olivie/",
+   "category": "Забота о себе",
+   "date": "2026-12-30T03:31:27+00:00"
+  },
+  {
+   "id": "posudomoika",
+   "title": "Названы причины плохой работы посудомоечной машины",
+   "link": "https://lenta.ru/news/2026/12/30/posudomoika/",
+   "category": "Наука и техника",
+   "date": "2026-12-30T03:31:23+00:00"
+  },
+  {
+   "id": "piloty-i-styuardessy-raskryli-pravdu-o-sekse-drug-s-drugom",
+   "title": "Пилоты и стюардессы раскрыли правду о сексе друг с другом",
+   "link": "https://lenta.ru/news/2026/12/30/piloty-i-styuardessy-raskryli-pravdu-o-sekse-drug-s-drugom/",
+   "category": "Интернет и СМИ",
+   "date": "2026-12-30T03:02:35+00:00"
+  },
+  {
+   "id": "vrach-dal-sovety-ot-pereedaniya-na-novogodnih-prazdnikah",
+   "title": "Врач дал советы от переедания на новогодних праздниках",
+   "link": "https://lenta.ru/news/2026/12/30/vrach-dal-sovety-ot-pereedaniya-na-novogodnih-prazdnikah/",
+   "category": "Забота о себе",
+   "date": "2026-12-30T03:02:00+00:00"
+  },
+  {
+   "id": "rossiyanka-pozhila-na-kube-i-rasskazala-o-garazhe-v-gostinoy-i-oknah-bez-stekol",
+   "title": "Россиянка пожила на Кубе и рассказала о гараже в гостиной и окнах без стекол",
+   "link": "https://lenta.ru/news/2026/12/30/rossiyanka-pozhila-na-kube-i-rasskazala-o-garazhe-v-gostinoy-i-oknah-bez-stekol/",
+   "category": "Путешествия",
+   "date": "2026-12-30T02:30:00+00:00"
+  },
+  {
+   "id": "vladelets-inomarki-obnaruzhil-obman-avtoservisa-spustya-tri-goda-posle-remonta",
+   "title": "Владелец иномарки обнаружил обман автосервиса спустя три года после ремонта",
+   "link": "https://lenta.ru/news/2026/12/30/vladelets-inomarki-obnaruzhil-obman-avtoservisa-spustya-tri-goda-posle-remonta/",
+   "category": "Авто",
+   "date": "2026-12-30T02:30:00+00:00"
+  },
+  {
+   "id": "narkolog-nazval-glavnye-oshibki-rossiyan-pri-raspitii-alkogolya",
+   "title": "Нарколог назвал главные ошибки россиян при распитии алкоголя",
+   "link": "https://lenta.ru/news/2026/12/30/narkolog-nazval-glavnye-oshibki-rossiyan-pri-raspitii-alkogolya/",
+   "category": "Забота о себе",
+   "date": "2026-12-30T02:01:59+00:00"
+  },
+  {
+   "id": "rossiyanam-nazvali-dopustimuyu-portsiyu-holodtsa",
+   "title": "Россиянам назвали допустимую порцию холодца",
+   "link": "https://lenta.ru/news/2026/12/30/rossiyanam-nazvali-dopustimuyu-portsiyu-holodtsa/",
+   "category": "Забота о себе",
+   "date": "2026-12-30T01:35:49+00:00"
+  },
+  {
+   "id": "na-zapade-rasskazali-o-prevraschenii-su-57-v-komandnyy-punkt",
+   "title": "На Западе рассказали о превращении Су-57 в командный пункт",
+   "link": "https://lenta.ru/news/2026/12/30/na-zapade-rasskazali-o-prevraschenii-su-57-v-komandnyy-punkt/",
+   "category": "Наука и техника",
+   "date": "2026-12-30T01:11:54+00:00"
+  },
+  {
+   "id": "pasynok-sbezhavshego-v-argentinu-chlena-gitleryugenda-rasskazal-o-zhizni-s-nim",
+   "title": "Пасынок сбежавшего в Аргентину члена гитлерюгенда рассказал о жизни с ним",
+   "link": "https://lenta.ru/news/2026/12/30/pasynok-sbezhavshego-v-argentinu-chlena-gitleryugenda-rasskazal-o-zhizni-s-nim/",
+   "category": "Интернет и СМИ",
+   "date": "2026-12-30T01:04:36+00:00"
+  },
   {
    "id": "strannaya-nahodka-na-avstraliyskom-plyazhe-pozabavila-polzovateley-seti",
    "title": "Странная находка на австралийском пляже позабавила пользователей",
    "link": "https://lenta.ru/news/2026/12/30/strannaya-nahodka-na-avstraliyskom-plyazhe-pozabavila-polzovateley-seti/",
    "category": "Интернет и СМИ",
-   "date": "2026-12-29T23:33:35+00:00"
+   "date": "2026-12-29T23:33:00+00:00"
   },
   {
    "id": "hidden-setting",
@@ -65,118 +177,6 @@
    "link": "https://lenta.ru/news/2026/12/29/spacex-reshila-sozdat-bespereboynuyu-svyaz-na-lune/",
    "category": "Наука и техника",
    "date": "2026-12-29T19:16:00+00:00"
-  },
-  {
-   "id": "razvitie",
-   "title": "В России проанализировали дроны ВСУ и пришли к одному выводу",
-   "link": "https://lenta.ru/news/2026/12/29/razvitie/",
-   "category": "Наука и техника",
-   "date": "2026-12-29T18:52:33+00:00"
-  },
-  {
-   "id": "lazareva",
-   "title": "Лазарева снялась с волшебным гномом и поговорила сама с собой",
-   "link": "https://lenta.ru/news/2026/12/29/lazareva/",
-   "category": "Интернет и СМИ",
-   "date": "2026-12-29T18:15:47+00:00"
-  },
-  {
-   "id": "olimpiyskiy-chempion-otsenil-ideyu-boykota-prosmotra-molodezhnogo-chempionata-mira-po-hokkeyu",
-   "title": "Олимпийский чемпион оценил идею бойкота просмотра молодежного чемпионата мира по хоккею",
-   "link": "https://lenta.ru/news/2026/12/29/olimpiyskiy-chempion-otsenil-ideyu-boykota-prosmotra-molodezhnogo-chempionata-mira-po-hokkeyu/",
-   "category": "Спорт",
-   "date": "2026-12-29T18:12:09+00:00"
-  },
-  {
-   "id": "zhena-petrosyana-opisala-posledniy-mesyats-2026-goda-slovami-kto-sdoh-tot-loh",
-   "title": "Жена Петросяна описала последний месяц 2026 года словами «кто сдох, тот лох»",
-   "link": "https://lenta.ru/news/2026/12/29/zhena-petrosyana-opisala-posledniy-mesyats-2026-goda-slovami-kto-sdoh-tot-loh/",
-   "category": "Интернет и СМИ",
-   "date": "2026-12-29T17:55:21+00:00"
-  },
-  {
-   "id": "boevoy-robot-kurier-stal-evakuatorom",
-   "title": "Боевой робот «Курьер» стал «Эвакуатором»",
-   "link": "https://lenta.ru/news/2026/12/29/boevoy-robot-kurier-stal-evakuatorom/",
-   "category": "Наука и техника",
-   "date": "2026-12-29T17:42:52+00:00"
-  },
-  {
-   "id": "russkiy-messi-ob-yasnil-zavershenie-kariery-futbolista-v-31-god",
-   "title": "«Русский Месси» объяснил завершение карьеры футболиста в 31 год",
-   "link": "https://lenta.ru/news/2026/12/29/russkiy-messi-ob-yasnil-zavershenie-kariery-futbolista-v-31-god/",
-   "category": "Спорт",
-   "date": "2026-12-29T17:40:00+00:00"
-  },
-  {
-   "id": "zvezda-kadetstva-vystupil-protiv-novogodnih-salyutov",
-   "title": "Звезда «Кадетства» выступил против новогодних салютов",
-   "link": "https://lenta.ru/news/2026/12/29/zvezda-kadetstva-vystupil-protiv-novogodnih-salyutov/",
-   "category": "Культура",
-   "date": "2026-12-29T17:26:00+00:00"
-  },
-  {
-   "id": "rossiyskiy-gubernator-voplotil-v-zhizn-mechtu-inostrantsev-i-otobedal-u-semi-kolbasenko",
-   "title": "Российский губернатор воплотил в жизнь мечту иностранцев и отобедал у семьи Колбасенко",
-   "link": "https://lenta.ru/news/2026/12/29/rossiyskiy-gubernator-voplotil-v-zhizn-mechtu-inostrantsev-i-otobedal-u-semi-kolbasenko/",
-   "category": "Интернет и СМИ",
-   "date": "2026-12-29T17:22:51+00:00"
-  },
-  {
-   "id": "puteshestvennik-proglotil-90-paketikov-s-kokainom-na-milliony-rubley-i-popalsya-v-tailande",
-   "title": "Путешественник проглотил 90 пакетиков с кокаином на миллионы рублей и попался в Таиланде",
-   "link": "https://lenta.ru/news/2026/12/29/puteshestvennik-proglotil-90-paketikov-s-kokainom-na-milliony-rubley-i-popalsya-v-tailande/",
-   "category": "Путешествия",
-   "date": "2026-12-29T17:02:25+00:00"
-  },
-  {
-   "id": "win-z",
-   "title": "Раскрыта полезная комбинация клавиш в Windows",
-   "link": "https://lenta.ru/news/2026/12/29/win-z/",
-   "category": "Наука и техника",
-   "date": "2026-12-29T16:58:12+00:00"
-  },
-  {
-   "id": "moshenniki-atakovali-rossiyan-s-pomoschyu-garri-pottera",
-   "title": "Мошенники атаковали россиян с помощью Гарри Поттера",
-   "link": "https://lenta.ru/news/2026/12/29/moshenniki-atakovali-rossiyan-s-pomoschyu-garri-pottera/",
-   "category": "Интернет и СМИ",
-   "date": "2026-12-29T16:51:42+00:00"
-  },
-  {
-   "id": "nonna-grishaeva-priznalas-v-otkaze-ot-s-emok-v-kultovom-seriale",
-   "title": "Нонна Гришаева призналась в отказе от съемок в культовом сериале",
-   "link": "https://lenta.ru/news/2026/12/29/nonna-grishaeva-priznalas-v-otkaze-ot-s-emok-v-kultovom-seriale/",
-   "category": "Культура",
-   "date": "2026-12-29T16:51:24+00:00"
-  },
-  {
-   "id": "rossiyanam-raskryli-sposoby-vozvrata-deneg-za-nekachestvennyy-remont-mashiny",
-   "title": "Россиянам раскрыли способы возврата денег за некачественный ремонт машины",
-   "link": "https://lenta.ru/news/2026/12/29/rossiyanam-raskryli-sposoby-vozvrata-deneg-za-nekachestvennyy-remont-mashiny/",
-   "category": "Авто",
-   "date": "2026-12-29T16:30:41+00:00"
-  },
-  {
-   "id": "styuardessa-v-mini-zabralas-na-telezhku-s-edoy-v-samolete-i-vzbudorazhila-polzovateley-seti",
-   "title": "Стюардесса в мини забралась на тележку с едой в самолете и взбудоражила пользователей сети",
-   "link": "https://lenta.ru/news/2026/12/29/styuardessa-v-mini-zabralas-na-telezhku-s-edoy-v-samolete-i-vzbudorazhila-polzovateley-seti/",
-   "category": "Путешествия",
-   "date": "2026-12-29T16:28:08+00:00"
-  },
-  {
-   "id": "durov",
-   "title": "Слитые хакерами в сеть данные прозвали файлами Дурова",
-   "link": "https://lenta.ru/news/2026/12/29/durov/",
-   "category": "Интернет и СМИ",
-   "date": "2026-12-29T16:27:13+00:00"
-  },
-  {
-   "id": "na-ukraine-modernizirovali-sky-sentinel-iz-za-geraney",
-   "title": "На Украине модернизировали Sky Sentinel из-за «Гераней»",
-   "link": "https://lenta.ru/news/2026/12/29/na-ukraine-modernizirovali-sky-sentinel-iz-za-geraney/",
-   "category": "Наука и техника",
-   "date": "2026-12-29T16:15:30+00:00"
   }
  ]
 }
