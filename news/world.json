@@ -1,8 +1,127 @@
 {
  "source": "Lenta.ru",
- "updated": "2027-01-01T02:17:47.414090+00:00",
+ "updated": "2027-01-01T10:25:31.109435+00:00",
  "count": 25,
  "items": [
+  {
+   "id": "dve-rossiyanki-sestry-vyshli-v-chetvertfinal-sprinta-na-tur-de-ski",
+   "title": "Две россиянки-сестры вышли в четвертьфинал спринта на «Тур де Ски»",
+   "link": "https://lenta.ru/news/2027/01/01/dve-rossiyanki-sestry-vyshli-v-chetvertfinal-sprinta-na-tur-de-ski/",
+   "category": "Спорт",
+   "date": "2027-01-01T10:06:00+00:00"
+  },
+  {
+   "id": "rossiyanam-posovetovali-ne-doedat-novogodnie-salaty",
+   "title": "Россиянам посоветовали не доедать новогодние салаты",
+   "link": "https://lenta.ru/news/2027/01/01/rossiyanam-posovetovali-ne-doedat-novogodnie-salaty/",
+   "category": "Забота о себе",
+   "date": "2027-01-01T10:04:08+00:00"
+  },
+  {
+   "id": "mishin-rasskazal-za-chto-blagodaren-uhodyaschemu-godu",
+   "title": "Мишин рассказал, за что благодарен уходящему году",
+   "link": "https://lenta.ru/news/2027/01/01/mishin-rasskazal-za-chto-blagodaren-uhodyaschemu-godu/",
+   "category": "Спорт",
+   "date": "2027-01-01T09:53:22+00:00"
+  },
+  {
+   "id": "opredelilis-vse-pary-1-4-finala-molodezhnogo-chempionata-mira-po-hokkeyu",
+   "title": "Определились все пары 1/4 финала молодежного чемпионата мира по хоккею",
+   "link": "https://lenta.ru/news/2027/01/01/opredelilis-vse-pary-1-4-finala-molodezhnogo-chempionata-mira-po-hokkeyu/",
+   "category": "Спорт",
+   "date": "2027-01-01T09:49:03+00:00"
+  },
+  {
+   "id": "tampa-proigrala-pervyy-match-posle-otstraneniya-kucherova",
+   "title": "«Тампа» проиграла первый матч после отстранения Кучерова",
+   "link": "https://lenta.ru/news/2027/01/01/tampa-proigrala-pervyy-match-posle-otstraneniya-kucherova/",
+   "category": "Спорт",
+   "date": "2027-01-01T09:13:28+00:00"
+  },
+  {
+   "id": "chelovekopodobnye-roboty-maska-sygrali-v-futbol-i-edva-ne-ugodili-v-skandal",
+   "title": "Человекоподобные роботы Маска сыграли в футбол и едва не угодили в скандал",
+   "link": "https://lenta.ru/news/2027/01/01/chelovekopodobnye-roboty-maska-sygrali-v-futbol-i-edva-ne-ugodili-v-skandal/",
+   "category": "Наука и техника",
+   "date": "2027-01-01T08:43:22+00:00"
+  },
+  {
+   "id": "niderlandy-otkazalis-otmenyat-translyatsiyu-kontserta-s-rossiyskim-dirizherom",
+   "title": "Нидерланды отказались отменять трансляцию концерта с российским дирижером",
+   "link": "https://lenta.ru/news/2027/01/01/niderlandy-otkazalis-otmenyat-translyatsiyu-kontserta-s-rossiyskim-dirizherom/",
+   "category": "Культура",
+   "date": "2027-01-01T08:20:43+00:00"
+  },
+  {
+   "id": "rossiyan-predupredili-ob-opasnyh-preparatah-pri-pohmelie",
+   "title": "Россиян предупредили об опасных препаратах при похмелье",
+   "link": "https://lenta.ru/news/2027/01/01/rossiyan-predupredili-ob-opasnyh-preparatah-pri-pohmelie/",
+   "category": "Забота о себе",
+   "date": "2027-01-01T08:12:52+00:00"
+  },
+  {
+   "id": "fetisov-vyskazalsya-o-reshenii-kluba-nhl-otstranit-rossiyskogo-hokkeista-kucherova",
+   "title": "Фетисов высказался о решении клуба НХЛ отстранить российского хоккеиста Кучерова",
+   "link": "https://lenta.ru/news/2027/01/01/fetisov-vyskazalsya-o-reshenii-kluba-nhl-otstranit-rossiyskogo-hokkeista-kucherova/",
+   "category": "Спорт",
+   "date": "2027-01-01T07:42:40+00:00"
+  },
+  {
+   "id": "raskryty-effektivnye-pravila-bystrogo-vosstanovleniya-posle-novogodney-nochi",
+   "title": "Раскрыты эффективные правила быстрого восстановления после новогодней ночи",
+   "link": "https://lenta.ru/news/2027/01/02/raskryty-effektivnye-pravila-bystrogo-vosstanovleniya-posle-novogodney-nochi/",
+   "category": "Забота о себе",
+   "date": "2027-01-01T07:40:43+00:00"
+  },
+  {
+   "id": "odna-detal-v-novogodnem-obraschenii-mertsa-vyzvala-ostruyu-kritiku",
+   "title": "Одна деталь в новогоднем обращении Мерца вызвала острую критику",
+   "link": "https://lenta.ru/news/2027/01/01/odna-detal-v-novogodnem-obraschenii-mertsa-vyzvala-ostruyu-kritiku/",
+   "category": "Интернет и СМИ",
+   "date": "2027-01-01T06:34:00+00:00"
+  },
+  {
+   "id": "vliyatelnaya-britanskaya-gazeta-opublikovala-predskazaniya-na-2027-god",
+   "title": "Влиятельная британская газета опубликовала предсказания на 2027 год",
+   "link": "https://lenta.ru/news/2027/01/01/vliyatelnaya-britanskaya-gazeta-opublikovala-predskazaniya-na-2027-god/",
+   "category": "Интернет и СМИ",
+   "date": "2027-01-01T06:20:54+00:00"
+  },
+  {
+   "id": "nazvano-kolichestvo-dostupnyh-dlya-rossiyan-bez-vizy-stran",
+   "title": "Названо количество доступных для россиян без визы стран",
+   "link": "https://lenta.ru/news/2027/01/01/nazvano-kolichestvo-dostupnyh-dlya-rossiyan-bez-vizy-stran/",
+   "category": "Путешествия",
+   "date": "2027-01-01T05:48:19+00:00"
+  },
+  {
+   "id": "rossiyanam-nazvali-sposoby-oblegchit-sostoyanie-pri-pereedanii",
+   "title": "Россиянам назвали способы облегчить состояние при переедании",
+   "link": "https://lenta.ru/news/2027/01/01/rossiyanam-nazvali-sposoby-oblegchit-sostoyanie-pri-pereedanii/",
+   "category": "Забота о себе",
+   "date": "2027-01-01T05:01:21+00:00"
+  },
+  {
+   "id": "nazvany-sposoby-sohranit-narezannye-ovoschi-posle-zastolya",
+   "title": "Названы способы сохранить нарезанные овощи после застолья",
+   "link": "https://lenta.ru/news/2027/01/01/nazvany-sposoby-sohranit-narezannye-ovoschi-posle-zastolya/",
+   "category": "Забота о себе",
+   "date": "2027-01-01T04:31:28+00:00"
+  },
+  {
+   "id": "rossiyanam-nazvali-predelnyy-srok-hraneniya-salatov-s-mayonezom",
+   "title": "Россиянам назвали предельный срок хранения салатов с майонезом",
+   "link": "https://lenta.ru/news/2027/01/01/rossiyanam-nazvali-predelnyy-srok-hraneniya-salatov-s-mayonezom/",
+   "category": "Забота о себе",
+   "date": "2027-01-01T04:01:16+00:00"
+  },
+  {
+   "id": "severnaya-koreya-zayavila-ob-uspeshnom-ispytanii-kompleksa-pvo-protiv-ballisticheskih-raket",
+   "title": "Северная Корея заявила об успешном испытании комплекса ПВО против баллистических ракет",
+   "link": "https://lenta.ru/news/2027/01/01/severnaya-koreya-zayavila-ob-uspeshnom-ispytanii-kompleksa-pvo-protiv-ballisticheskih-raket/",
+   "category": "Наука и техника",
+   "date": "2027-01-01T03:32:56+00:00"
+  },
   {
    "id": "vrach-nazvala-srok-bezopasnogo-hraneniya-novogodnih-salatov",
    "title": "Врач назвала срок безопасного хранения новогодних салатов",
@@ -58,125 +177,6 @@
    "link": "https://lenta.ru/news/2027/01/01/long-mazik/",
    "category": "Забота о себе",
    "date": "2026-12-31T21:01:48+00:00"
-  },
-  {
-   "id": "pered-matchem-nhl-v-nyu-yorke-vklyuchili-pesnyu-diskoteki-avarii",
-   "title": "Перед матчем НХЛ в Нью-Йорке включили песню «Дискотеки Аварии»",
-   "link": "https://lenta.ru/news/2026/12/31/pered-matchem-nhl-v-nyu-yorke-vklyuchili-pesnyu-diskoteki-avarii/",
-   "category": "Спорт",
-   "date": "2026-12-31T16:36:00+00:00"
-  },
-  {
-   "id": "kanadskiy-hokkeist-spartaka-nazval-samyy-slozhnyy-aspekt-zhizni-v-rossii",
-   "title": "Канадский хоккеист «Спартака» назвал самый сложный аспект жизни в России",
-   "link": "https://lenta.ru/news/2026/12/31/kanadskiy-hokkeist-spartaka-nazval-samyy-slozhnyy-aspekt-zhizni-v-rossii/",
-   "category": "Спорт",
-   "date": "2026-12-31T16:07:39+00:00"
-  },
-  {
-   "id": "desyatkov-pokinul-amur-i-vozglavit-admiral",
-   "title": "Десятков покинул «Амур» и возглавит «Адмирал»",
-   "link": "https://lenta.ru/news/2026/12/31/desyatkov-pokinul-amur-i-vozglavit-admiral/",
-   "category": "Спорт",
-   "date": "2026-12-31T14:55:39+00:00"
-  },
-  {
-   "id": "fetisov-nazval-lyubimoe-mesto-otdyha-za-granitsey",
-   "title": "Фетисов назвал любимое место отдыха за границей",
-   "link": "https://lenta.ru/news/2026/12/31/fetisov-nazval-lyubimoe-mesto-otdyha-za-granitsey/",
-   "category": "Спорт",
-   "date": "2026-12-31T14:19:00+00:00"
-  },
-  {
-   "id": "profsoyuz-nhl-mozhet-osporit-otstranenie-kucherova",
-   "title": "Профсоюз НХЛ может оспорить отстранение Кучерова",
-   "link": "https://lenta.ru/news/2026/12/31/profsoyuz-nhl-mozhet-osporit-otstranenie-kucherova/",
-   "category": "Спорт",
-   "date": "2026-12-31T14:18:14+00:00"
-  },
-  {
-   "id": "olga-buzova-zayavila-o-zhelanii-stat-materyu-v-gryaduschem-godu",
-   "title": "Ольга Бузова заявила о желании стать матерью в грядущем году",
-   "link": "https://lenta.ru/news/2026/12/31/olga-buzova-zayavila-o-zhelanii-stat-materyu-v-gryaduschem-godu/",
-   "category": "Культура",
-   "date": "2026-12-31T14:13:13+00:00"
-  },
-  {
-   "id": "zastryavshih-v-peschere-podarok-spasli",
-   "title": "Застрявших в пещере Подарок спасли",
-   "link": "https://lenta.ru/news/2026/12/31/zastryavshih-v-peschere-podarok-spasli/",
-   "category": "Путешествия",
-   "date": "2026-12-31T13:43:16+00:00"
-  },
-  {
-   "id": "tretyak-nazval-glavnoe-sobytie-2026-goda-v-rossiyskom-sporte",
-   "title": "Третьяк назвал главное событие 2026 года в российском спорте",
-   "link": "https://lenta.ru/news/2026/12/31/tretyak-nazval-glavnoe-sobytie-2026-goda-v-rossiyskom-sporte/",
-   "category": "Спорт",
-   "date": "2026-12-31T13:20:08+00:00"
-  },
-  {
-   "id": "fssr-obzhalovala-nedopusk-ekipazhey-saney-dvoek",
-   "title": "ФССР обжаловала недопуск экипажей саней-двоек",
-   "link": "https://lenta.ru/news/2026/12/31/fssr-obzhalovala-nedopusk-ekipazhey-saney-dvoek/",
-   "category": "Спорт",
-   "date": "2026-12-31T13:10:56+00:00"
-  },
-  {
-   "id": "infantino-vyrazil-soboleznovaniya-v-svyazi-so-smertyu-vratarya-santosa",
-   "title": "Инфантино выразил соболезнования в связи со смертью вратаря «Сантоса»",
-   "link": "https://lenta.ru/news/2026/12/31/infantino-vyrazil-soboleznovaniya-v-svyazi-so-smertyu-vratarya-santosa/",
-   "category": "Спорт",
-   "date": "2026-12-31T13:07:39+00:00"
-  },
-  {
-   "id": "norvezhtsy-pobedili-v-rozhdestvenskoy-gonke-po-biatlonu",
-   "title": "Норвежцы победили в Рождественской гонке по биатлону",
-   "link": "https://lenta.ru/news/2026/12/31/norvezhtsy-pobedili-v-rozhdestvenskoy-gonke-po-biatlonu/",
-   "category": "Спорт",
-   "date": "2026-12-31T13:03:24+00:00"
-  },
-  {
-   "id": "zhena-pogibshego-v-more-brazilskogo-futbolista-podelilas-podrobnostyami-sluchivshegosya",
-   "title": "Жена погибшего в море бразильского футболиста поделилась подробностями случившегося",
-   "link": "https://lenta.ru/news/2026/12/31/zhena-pogibshego-v-more-brazilskogo-futbolista-podelilas-podrobnostyami-sluchivshegosya/",
-   "category": "Спорт",
-   "date": "2026-12-31T12:26:12+00:00"
-  },
-  {
-   "id": "nazvany-prichiny-nochnoy-boli-zubov",
-   "title": "Названы причины ночной зубной боли",
-   "link": "https://lenta.ru/news/2026/12/31/nazvany-prichiny-nochnoy-boli-zubov/",
-   "category": "Забота о себе",
-   "date": "2026-12-31T11:39:40+00:00"
-  },
-  {
-   "id": "smenivshiy-grazhdanstvo-rossiyskiy-figurist-otsenil-uhod-syna-plyuschenko-pod-flag-azerbaydzhana",
-   "title": "Сменивший гражданство российский фигурист оценил уход сына Плющенко под флаг Азербайджана",
-   "link": "https://lenta.ru/news/2026/12/31/smenivshiy-grazhdanstvo-rossiyskiy-figurist-otsenil-uhod-syna-plyuschenko-pod-flag-azerbaydzhana/",
-   "category": "Спорт",
-   "date": "2026-12-31T11:03:28+00:00"
-  },
-  {
-   "id": "rossiyan-predupredili-o-roste-svyazannyh-s-novogodnim-dosugom-moshennicheskih-shem",
-   "title": "Россиян предупредили о росте связанных с новогодним досугом мошеннических схем",
-   "link": "https://lenta.ru/news/2026/12/31/rossiyan-predupredili-o-roste-svyazannyh-s-novogodnim-dosugom-moshennicheskih-shem/",
-   "category": "Интернет и СМИ",
-   "date": "2026-12-31T10:00:41+00:00"
-  },
-  {
-   "id": "klub-nhl-otstranil-rossiyskogo-hokkeista",
-   "title": "Клуб НХЛ отстранил российского хоккеиста",
-   "link": "https://lenta.ru/news/2026/12/31/klub-nhl-otstranil-rossiyskogo-hokkeista/",
-   "category": "Спорт",
-   "date": "2026-12-31T09:20:00+00:00"
-  },
-  {
-   "id": "panarin-nabral-1000-e-ochko-v-nhl",
-   "title": "Панарин набрал 1000-е очко в НХЛ",
-   "link": "https://lenta.ru/news/2026/12/31/panarin-nabral-1000-e-ochko-v-nhl/",
-   "category": "Спорт",
-   "date": "2026-12-31T09:11:00+00:00"
   }
  ]
 }
