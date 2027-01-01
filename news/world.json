@@ -1,8 +1,92 @@
 {
  "source": "Lenta.ru",
- "updated": "2027-01-01T10:25:31.109435+00:00",
+ "updated": "2027-01-01T18:38:04.620643+00:00",
  "count": 25,
  "items": [
+  {
+   "id": "novogodnee-obraschenie-zelenskogo-raskritikovali",
+   "title": "Новогоднее обращение Зеленского раскритиковали",
+   "link": "https://lenta.ru/news/2027/01/01/novogodnee-obraschenie-zelenskogo-raskritikovali/",
+   "category": "Интернет и СМИ",
+   "date": "2027-01-01T16:16:58+00:00"
+  },
+  {
+   "id": "rossiyane-rinulis-remontirovat-iphone-na-fone-rosta-tsen-na-tehniku-iz-za-rubezha",
+   "title": "Россияне ринулись ремонтировать iPhone на фоне роста цен на технику из-за рубежа",
+   "link": "https://lenta.ru/news/2027/01/01/rossiyane-rinulis-remontirovat-iphone-na-fone-rosta-tsen-na-tehniku-iz-za-rubezha/",
+   "category": "Наука и техника",
+   "date": "2027-01-01T15:53:05+00:00"
+  },
+  {
+   "id": "makrona-obvinili-v-chrezmernoy-lyubvi-k-ukraine",
+   "title": "Макрона обвинили в чрезмерной любви к Украине",
+   "link": "https://lenta.ru/news/2027/01/01/makrona-obvinili-v-chrezmernoy-lyubvi-k-ukraine/",
+   "category": "Интернет и СМИ",
+   "date": "2027-01-01T14:53:30+00:00"
+  },
+  {
+   "id": "amerikanskaya-figuristka-rasskazala-o-samom-yarkom-vpechatlenii-ot-poezdki-v-rossiyu",
+   "title": "Американская фигуристка рассказала о самом ярком впечатлении от поездки в Россию",
+   "link": "https://lenta.ru/news/2027/01/01/amerikanskaya-figuristka-rasskazala-o-samom-yarkom-vpechatlenii-ot-poezdki-v-rossiyu/",
+   "category": "Спорт",
+   "date": "2027-01-01T14:50:35+00:00"
+  },
+  {
+   "id": "kinopoisk-izvinilsya-za-sryv-translyatsii-obrascheniya-putina-i-boya-kurantov",
+   "title": "«Кинопоиск» извинился за срыв трансляции обращения Путина и боя курантов",
+   "link": "https://lenta.ru/news/2027/01/01/kinopoisk-izvinilsya-za-sryv-translyatsii-obrascheniya-putina-i-boya-kurantov/",
+   "category": "Интернет и СМИ",
+   "date": "2027-01-01T14:03:00+00:00"
+  },
+  {
+   "id": "raskryta-svyaz-nelechenyh-zubov-s-otstavaniem-detey-v-razvitii",
+   "title": "Раскрыта связь нелеченых зубов с отставанием детей в развитии",
+   "link": "https://lenta.ru/news/2027/01/01/raskryta-svyaz-nelechenyh-zubov-s-otstavaniem-detey-v-razvitii/",
+   "category": "Забота о себе",
+   "date": "2027-01-01T13:01:03+00:00"
+  },
+  {
+   "id": "stali-izvestny-novye-podrobnosti-gibeli-brazilskogo-futbolista-v-more",
+   "title": "Стали известны новые подробности гибели бразильского футболиста в море",
+   "link": "https://lenta.ru/news/2027/01/01/stali-izvestny-novye-podrobnosti-gibeli-brazilskogo-futbolista-v-more/",
+   "category": "Спорт",
+   "date": "2027-01-01T12:54:00+00:00"
+  },
+  {
+   "id": "malkin-vyshel-na-tretie-mesto-po-matcham-v-nhl-sredi-rossiyan",
+   "title": "Малкин вышел на третье место по матчам в НХЛ среди россиян",
+   "link": "https://lenta.ru/news/2027/01/01/malkin-vyshel-na-tretie-mesto-po-matcham-v-nhl-sredi-rossiyan/",
+   "category": "Спорт",
+   "date": "2027-01-01T11:55:04+00:00"
+  },
+  {
+   "id": "rossiyskaya-pevitsa-otmetila-novyy-god-v-kompanii-kanie-uesta",
+   "title": "Российская певица отметила Новый год в компании Канье Уэста",
+   "link": "https://lenta.ru/news/2027/01/01/rossiyskaya-pevitsa-otmetila-novyy-god-v-kompanii-kanie-uesta/",
+   "category": "Культура",
+   "date": "2027-01-01T11:45:54+00:00"
+  },
+  {
+   "id": "rossiyanam-napomnili-o-novyh-pravilah-medosvidetelstvovaniya-voditeley",
+   "title": "Россиянам напомнили о новых правилах медосвидетельствования водителей",
+   "link": "https://lenta.ru/news/2027/01/01/rossiyanam-napomnili-o-novyh-pravilah-medosvidetelstvovaniya-voditeley/",
+   "category": "Авто",
+   "date": "2027-01-01T11:36:56+00:00"
+  },
+  {
+   "id": "nazvana-tsena-polnogo-otkaza-es-ot-rossiyskogo-gaza",
+   "title": "Названа цена полного отказа ЕС от российского газа",
+   "link": "https://lenta.ru/news/2027/01/01/nazvana-tsena-polnogo-otkaza-es-ot-rossiyskogo-gaza/",
+   "category": "Интернет и СМИ",
+   "date": "2027-01-01T11:29:14+00:00"
+  },
+  {
+   "id": "byvshiy-futbolist-spartaka-nazval-raznitsu-v-prazdnovanii-novogo-goda-v-rossii-i-ssha",
+   "title": "Бывший футболист «Спартака» назвал разницу в праздновании Нового года в России и США",
+   "link": "https://lenta.ru/news/2027/01/01/byvshiy-futbolist-spartaka-nazval-raznitsu-v-prazdnovanii-novogo-goda-v-rossii-i-ssha/",
+   "category": "Спорт",
+   "date": "2027-01-01T11:03:20+00:00"
+  },
   {
    "id": "dve-rossiyanki-sestry-vyshli-v-chetvertfinal-sprinta-na-tur-de-ski",
    "title": "Две россиянки-сестры вышли в четвертьфинал спринта на «Тур де Ски»",
@@ -15,7 +99,7 @@
    "title": "Россиянам посоветовали не доедать новогодние салаты",
    "link": "https://lenta.ru/news/2027/01/01/rossiyanam-posovetovali-ne-doedat-novogodnie-salaty/",
    "category": "Забота о себе",
-   "date": "2027-01-01T10:04:08+00:00"
+   "date": "2027-01-01T10:04:00+00:00"
   },
   {
    "id": "mishin-rasskazal-za-chto-blagodaren-uhodyaschemu-godu",
@@ -93,90 +177,6 @@
    "link": "https://lenta.ru/news/2027/01/01/nazvano-kolichestvo-dostupnyh-dlya-rossiyan-bez-vizy-stran/",
    "category": "Путешествия",
    "date": "2027-01-01T05:48:19+00:00"
-  },
-  {
-   "id": "rossiyanam-nazvali-sposoby-oblegchit-sostoyanie-pri-pereedanii",
-   "title": "Россиянам назвали способы облегчить состояние при переедании",
-   "link": "https://lenta.ru/news/2027/01/01/rossiyanam-nazvali-sposoby-oblegchit-sostoyanie-pri-pereedanii/",
-   "category": "Забота о себе",
-   "date": "2027-01-01T05:01:21+00:00"
-  },
-  {
-   "id": "nazvany-sposoby-sohranit-narezannye-ovoschi-posle-zastolya",
-   "title": "Названы способы сохранить нарезанные овощи после застолья",
-   "link": "https://lenta.ru/news/2027/01/01/nazvany-sposoby-sohranit-narezannye-ovoschi-posle-zastolya/",
-   "category": "Забота о себе",
-   "date": "2027-01-01T04:31:28+00:00"
-  },
-  {
-   "id": "rossiyanam-nazvali-predelnyy-srok-hraneniya-salatov-s-mayonezom",
-   "title": "Россиянам назвали предельный срок хранения салатов с майонезом",
-   "link": "https://lenta.ru/news/2027/01/01/rossiyanam-nazvali-predelnyy-srok-hraneniya-salatov-s-mayonezom/",
-   "category": "Забота о себе",
-   "date": "2027-01-01T04:01:16+00:00"
-  },
-  {
-   "id": "severnaya-koreya-zayavila-ob-uspeshnom-ispytanii-kompleksa-pvo-protiv-ballisticheskih-raket",
-   "title": "Северная Корея заявила об успешном испытании комплекса ПВО против баллистических ракет",
-   "link": "https://lenta.ru/news/2027/01/01/severnaya-koreya-zayavila-ob-uspeshnom-ispytanii-kompleksa-pvo-protiv-ballisticheskih-raket/",
-   "category": "Наука и техника",
-   "date": "2027-01-01T03:32:56+00:00"
-  },
-  {
-   "id": "vrach-nazvala-srok-bezopasnogo-hraneniya-novogodnih-salatov",
-   "title": "Врач назвала срок безопасного хранения новогодних салатов",
-   "link": "https://lenta.ru/news/2027/01/01/vrach-nazvala-srok-bezopasnogo-hraneniya-novogodnih-salatov/",
-   "category": "Забота о себе",
-   "date": "2027-01-01T02:04:00+00:00"
-  },
-  {
-   "id": "psiholog-nazvala-rossiyanam-osnovnuyu-prichinu-odinochestva",
-   "title": "Психолог назвала россиянам основную причину одиночества",
-   "link": "https://lenta.ru/news/2027/01/01/psiholog-nazvala-rossiyanam-osnovnuyu-prichinu-odinochestva/",
-   "category": "Забота о себе",
-   "date": "2027-01-01T00:30:00+00:00"
-  },
-  {
-   "id": "roskosmos-opublikoval-snimok-zemli-v-pervye-minuty-2027-goda",
-   "title": "«Роскосмос» опубликовал снимок Земли в первые минуты 2027 года",
-   "link": "https://lenta.ru/news/2027/01/01/roskosmos-opublikoval-snimok-zemli-v-pervye-minuty-2027-goda/",
-   "category": "Наука и техника",
-   "date": "2026-12-31T23:30:00+00:00"
-  },
-  {
-   "id": "bespoleznost-rassola-pri-pohmelie-ob-yasnila-vrach",
-   "title": "Бесполезность рассола при похмелье объяснила врач",
-   "link": "https://lenta.ru/news/2027/01/01/bespoleznost-rassola-pri-pohmelie-ob-yasnila-vrach/",
-   "category": "Забота о себе",
-   "date": "2026-12-31T23:22:52+00:00"
-  },
-  {
-   "id": "rossiyanam-dali-sovety-po-pitaniyu-v-novogodnie-prazdniki",
-   "title": "Россиянам дали советы по питанию в новогодние праздники",
-   "link": "https://lenta.ru/news/2027/01/01/rossiyanam-dali-sovety-po-pitaniyu-v-novogodnie-prazdniki/",
-   "category": "Забота о себе",
-   "date": "2026-12-31T21:18:47+00:00"
-  },
-  {
-   "id": "umerla-stsenaristka-koshmara-pered-rozhdestvom-i-edvarda-ruki-nozhnitsy",
-   "title": "Умерла сценаристка «Кошмара перед Рождеством» и «Эдварда Руки-ножницы»",
-   "link": "https://lenta.ru/news/2026/12/31/umerla-stsenaristka-koshmara-pered-rozhdestvom-i-edvarda-ruki-nozhnitsy/",
-   "category": "Культура",
-   "date": "2026-12-31T21:12:00+00:00"
-  },
-  {
-   "id": "ovechkin-priblizilsya-k-snayperskomu-rekordu-nhl",
-   "title": "Овечкин приблизился к снайперскому рекорду НХЛ",
-   "link": "https://lenta.ru/news/2027/01/01/ovechkin-priblizilsya-k-snayperskomu-rekordu-nhl/",
-   "category": "Спорт",
-   "date": "2026-12-31T21:02:00+00:00"
-  },
-  {
-   "id": "long-mazik",
-   "title": "«В салатах он — не единственная проблема». Почему майонез демонизируют и можно ли есть его и быть здоровым? Отвечают врачи",
-   "link": "https://lenta.ru/news/2027/01/01/long-mazik/",
-   "category": "Забота о себе",
-   "date": "2026-12-31T21:01:48+00:00"
   }
  ]
 }
