@@ -1,8 +1,43 @@
 {
  "source": "Lenta.ru",
- "updated": "2027-01-01T18:38:04.620643+00:00",
+ "updated": "2027-01-02T00:21:31.521131+00:00",
  "count": 25,
  "items": [
+  {
+   "id": "grok-napomnil-o-prestupleniyah-banderovtsev",
+   "title": "Grok напомнил о преступлениях бандеровцев",
+   "link": "https://lenta.ru/news/2027/01/02/grok-napomnil-o-prestupleniyah-banderovtsev/",
+   "category": "Интернет и СМИ",
+   "date": "2027-01-01T21:49:33+00:00"
+  },
+  {
+   "id": "rossiya-primenila-novye-giperzvukovye-rakety-pri-udare-po-ukraine",
+   "title": "Россия применила новые гиперзвуковые ракеты при ударе по Украине",
+   "link": "https://lenta.ru/news/2027/01/02/rossiya-primenila-novye-giperzvukovye-rakety-pri-udare-po-ukraine/",
+   "category": "Наука и техника",
+   "date": "2027-01-01T21:10:13+00:00"
+  },
+  {
+   "id": "hakery-pohitili-dannye-vseh-zhiteley-litvy",
+   "title": "Хакеры похитили данные почти всех жителей Литвы",
+   "link": "https://lenta.ru/news/2027/01/01/hakery-pohitili-dannye-vseh-zhiteley-litvy/",
+   "category": "Интернет и СМИ",
+   "date": "2027-01-01T20:43:00+00:00"
+  },
+  {
+   "id": "novogodniy-kontsert-v-vene-pod-upravleniem-dirizhera-iz-rossii-sorval-ovatsii",
+   "title": "Новогодний концерт в Вене под управлением дирижера из России сорвал овации",
+   "link": "https://lenta.ru/news/2027/01/01/novogodniy-kontsert-v-vene-pod-upravleniem-dirizhera-iz-rossii-sorval-ovatsii/",
+   "category": "Культура",
+   "date": "2027-01-01T20:02:00+00:00"
+  },
+  {
+   "id": "11-sbornyh-otkazalis-igrat-s-rossiey-na-chm-po-hokkeyu",
+   "title": "11 сборных отказались играть с Россией на ЧМ по хоккею",
+   "link": "https://lenta.ru/news/2027/01/01/11-sbornyh-otkazalis-igrat-s-rossiey-na-chm-po-hokkeyu/",
+   "category": "Спорт",
+   "date": "2027-01-01T18:55:00+00:00"
+  },
   {
    "id": "novogodnee-obraschenie-zelenskogo-raskritikovali",
    "title": "Новогоднее обращение Зеленского раскритиковали",
@@ -142,41 +177,6 @@
    "link": "https://lenta.ru/news/2027/01/01/rossiyan-predupredili-ob-opasnyh-preparatah-pri-pohmelie/",
    "category": "Забота о себе",
    "date": "2027-01-01T08:12:52+00:00"
-  },
-  {
-   "id": "fetisov-vyskazalsya-o-reshenii-kluba-nhl-otstranit-rossiyskogo-hokkeista-kucherova",
-   "title": "Фетисов высказался о решении клуба НХЛ отстранить российского хоккеиста Кучерова",
-   "link": "https://lenta.ru/news/2027/01/01/fetisov-vyskazalsya-o-reshenii-kluba-nhl-otstranit-rossiyskogo-hokkeista-kucherova/",
-   "category": "Спорт",
-   "date": "2027-01-01T07:42:40+00:00"
-  },
-  {
-   "id": "raskryty-effektivnye-pravila-bystrogo-vosstanovleniya-posle-novogodney-nochi",
-   "title": "Раскрыты эффективные правила быстрого восстановления после новогодней ночи",
-   "link": "https://lenta.ru/news/2027/01/02/raskryty-effektivnye-pravila-bystrogo-vosstanovleniya-posle-novogodney-nochi/",
-   "category": "Забота о себе",
-   "date": "2027-01-01T07:40:43+00:00"
-  },
-  {
-   "id": "odna-detal-v-novogodnem-obraschenii-mertsa-vyzvala-ostruyu-kritiku",
-   "title": "Одна деталь в новогоднем обращении Мерца вызвала острую критику",
-   "link": "https://lenta.ru/news/2027/01/01/odna-detal-v-novogodnem-obraschenii-mertsa-vyzvala-ostruyu-kritiku/",
-   "category": "Интернет и СМИ",
-   "date": "2027-01-01T06:34:00+00:00"
-  },
-  {
-   "id": "vliyatelnaya-britanskaya-gazeta-opublikovala-predskazaniya-na-2027-god",
-   "title": "Влиятельная британская газета опубликовала предсказания на 2027 год",
-   "link": "https://lenta.ru/news/2027/01/01/vliyatelnaya-britanskaya-gazeta-opublikovala-predskazaniya-na-2027-god/",
-   "category": "Интернет и СМИ",
-   "date": "2027-01-01T06:20:54+00:00"
-  },
-  {
-   "id": "nazvano-kolichestvo-dostupnyh-dlya-rossiyan-bez-vizy-stran",
-   "title": "Названо количество доступных для россиян без визы стран",
-   "link": "https://lenta.ru/news/2027/01/01/nazvano-kolichestvo-dostupnyh-dlya-rossiyan-bez-vizy-stran/",
-   "category": "Путешествия",
-   "date": "2027-01-01T05:48:19+00:00"
   }
  ]
 }
