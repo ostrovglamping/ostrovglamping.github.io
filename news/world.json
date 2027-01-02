@@ -1,8 +1,29 @@
 {
  "source": "Lenta.ru",
- "updated": "2027-01-02T00:21:31.521131+00:00",
+ "updated": "2027-01-02T07:19:44.547559+00:00",
  "count": 25,
  "items": [
+  {
+   "id": "narkolog-predupredil-o-tonkoy-grani-mezhdu-prazdnichnym-upotrebleniem-alkogolya-i-zapoem",
+   "title": "Нарколог предупредил о тонкой грани между праздничным употреблением алкоголя и запоем",
+   "link": "https://lenta.ru/news/2027/01/02/narkolog-predupredil-o-tonkoy-grani-mezhdu-prazdnichnym-upotrebleniem-alkogolya-i-zapoem/",
+   "category": "Забота о себе",
+   "date": "2027-01-02T07:01:03+00:00"
+  },
+  {
+   "id": "nevrolog-nazvala-neochevidnye-priznaki-serieznyh-problem-s-mozgom",
+   "title": "Невролог назвала неочевидные признаки серьезных проблем с мозгом",
+   "link": "https://lenta.ru/news/2027/01/02/nevrolog-nazvala-neochevidnye-priznaki-serieznyh-problem-s-mozgom/",
+   "category": "Забота о себе",
+   "date": "2027-01-02T05:00:35+00:00"
+  },
+  {
+   "id": "rossiyanam-dali-sovet-po-ispolzovaniyu-avto-zimoy",
+   "title": "Россиянам дали совет по использованию авто зимой",
+   "link": "https://lenta.ru/news/2027/01/02/rossiyanam-dali-sovet-po-ispolzovaniyu-avto-zimoy/",
+   "category": "Авто",
+   "date": "2027-01-02T04:00:51+00:00"
+  },
   {
    "id": "grok-napomnil-o-prestupleniyah-banderovtsev",
    "title": "Grok напомнил о преступлениях бандеровцев",
@@ -156,27 +177,6 @@
    "link": "https://lenta.ru/news/2027/01/01/tampa-proigrala-pervyy-match-posle-otstraneniya-kucherova/",
    "category": "Спорт",
    "date": "2027-01-01T09:13:28+00:00"
-  },
-  {
-   "id": "chelovekopodobnye-roboty-maska-sygrali-v-futbol-i-edva-ne-ugodili-v-skandal",
-   "title": "Человекоподобные роботы Маска сыграли в футбол и едва не угодили в скандал",
-   "link": "https://lenta.ru/news/2027/01/01/chelovekopodobnye-roboty-maska-sygrali-v-futbol-i-edva-ne-ugodili-v-skandal/",
-   "category": "Наука и техника",
-   "date": "2027-01-01T08:43:22+00:00"
-  },
-  {
-   "id": "niderlandy-otkazalis-otmenyat-translyatsiyu-kontserta-s-rossiyskim-dirizherom",
-   "title": "Нидерланды отказались отменять трансляцию концерта с российским дирижером",
-   "link": "https://lenta.ru/news/2027/01/01/niderlandy-otkazalis-otmenyat-translyatsiyu-kontserta-s-rossiyskim-dirizherom/",
-   "category": "Культура",
-   "date": "2027-01-01T08:20:43+00:00"
-  },
-  {
-   "id": "rossiyan-predupredili-ob-opasnyh-preparatah-pri-pohmelie",
-   "title": "Россиян предупредили об опасных препаратах при похмелье",
-   "link": "https://lenta.ru/news/2027/01/01/rossiyan-predupredili-ob-opasnyh-preparatah-pri-pohmelie/",
-   "category": "Забота о себе",
-   "date": "2027-01-01T08:12:52+00:00"
   }
  ]
 }
